@@ -1,0 +1,44 @@
+{
+  "repo": "Jakeschincariol/replica-skill",
+  "summarized_at": "2026-12-04",
+  "short": "replica-skill は、既存アプリの機能と画面遷移を調べて作り直すまでを、11 個の Claude skill に分けた集まり。調査、設計、実装、テスト、ブランド変更、公開まで順に進める。MIT。",
+  "what": "アプリの再実装を段階ごとに支援する Claude skill 集",
+  "can_do": [
+    "/replica-recon：公開ページやストア情報から、画面、フロー、データモデルを整理する",
+    "/replica-architect、/replica-design：構成、DB スキーマ、デザイン token を決める",
+    "/replica-build、/replica-backend：画面と認証・決済などを作る",
+    "/replica-test、/replica-diff：テスト計画とバグ記録、元アプリとの機能一致率を出す",
+    "/replica-entrepreneur：公開されたレビューから不満を集計し、改善案にする",
+    "/replica-brand、/replica-launch、/replica-deploy：名前の変更、ストア掲載文、公開前の検査"
+  ],
+  "install": [
+    "`/plugin marketplace add Jakeschincariol/replica-skill`",
+    "`/plugin install replica-skill@replica-skill`",
+    "plugin 名前空間なしで使う場合：`git clone https://github.com/Jakeschincariol/replica-skill.git` のあと `cp -r replica-skill/replica-* ~/.claude/skills/`",
+    "同梱ツールは Python 3.8 以上が必要。pip install は不要"
+  ],
+  "how_to_use": "Claude Code で /replica-recon に対象アプリの URL を渡して始める。各 skill は前の結果を project の replica/ フォルダから読むので、README の順（recon → architect → … → deploy）に実行する。",
+  "use_cases": [
+    "SaaS の機能一覧と画面遷移を整理する下調べに使えそう",
+    "Claude Code の skill を複数束ねて、段階的な作業の流れにする設計の参考になりそう",
+    "標準ライブラリだけの小さな Python ツール（画像差分、WCAG コントラスト検査など）は単体でも流用できそう"
+  ],
+  "for_whom": "既存アプリに似たものを Claude Code で素早く作りたい個人開発者",
+  "similar": [
+    "Claude Code 標準の skill / plugin 機構：土台は同じ。こちらは「アプリの再実装」に特化した skill の集まり"
+  ],
+  "tech": "Markdown の skill 定義が中心。Python 3.8 以上の標準ライブラリだけのツールが 6 つ（ネットワークには出ない）。Claude Code の plugin としても使える。",
+  "caveats": "他社アプリの模倣が目的なので、商標、利用規約、著作権の確認が要る。README も、販売前に弁護士へ相談するよう書いている。作られて間もなく、最終 push が作成直後の1回だけで、その後の更新は見えない。homepage は作者のサイトで、README には有料サービスの案内は見当たらないが、サイトの中身は読んでいない。実際の成果物の質は未確認。",
+  "tags": [
+    "開発ツール",
+    "AI エージェント",
+    "自動化・ワークフロー"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README と tree を読んだが、各 SKILL.md や Python ツールの中身、homepage は読んでおらず、機能は README の記述に依る"
+}

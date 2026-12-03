@@ -1,0 +1,51 @@
+{
+  "repo": "jiwoochris/artex-global",
+  "summarized_at": "2026-12-04",
+  "short": "artex-global は、複数の LLM agent が自律的にペネトレーションテストを進める Go 製のフレームワーク。中国発 ARTEX の多言語版で、出力は英語・韓国語・中国語・スペイン語・日本語から選べる。許可された環境と防御・検知の研究用という警告が強く出ている。",
+  "what": "LLM multi-agent で動く自律ペネトレーションテスト基盤",
+  "can_do": [
+    "複数の agent が目標を自分で分解し、実際のツールを実行して診断を進める",
+    "見つけた資産と脆弱性を graph にためる",
+    "Web UI（Next.js 埋め込み）で task、findings、traffic、レポートを管理する",
+    "表示言語と agent が出す報告・チャット返信の言語を設定で切り替える（日本語あり）",
+    "Sigma、Suricata などの検知ルールと防御ガイドが detections/ と docs/ に入っている",
+    "複数の通知先（email、Telegram、Feishu、DingTalk、WeCom、webhook）に通知する"
+  ],
+  "install": [
+    "Docker と Docker Compose が必要。LLM の API key（ANTHROPIC_API_KEY か OPENAI_API_KEY）も要る",
+    "`git clone https://github.com/jiwoochris/artex-global.git`",
+    "`cp .env.example .env`（POSTGRES_PASSWORD を設定）",
+    "`docker compose up -d`",
+    "http://localhost:8787 を開き、/setup で管理者パスワードを作る。setup token は `docker compose logs artex | grep -F '[auth]'` で確認"
+  ],
+  "how_to_use": "起動後に /setup で管理者を作り、設定画面で LLM の provider と表示言語を選ぶ。そのあと、許可を得た対象（Juice Shop、DVWA など自前の脆弱な環境）を task として登録して診断させる。",
+  "use_cases": [
+    "自社の検証環境に対して、自律型 AI 攻撃がどう動くかを観察し、防御側の検知を試すのに使えそう",
+    "同梱の Sigma / Suricata の検知ルールを、SOC の検知改善の参考にできそう",
+    "LLM agent に実ツールを持たせる構成（blackboard、graph、task 管理）の実装例として読めそう"
+  ],
+  "for_whom": "許可された環境でペネトレーションテストや検知の研究をするセキュリティ担当者",
+  "similar": [
+    "PentestGPT：LLM でペネトレーションテストを支援する点は近い。こちらは agent が自律的にツールを実行する",
+    "Metasploit、Burp Suite：診断の道具として重なるが、こちらは LLM が計画から実行まで進める"
+  ],
+  "tech": "Go 1.26 のバックエンドに Next.js の frontend を埋め込んだ単一バイナリ。DB は PostgreSQL（SQLite も依存にある）。Docker image は ghcr.io で配布。LLM は Anthropic か OpenAI 互換の endpoint が要る。",
+  "caveats": "攻撃を自律で進められる強力な offensive ツールで、無許可の対象への使用は違法になりうる。README は先頭で誤用への強い警告を出している。中国の ARTEX（Autumn-27/ARTEX）の fork で、上流のリポジトリは README によると現在到達できない。README には、上流版が個人情報漏えいに使われた疑いが報道されたとある。AGPL-3.0。作られてから約2か月で、スター数の割に fork が非常に多い。内部の prompt は元の言語（中国語）のまま。LLM の API 利用料がかかる。",
+  "tags": [
+    "セキュリティ",
+    "AI エージェント",
+    "LLM",
+    "セルフホスト"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:go.mod",
+    "manifest:Dockerfile",
+    "manifest:docker-compose.yml",
+    "release"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README、go.mod、docker-compose を読んで概要と導入手順は分かったが、agent の実装（agent/、detections/）の中身までは読んでおらず、機能は README の記述に依る"
+}
