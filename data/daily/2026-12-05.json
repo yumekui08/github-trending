@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-05",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 339608,
+      "stars_today": 694,
+      "status": "returning"
+    },
+    {
+      "rank": 2,
+      "repo": "bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "stars": 91049,
+      "stars_today": 49,
+      "status": "new"
+    },
+    {
+      "rank": 3,
+      "repo": "thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": 17263,
+      "stars_today": 231,
+      "status": "new"
+    },
+    {
+      "rank": 4,
+      "repo": "andrewyng/openworker",
+      "description": "",
+      "language": "Python",
+      "stars": 20449,
+      "stars_today": 297,
+      "status": "new"
+    },
+    {
+      "rank": 5,
+      "repo": "Universidade-Livre/ciencia-da-computacao",
+      "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+      "language": null,
+      "stars": 21328,
+      "stars_today": 59,
+      "status": "new"
+    },
+    {
+      "rank": 6,
+      "repo": "ravindu644/Droidspaces-OSS",
+      "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+      "language": "Kotlin",
+      "stars": 3101,
+      "stars_today": 135,
+      "status": "new"
+    },
+    {
+      "rank": 7,
+      "repo": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 7220,
+      "stars_today": 28,
+      "status": "new"
+    },
+    {
+      "rank": 8,
+      "repo": "Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "stars": 31404,
+      "stars_today": 66,
+      "status": "new"
+    },
+    {
+      "rank": 9,
+      "repo": "cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "stars": 21675,
+      "stars_today": 279,
+      "status": "continuing"
+    },
+    {
+      "rank": 10,
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "stars": 60638,
+      "stars_today": 158,
+      "status": "returning"
+    },
+    {
+      "rank": 11,
+      "repo": "TauricResearch/TradingAgents",
+      "description": "TradingAgents: Towards Agentic Finance Research",
+      "language": "TypeScript",
+      "stars": 125169,
+      "stars_today": 215,
+      "status": "returning"
+    }
+  ],
+  "errors": []
+}
