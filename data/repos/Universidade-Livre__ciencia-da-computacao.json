@@ -1,0 +1,34 @@
+{
+  "repo": "Universidade-Livre/ciencia-da-computacao",
+  "summarized_at": "2026-12-05",
+  "short": "ciencia-da-computacao は、ブラジルの Universidade Brasileira Livre による、コンピュータサイエンスの独学カリキュラム。ブラジルの大学などの公開講義を集め、ブラジルポルトガル語で体系的に並べたもの。ソフトウェアではなく学習資料。",
+  "what": "ポルトガル語の CS 独学カリキュラム（ソフトウェアではない）",
+  "can_do": [
+    "公開されたオンライン講義を、CS の標準的な順序で並べた curriculum を辿れる",
+    "学習方法や時間の使い方についての文書がある",
+    "分野別の specializations（コンピュータグラフィックス、セキュリティ、データサイエンス、DB 管理、devops、組み込み、モバイル、Web）の案内がある",
+    "追加の書籍・講義・ソフトスキルの一覧、FAQ がある"
+  ],
+  "install": [],
+  "how_to_use": "インストールは不要。README の目次から「Currículo」を開き、順に講義へのリンクを辿る読み方。",
+  "use_cases": [
+    "ポルトガル語話者の同僚や知人に、CS の独学教材として紹介する用途に使えそう",
+    "CS カリキュラムの構成の参考として眺める用途に使えそう（OSSU の computer-science に倣った構成と思われる）"
+  ],
+  "for_whom": "ポルトガル語で CS を独学したい人",
+  "similar": [
+    "ossu/computer-science：英語版の同種のカリキュラム。README がバッジで言及している"
+  ],
+  "tech": "Markdown 文書のみ。コードや依存はない。",
+  "caveats": "本文はポルトガル語。リンク先の講義が今も公開されているかは未確認。最終 push は2026年5月で、半年以上更新されていない。特定技術や就職向けの訓練ではないと README が述べている。",
+  "tags": [
+    "学習資料"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README の冒頭と構成を読んだ。個々の講義リンクの内容と現状は確認していない"
+}

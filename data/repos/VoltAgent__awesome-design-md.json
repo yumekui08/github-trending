@@ -1,0 +1,35 @@
+{
+  "repo": "VoltAgent/awesome-design-md",
+  "summarized_at": "2026-12-05",
+  "short": "awesome-design-md は、有名サイトのデザインを分析して `DESIGN.md` にまとめた集まり。プロジェクトに置いて AI coding agent に読ませると、そのサイトに似た見た目の UI を作らせられる。ソフトウェアではなく Markdown の資料集。",
+  "what": "有名サイトのデザイン解析 `DESIGN.md` を集めた資料集",
+  "can_do": [
+    "`design-md/` 配下のブランド別ディレクトリから `DESIGN.md` をコピーして使う（airbnb、apple、anthropic など多数。README のバッジでは 134 件）",
+    "AI agent に「このデザインで作って」と頼み、配色や部品の方針をそろえる",
+    "特定サイトの `DESIGN.md` を、公式サイト経由でリクエストできる（非公開の依頼もあると README は述べる）"
+  ],
+  "install": [],
+  "how_to_use": "使いたいブランドの `DESIGN.md` をプロジェクトのルートに置き、agent に「このデザインに合わせてページを作って」と指示する。",
+  "use_cases": [
+    "社内ツールや管理画面の見た目を、既存サービスの雰囲気に寄せて素早く試作するのに使えそう",
+    "デザインシステムのトークンやルールを、文書でどう表すかの参考になりそう"
+  ],
+  "for_whom": "AI agent で UI を作る開発者。デザイナーを置かない小さなチームの人",
+  "similar": [
+    "AGENTS.md：agent にプロジェクトの作り方を伝える文書。こちらは見た目の方針を伝える"
+  ],
+  "tech": "Markdown のみ。MIT ライセンス。",
+  "caveats": "他社サイトのデザインを解析した内容なので、商標やデザインの権利に配慮が要ると思われる。README にスポンサー募集や有料サービス（getdesign.md）の案内が多い。生成品質は agent に依り、効果は未確認。",
+  "tags": [
+    "ドキュメント・知識管理",
+    "開発ツール",
+    "Web"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README と構成だけを読み、個々の DESIGN.md の中身や質は確認していない"
+}

@@ -1,0 +1,46 @@
+{
+  "repo": "BitterSecurity/Decepticon",
+  "summarized_at": "2026-12-05",
+  "short": "Decepticon は、レッドチーム演習を自律的に進める AI agent。LangGraph の agent が、Docker の sandbox で偵察やエクスプロイトなどのツールを使って侵入テストを行う。ターミナルの CLI で操作する。",
+  "what": "侵入テストを自律的に進める AI のレッドチーム agent",
+  "can_do": [
+    "対話式の CLI で、model と動作モード（`/mode`、`/plan` など）を選んで演習を進める",
+    "LiteLLM、PostgreSQL、Neo4j、LangGraph、sandbox から成る基盤を Docker Compose で起動する",
+    "必要に応じて BloodHound CE、Sliver C2、Ghidra などの専用環境を orchestrator が起動する",
+    "`decepticon onboard` で provider、API key、model profile を設定する"
+  ],
+  "install": [
+    "Docker と Docker Compose v2 が前提",
+    "`curl -fsSL https://decepticon.red/install | bash`",
+    "`decepticon onboard`",
+    "Windows（PowerShell）：`irm https://decepticon.red/install.ps1 | iex`"
+  ],
+  "how_to_use": "`decepticon onboard` で provider と API key を設定し、`decepticon` で基盤を起動して CLI に入る。`/` でコマンド一覧を出せる。",
+  "use_cases": [
+    "許可を得た検証環境で、侵入テストの初動を自動化する試験に使えそう",
+    "自社の防御（検知やログ）が攻撃的な agent にどう見えるかの確認に使えそう"
+  ],
+  "for_whom": "認可された範囲で攻撃シミュレーションをする、セキュリティ担当やレッドチームの人",
+  "similar": [
+    "Metasploit、Cobalt Strike：攻撃の実行基盤という点は近い。こちらは LLM が計画と実行を自律的に進める",
+    "PentestGPT：LLM による侵入テスト支援。こちらは sandbox とツール群をまとめて動かす"
+  ],
+  "tech": "Python（LangChain、LangGraph）と Go などの複合構成と思われる。Docker 必須。Neo4j、PostgreSQL、LiteLLM を使う。Apache-2.0。",
+  "caveats": "実際の攻撃能力を持つツールなので、認可のない対象には使えない。LLM の API 利用料がかかる。README にクラウド版（有料の商用製品）への案内があり、OSS は CLI のみで web console は含まれない。インストールは外部の script を `curl | bash` で実行する形。",
+  "tags": [
+    "セキュリティ",
+    "AI エージェント",
+    "CLI"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:package.json",
+    "manifest:pyproject.toml",
+    "manifest:docker-compose.yml",
+    "release"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README の前半を読んだ。実際にどこまで自律的に動くか、各 agent の中身や実装言語の内訳は調べていない"
+}

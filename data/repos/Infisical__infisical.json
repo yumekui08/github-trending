@@ -1,0 +1,44 @@
+{
+  "repo": "Infisical/infisical",
+  "summarized_at": "2026-12-05",
+  "short": "infisical は、secret、証明書、特権アクセス、AI agent のアクセスを一か所で管理するオープンソースのセキュリティ基盤。環境ごとの secret 管理、同期、rotation などを Web UI と API で提供する。セルフホストもクラウド版もある。",
+  "what": "secret と証明書を管理するセルフホスト可能な基盤",
+  "can_do": [
+    "プロジェクトと環境（development、production など）ごとに secret を管理する dashboard",
+    "GitHub、Vercel、AWS Secrets Manager などへの secret の同期。Terraform や Ansible との連携",
+    "secret の version 管理と、ある時点への復元（Point-in-Time Recovery）",
+    "PostgreSQL などの secret の定期 rotation",
+    "証明書の管理（topics から PKI、private CA、ACME に対応と思われる）と、特権アクセス管理（PAM）"
+  ],
+  "install": [
+    "Git と Docker が前提",
+    "`git clone https://github.com/Infisical/infisical && cd infisical && cp .env.example .env && docker compose -f docker-compose.prod.yml up`"
+  ],
+  "how_to_use": "上の docker compose で起動したあと、Web UI でプロジェクトを作って secret を登録し、アプリや CI から取り込む。本番のセルフホストは公式の self-hosting docs に手順がある。",
+  "use_cases": [
+    "`.env` や CI の変数に散らばった secret を、1か所に集めて版管理する用途に使えそう",
+    "Kubernetes や AWS へ secret を同期して、手作業の更新を減らす用途に使えそう",
+    "HashiCorp Vault の代わりに、小さく始められるセルフホストの候補になりそう"
+  ],
+  "for_whom": "secret や証明書の管理を、自分のインフラで運用したいインフラ・SRE の人",
+  "similar": [
+    "HashiCorp Vault：用途は近い。こちらは Web UI と開発者向けの使いやすさを前面に出している",
+    "AWS Secrets Manager、Doppler：クラウド側の同種サービス。こちらはセルフホストできる"
+  ],
+  "tech": "TypeScript の backend と frontend。Docker で動かす。PostgreSQL を使うと思われる（topics に postgres）。",
+  "caveats": "ライセンスは MIT だが、`ee` ディレクトリは有料のエンタープライズ機能で、別のライセンスが必要（GitHub のメタデータは NOASSERTION）。リポジトリが大きい（約2GB）。README の一部の機能は Cloud や Enterprise 向けの可能性があり、どこまで OSS 版で使えるかは未確認。",
+  "tags": [
+    "セキュリティ",
+    "インフラ・運用",
+    "セルフホスト"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:package.json",
+    "release"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README の機能一覧とセルフホスト手順を読んだ。OSS 版と ee 版の機能の境界や、本番運用の要件は docs を読んでおらず確認していない"
+}

@@ -1,0 +1,35 @@
+{
+  "repo": "anthropics/formal-math",
+  "summarized_at": "2026-12-05",
+  "short": "formal-math は、Anthropic が公開する Lean 4 の形式化プロジェクト集。数学や計算量理論の定理を、機械で検証できる形で書いたもの。ソフトウェアではなく証明の集まり。",
+  "what": "Lean 4 で書かれた形式証明の集まり（Anthropic 公開）",
+  "can_do": [
+    "プロジェクトごとの Lake project として、`lake build` で証明を検証できる",
+    "ゼータ関数の零点、3SUM と APSP の計算量、ETH、VP と VNP、格子問題、不変部分空間問題などの主張を扱う（README の記載）",
+    "Palomar registry の提出形式（Challenge.lean と Solution.lean）に沿っている",
+    "CI で `sorry` が残っていないことと、comparator による検査を行う"
+  ],
+  "install": [],
+  "how_to_use": "各サブディレクトリが独立した Lake project で、それぞれに README と toolchain の固定がある。目的のディレクトリに入って `lake build` する形と思われる。",
+  "use_cases": [
+    "Lean 4 と Mathlib で大きな証明をどう構成しているかを読む参考になりそう",
+    "AI が生成した証明を、外部の検査器（comparator）で確かめる仕組みの例として使えそう"
+  ],
+  "for_whom": "Lean や形式証明に関心がある人。インフラ業務には直接関係しない",
+  "similar": [
+    "leanprover-community/mathlib4：Lean の数学ライブラリ。こちらはそれを使った個別の定理の形式化"
+  ],
+  "tech": "Lean 4（プロジェクトごとに v4.33〜v4.34 の toolchain を固定）と Mathlib。CI は GitHub Actions。Apache-2.0。",
+  "caveats": "ETH の反証や VP≠VNP、不変部分空間問題の解決のような、非常に大きな主張が README に並ぶ。これは README の記述で、内容の正しさは確認していない（形式検査が通るかは CI の結果による）。`lattices/` は Palomar に提出されておらず、手動実行でのみ検証される。",
+  "tags": [
+    "学習資料",
+    "言語・ランタイム"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README とファイル構成だけを読み、各プロジェクトの中身や検証結果は調べていない。tags はソフトウェアではないため近いものを選んだ"
+}

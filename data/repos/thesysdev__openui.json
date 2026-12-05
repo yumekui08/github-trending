@@ -1,0 +1,40 @@
+{
+  "repo": "thesysdev/openui",
+  "summarized_at": "2026-12-05",
+  "short": "openui は、LLM が出力する UI を、ストリーミングしながら描画するための framework。OpenUI Lang という独自の簡潔な言語で UI を記述させ、React、Vue、Svelte、Angular で表示する。",
+  "what": "LLM が生成する UI を描画する Generative UI の framework",
+  "can_do": [
+    "OpenUI Lang（ストリーミング向けの独自言語）で、モデルに UI を出力させる",
+    "許可するコンポーネントの一覧から、モデルへの指示（prompt）を生成する",
+    "モデルの出力をトークンが届くたびに順次パースして描画する（React、Vue、Svelte、Angular）",
+    "チャート、フォーム、テーブル、レイアウトなどの組み込みコンポーネントと、チャット UI を使う（React）"
+  ],
+  "install": [
+    "`npx @openuidev/cli@latest create --name genui-chat-app`"
+  ],
+  "how_to_use": "上の CLI でひな形のチャットアプリを作る。ストリーミング、組み込み UI、OpenUI Lang が最初から動く状態で始められる。",
+  "use_cases": [
+    "社内の AI アシスタントで、テキストだけでなく表やグラフを返させたい場面に使えそう",
+    "運用ダッシュボード風の画面を LLM に組み立てさせる試作に使えそう"
+  ],
+  "for_whom": "LLM を使ったチャットや copilot の画面を、フロントエンドで作る開発者",
+  "similar": [
+    "Vercel AI SDK の generative UI：目的は近い。こちらは独自言語で出力させ、README では JSON より最大 67% 少ないトークンと主張している"
+  ],
+  "tech": "TypeScript の monorepo（changeset で管理）。React、Vue、Svelte、Angular 向け runtime。LangChain、Mastra、AG-UI などと組み合わせられる topics が付いている。MIT ライセンス。",
+  "caveats": "「67% 少ないトークン」は README 自身の主張で、benchmarks ディレクトリはあるが再現は未確認。同名の暗号資産は無関係と README が注意している。開発が活発でリリースが頻繁。",
+  "tags": [
+    "ライブラリ・SDK",
+    "LLM",
+    "Web"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:package.json",
+    "release"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README とリリースのみ確認。OpenUI Lang の実際の書き味や benchmarks の結果、対応状況の詳細は docs を読んでいない"
+}
