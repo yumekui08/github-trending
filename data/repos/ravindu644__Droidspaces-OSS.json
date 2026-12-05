@@ -1,0 +1,42 @@
+{
+  "repo": "ravindu644/Droidspaces-OSS",
+  "summarized_at": "2026-12-05",
+  "short": "Droidspaces-OSS は、root 化した Android や Linux PC で、Linux distribution をコンテナとして動かす runtime。ホストの kernel の上で各コンテナが自前の init（systemd など）を起動する。emulation も VM も使わない。",
+  "what": "Android と Linux 向けの、LXC に似たコンテナ runtime",
+  "can_do": [
+    "Ubuntu、Debian、Fedora、Arch、Alpine、NixOS、OpenWrt などを、init を PID 1 として起動する",
+    "NAT、gateway（OpenWrt などのルータコンテナ経由）、macvlan のネットワーク構成を選ぶ",
+    "Android 上で、GPU や音声を使ったデスクトップ環境を動かす（Anland、Termux:X11 など）",
+    "コンテナの中で Docker や Podman を動かす",
+    "コンテナ側に実際の `/dev`（GPU、USB、block device）を渡す。Android では起動時に自動開始できる"
+  ],
+  "install": [
+    "Android：latest release の APK を入れて root を許可し、アプリでバックエンドを導入する（再起動を求められる）",
+    "Linux：`sudo droidspaces check` で動作条件を確認する。導入手順は Documentation/Installation-Linux.md"
+  ],
+  "how_to_use": "Android では Containers タブの + から Repository を選び、distribution を Download、Install、Start する。Panel タブの Terminal で shell に入る。Linux 版は rootfs を用意して CLI で動かす（Linux-CLI.md）。",
+  "use_cases": [
+    "root 化した古い Android 端末を、systemd の動く小さな Linux サーバーとして使えそう",
+    "OpenWrt コンテナをルータにするなど、ネットワーク検証の環境づくりに使えそう"
+  ],
+  "for_whom": "root 化した Android や Linux で、VM なしにフルの Linux 環境を動かしたい人",
+  "similar": [
+    "LXC：同じ kernel の namespace を使うコンテナ。こちらは Android 向けのアプリと約 450 KB の単一 binary が特徴",
+    "Termux の proot-distro：Linux 環境を作る点は近い。README は proot ではなく本物の init を動かすと主張している"
+  ],
+  "tech": "Kotlin 製の Android アプリと、C 製と思われる静的リンクの単一 binary（x86_64、aarch64、armhf、x86、riscv64）。kernel 3.10 以上。GPL-3.0。",
+  "caveats": "Android は root 化が必須（KernelSU 推奨）で、必要な kernel オプションがない端末が多く、kernel の再ビルドが要ることがある。README 自身が、特権コンテナなので中の root プロセスからホストに到達できると警告している。「性能低下なし」は README の主張。作られて約10か月。",
+  "tags": [
+    "コンテナ・Kubernetes",
+    "モバイル",
+    "インフラ・運用"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "release"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README とリリースを読んだ。実際の動作や kernel 要件の詳細は Documentation を読んでおらず、binary の実装言語は tree からの推測"
+}

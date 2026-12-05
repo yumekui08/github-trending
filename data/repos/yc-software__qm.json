@@ -1,0 +1,43 @@
+{
+  "repo": "yc-software/qm",
+  "summarized_at": "2026-12-05",
+  "short": "qm は、チームで使うことを前提にした常時稼働の AI agent 基盤。Slack と Web から使え、人ごと・チャンネルごとに記憶、ファイル、権限、sandbox が分かれる。自分たちのクラウドで、好きなモデルと API key を使って動かす。",
+  "what": "チーム向けの、セルフホストできる AI agent 基盤",
+  "can_do": [
+    "Slack と Web の両方から、同じ identity と設定で agent を使う",
+    "個人用と共有用（チャンネル、グループ、プロジェクト）で、記憶・ファイル・keychain の見え方・権限・cron・sandbox を分ける",
+    "agent がスケジュールや webhook で、不在の間も動き続ける",
+    "管理者が組織全体の設定、セキュリティ、共有の方針を決める",
+    "Pi 経由で複数の provider のモデルを切り替える"
+  ],
+  "install": [
+    "README の案内：coding agent に `Let's deploy https://github.com/yc-software/qm` と頼むと、リポジトリ内のデプロイガイドに従って進める",
+    "DigitalOcean、E2B、Render、Superserve で動かす方法が案内されている"
+  ],
+  "how_to_use": "デプロイ後に Slack の workspace へ入れ、チャンネルや DM で話しかける。詳細は README の Deploy と Customize の節。",
+  "use_cases": [
+    "社内の Slack に、チーム共用の調査・定型作業 agent を置く試験に使えそう",
+    "SaaS の agent ではなく自社クラウドにデータを留めたいときの候補になりそう"
+  ],
+  "for_whom": "チームで AI agent を共用したい人。データを自社のクラウドに置きたい運用担当",
+  "similar": [
+    "OpenClaw のような個人向け常駐 agent：README は、個人向けを複数人に広げると複雑になると位置づけている",
+    "ChatGPT や Grok のホスト型の常時稼働 agent：こちらは自分のクラウドとモデルで動かす"
+  ],
+  "tech": "TypeScript、Node 24.15 以上、npm パッケージ（@yc-software/qm）。agent の実行に Pi を使う。MIT ライセンス。",
+  "caveats": "作られて約4か月で、更新が非常に速い。常時稼働のためクラウドとモデル API の費用がかかる。デスクトップ版（Mac アプリ）のリリースもある。開発元は YC の関連組織と思われる。",
+  "tags": [
+    "AI エージェント",
+    "セルフホスト",
+    "自動化・ワークフロー"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:package.json",
+    "release"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README の前半を読んだ。セキュリティモデルや実際のデプロイ手順、Pi の詳細は読んでいない。similar の OpenClaw は README に記載がなく一般知識による"
+}

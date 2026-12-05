@@ -1,0 +1,39 @@
+{
+  "repo": "bitcoin/bitcoin",
+  "summarized_at": "2026-12-05",
+  "short": "bitcoin は、Bitcoin Core の開発用リポジトリ。Bitcoin の P2P ネットワークに接続し、ブロックと取引を全部検証する full node 本体で、wallet と GUI もビルド時に選べる。C++ 製で MIT ライセンス。",
+  "what": "Bitcoin の full node ソフトウェア（Bitcoin Core）",
+  "can_do": [
+    "Bitcoin の P2P ネットワークからブロックと取引を取得し、すべて検証する",
+    "wallet 機能を持つ（ビルド時に有効・無効を選べる）",
+    "GUI を付けてビルドできる（任意）",
+    "単体テスト（ctest）と、Python 製の機能テスト（functional test）を備える"
+  ],
+  "install": [
+    "公式のビルド済みバイナリは https://bitcoincore.org/en/download/ から入手する",
+    "ソースからのビルド手順は `doc/build-*.md` を参照（CMake を使う）"
+  ],
+  "how_to_use": "README には起動コマンドの記載がない。詳細は `doc` フォルダの文書を参照する形。開発に参加する場合は CONTRIBUTING.md と `doc/developer-notes.md` が入口。",
+  "use_cases": [
+    "自前の full node を立てて、第三者に頼らず取引を検証する用途に使えそう",
+    "ブロックチェーンの P2P や暗号処理の実装を読む教材になりそう"
+  ],
+  "for_whom": "Bitcoin のノードを自分で運用したい人、Bitcoin の実装を読みたい開発者",
+  "similar": [],
+  "tech": "C++、ビルドは CMake。テストに Python を使う。Windows、Linux、macOS で CI が回る。",
+  "caveats": "master ブランチは安定が保証されない。利用目的なら release のバイナリか tag を使う。README 自身がセキュリティ上重要なプロジェクトで、ミスが金銭的損失になりうると注意している。ディスク容量などの要件は今回の材料からは未確認。",
+  "tags": [
+    "ネットワーク",
+    "セキュリティ",
+    "セルフホスト"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:CMakeLists.txt",
+    "release"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README が短く、起動方法やリソース要件は doc/ 配下にあり、そこまでは読んでいない"
+}

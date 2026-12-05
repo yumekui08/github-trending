@@ -1,0 +1,43 @@
+{
+  "repo": "andrewyng/openworker",
+  "summarized_at": "2026-12-05",
+  "short": "openworker は、手元で動く AI コワーカーのデスクトップアプリと、同じ基盤を使う Harness SDK。調査・文書作成・コードレビューなどを、承認制と sandbox で権限を絞りながら任せる。",
+  "what": "AI エージェントのデスクトップアプリと、組み込み用 SDK",
+  "can_do": [
+    "調査、文書や表計算の作成、コードや依存関係のセキュリティ確認などをエージェントに任せる",
+    "GitHub、Slack、メール、カレンダーなどと連携し、MCP で道具を追加できる",
+    "Slack で `@OpenWorker` と呼ぶと、デスクトップ側でタスクが走り、返信がスレッドに戻る",
+    "朝のまとめなど定期作業のスケジュール実行と、記録（transcript）の確認",
+    "クラウドのモデルか、Ollama などのローカルモデルを選べる。危険な操作は承認制にでき、NVIDIA OpenShell の sandbox でコマンドを隔離できる",
+    "Harness SDK（TypeScript、Rust エンジン）で、agent loop・承認・ストリーミング・永続セッションを自作アプリに組み込める"
+  ],
+  "install": [
+    "デスクトップアプリは README のリンクから macOS（Apple Silicon）か Windows 10/11 版をダウンロードする",
+    "`npm install @openworkerai/harness-sdk`"
+  ],
+  "how_to_use": "アプリを開き、モデルの API key（または Ollama の接続先）を登録して、実際の作業を依頼する。SDK は harness/README.md に手順がある。",
+  "use_cases": [
+    "インシデント調査や設定レビューの下調べを、承認付きで手元の agent に任せるのに使えそう",
+    "社内ツールに、承認フローつきの agent 機能を組み込むときの SDK として使えそう"
+  ],
+  "for_whom": "AI agent に手元の作業を任せたい人、agent 機能を自作アプリに組み込みたい開発者",
+  "similar": [
+    "Claude Code、Codex CLI：agent の実行基盤という点は近い。こちらは GUI のデスクトップアプリと組み込み SDK が中心"
+  ],
+  "tech": "Python 3.10 以上のランタイムと CLI（OpenAI、Anthropic、Gemini の各 SDK、FastAPI、Textual、MCP など）。SDK は TypeScript と Rust。macOS と Windows 向けのデスクトップアプリ。MIT ライセンス。",
+  "caveats": "デスクトップアプリはオープンベータ。Windows 版は未署名で SmartScreen の警告が出る。利用にはモデルの API key か、ローカルモデルが要る。作られて約5か月。",
+  "tags": [
+    "AI エージェント",
+    "デスクトップアプリ",
+    "ライブラリ・SDK"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:pyproject.toml",
+    "release"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README とリリースを読んだ。SDK や各機能の実際の動作、承認制の細部は docs を読んでおらず確認していない"
+}

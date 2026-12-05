@@ -1,0 +1,43 @@
+{
+  "repo": "LadybirdBrowser/ladybird",
+  "summarized_at": "2026-12-05",
+  "short": "ladybird は、既存のブラウザエンジンに頼らず、独自の engine で作っている Web ブラウザ。SerenityOS 由来の LibWeb、LibJS などを使い、マルチプロセスで各サイトを sandbox に分ける。alpha 版。",
+  "what": "独自エンジンで作る独立系の Web ブラウザ",
+  "can_do": [
+    "Linux と macOS で動く alpha 版を使える（Windows は WSL2 経由）",
+    "サイトごとに別の renderer プロセスに分け、画像のデコードや通信もプロセスを分けて処理する",
+    "自前の HTML/CSS 描画（LibWeb）、JavaScript（LibJS）、WebAssembly、TLS、HTTP/1.1 の実装を持つ",
+    "壊れたサイトの報告と、クラッシュレポートの確認・送信をブラウザ内から行える"
+  ],
+  "install": [
+    "ladybird.org/download から Linux か macOS の alpha 版を入手する",
+    "ソースからのビルド手順は `Documentation/BuildInstructionsLadybird.md`"
+  ],
+  "how_to_use": "ダウンロードして起動する。ビルドする場合は Documentation の手順に従う。macOS は自動更新、Linux はパッケージマネージャ経由で更新される（リリースノートより）。",
+  "use_cases": [
+    "ブラウザエンジンの実装を読む教材として使えそう",
+    "Chromium や Gecko 以外の engine での Web 互換性の確認に使えそう"
+  ],
+  "for_whom": "ブラウザの内部に関心がある開発者。常用ではなく試用したい人",
+  "similar": [
+    "Firefox、Chromium：既存のブラウザ。こちらは engine を一から作っている",
+    "Servo：独自 engine のブラウザ。目的は近い"
+  ],
+  "tech": "Rust と C++ が混在すると思われる（meta の言語は Rust、tree に CMake と clang の設定がある）。CMake でビルド。BSD-2-Clause。",
+  "caveats": "alpha 版で、動かないサイトやクラッシュがあると README が明言している。日常の利用には向かない。リリースは2026年12月に出ている。",
+  "tags": [
+    "Web",
+    "言語・ランタイム",
+    "デスクトップアプリ"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:Cargo.toml",
+    "manifest:CMakeLists.txt",
+    "release"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README とリリースを読んだ。実装言語の比率や、対応している Web 標準の範囲は調べていない"
+}
