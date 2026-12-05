@@ -1,0 +1,24 @@
+# ファイルとディレクトリの総数：58
+.all-contributorsrc
+.github/
+.github/FUNDING.yml
+CODE_OF_CONDUCT.md
+CONTRIBUTING.md
+FAQ.md
+HELP.md
+LICENSE
+README.md
+extras/
+extras/bibliography/
+extras/books.md
+extras/courses.md
+extras/softskills.md
+specializations/
+specializations/computer_graphics.md
+specializations/cybersecurity.md
+specializations/data_science.md
+specializations/database_administration.md
+specializations/devops.md
+specializations/embedded_systems.md
+specializations/mobile_development.md
+specializations/web_development.md

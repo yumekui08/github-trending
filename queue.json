@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-05",
+  "items": [
+    {
+      "repo": "bitcoin/bitcoin",
+      "rank": 2,
+      "status": "new",
+      "work_dir": ".work/bitcoin__bitcoin",
+      "output": "data/repos/bitcoin__bitcoin.json",
+      "refresh": false,
+      "materials": [
+        "meta",
+        "tree",
+        "readme",
+        "manifest:CMakeLists.txt",
+        "release"
+      ],
+      "errors": []
+    },
+    {
+      "repo": "thesysdev/openui",
+      "rank": 3,
+      "status": "new",
+      "work_dir": ".work/thesysdev__openui",
+      "output": "data/repos/thesysdev__openui.json",
+      "refresh": false,
+      "materials": [
+        "meta",
+        "tree",
+        "readme",
+        "manifest:package.json",
+        "release"
+      ],
+      "errors": []
+    },
+    {
+      "repo": "andrewyng/openworker",
+      "rank": 4,
+      "status": "new",
+      "work_dir": ".work/andrewyng__openworker",
+      "output": "data/repos/andrewyng__openworker.json",
+      "refresh": false,
+      "materials": [
+        "meta",
+        "tree",
+        "readme",
+        "manifest:pyproject.toml",
+        "release"
+      ],
+      "errors": []
+    },
+    {
+      "repo": "Universidade-Livre/ciencia-da-computacao",
+      "rank": 5,
+      "status": "new",
+      "work_dir": ".work/Universidade-Livre__ciencia-da-computacao",
+      "output": "data/repos/Universidade-Livre__ciencia-da-computacao.json",
+      "refresh": false,
+      "materials": [
+        "meta",
+        "tree",
+        "readme"
+      ],
+      "errors": []
+    },
+    {
+      "repo": "ravindu644/Droidspaces-OSS",
+      "rank": 6,
+      "status": "new",
+      "work_dir": ".work/ravindu644__Droidspaces-OSS",
+      "output": "data/repos/ravindu644__Droidspaces-OSS.json",
+      "refresh": false,
+      "materials": [
+        "meta",
+        "tree",
+        "readme",
+        "release"
+      ],
+      "errors": []
+    },
+    {
+      "repo": "BitterSecurity/Decepticon",
+      "rank": 7,
+      "status": "new",
+      "work_dir": ".work/BitterSecurity__Decepticon",
+      "output": "data/repos/BitterSecurity__Decepticon.json",
+      "refresh": false,
+      "materials": [
+        "meta",
+        "tree",
+        "readme",
+        "manifest:package.json",
+        "manifest:pyproject.toml",
+        "manifest:docker-compose.yml",
+        "release"
+      ],
+      "errors": []
+    },
+    {
+      "repo": "Infisical/infisical",
+      "rank": 8,
+      "status": "new",
+      "work_dir": ".work/Infisical__infisical",
+      "output": "data/repos/Infisical__infisical.json",
+      "refresh": false,
+      "materials": [
+        "meta",
+        "tree",
+        "readme",
+        "manifest:package.json",
+        "release"
+      ],
+      "errors": []
+    },
+    {
+      "repo": "anthropics/formal-math",
+      "rank": 1,
+      "status": "weekly",
+      "work_dir": ".work/anthropics__formal-math",
+      "output": "data/repos/anthropics__formal-math.json",
+      "refresh": false,
+      "materials": [
+        "meta",
+        "tree",
+        "readme"
+      ],
+      "errors": []
+    },
+    {
+      "repo": "VoltAgent/awesome-design-md",
+      "rank": 6,
+      "status": "weekly",
+      "work_dir": ".work/VoltAgent__awesome-design-md",
+      "output": "data/repos/VoltAgent__awesome-design-md.json",
+      "refresh": false,
+      "materials": [
+        "meta",
+        "tree",
+        "readme"
+      ],
+      "errors": []
+    },
+    {
+      "repo": "yc-software/qm",
+      "rank": 13,
+      "status": "weekly",
+      "work_dir": ".work/yc-software__qm",
+      "output": "data/repos/yc-software__qm.json",
+      "refresh": false,
+      "materials": [
+        "meta",
+        "tree",
+        "readme",
+        "manifest:package.json",
+        "release"
+      ],
+      "errors": []
+    },
+    {
+      "repo": "LadybirdBrowser/ladybird",
+      "rank": 18,
+      "status": "monthly",
+      "work_dir": ".work/LadybirdBrowser__ladybird",
+      "output": "data/repos/LadybirdBrowser__ladybird.json",
+      "refresh": false,
+      "materials": [
+        "meta",
+        "tree",
+        "readme",
+        "manifest:Cargo.toml",
+        "manifest:CMakeLists.txt",
+        "release"
+      ],
+      "errors": []
+    }
+  ],
+  "deferred": []
+}

@@ -1,0 +1,22 @@
+{
+  "full_name": "bitcoin/bitcoin",
+  "description": "Bitcoin Core integration/staging tree",
+  "homepage": "https://bitcoincore.org/en/download",
+  "topics": [
+    "bitcoin",
+    "c-plus-plus",
+    "cryptocurrency",
+    "cryptography",
+    "p2p"
+  ],
+  "language": "C++",
+  "stargazers_count": 91049,
+  "forks_count": 39541,
+  "size": 334313,
+  "created_at": "2010-12-19T15:16:43Z",
+  "pushed_at": "2026-12-04T16:36:47Z",
+  "default_branch": "master",
+  "archived": false,
+  "fork": false,
+  "license": "MIT"
+}
