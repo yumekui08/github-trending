@@ -1,0 +1,50 @@
+{
+  "repo": "ArnasDon/wacrm",
+  "summarized_at": "2026-12-06",
+  "short": "wacrm は、WhatsApp Business API（Cloud API）で使うセルフホストの CRM。共有受信箱、連絡先、営業パイプライン、一斉配信、ノーコードの自動化を備える。Next.js と Supabase 製で、fork して自分用に作り替える前提のテンプレート。",
+  "what": "WhatsApp 向けのセルフホスト CRM テンプレート",
+  "can_do": [
+    "共有受信箱：複数の担当者で1つの WhatsApp 番号を扱い、会話ごとに担当・状態・メモを管理",
+    "連絡先の管理（タグ、カスタムフィールド、CSV インポート、重複排除）と、Kanban 形式の営業パイプライン",
+    "Meta 承認済みテンプレートによる一斉配信と、配信・既読の追跡",
+    "ノーコードの自動化（受信メッセージ、新規連絡先、キーワード、スケジュールをきっかけに、分岐、待機、タグ、webhook を実行）",
+    "自分の OpenAI か Anthropic の API key を使う AI 返信の下書きと自動応答。knowledge base から答えさせることもできる",
+    "公開 REST API（/api/v1）と、読み取り中心の MCP server"
+  ],
+  "install": [
+    "`git clone https://github.com/<your-username>/wacrm.git`（先に GitHub で fork する）",
+    "`cd wacrm`",
+    "`npm install`",
+    "`cp .env.local.example .env.local`",
+    "`npm run dev`",
+    "Supabase と Meta（WhatsApp Business）の認証情報を `.env.local` に入れる必要がある。Docker 版は docs/docker.md を参照"
+  ],
+  "how_to_use": "`.env.local` に Supabase と Meta の認証情報を書いて `npm run dev` を実行し、http://localhost:3000 を開く。ログイン画面から始める。本番では HTTPS が要る（WhatsApp の webhook のため）。UI の言語は `NEXT_PUBLIC_APP_LOCALE` で en、ko、pt、es から選ぶ。",
+  "use_cases": [
+    "小規模な店舗や社内向けの問い合わせ窓口を、SaaS を契約せずに WhatsApp で持つ用途に使えそう",
+    "Supabase と Next.js のセルフホスト構成の参考実装として読めそう（RLS、webhook の署名検証、トークン暗号化など）",
+    "公開 API と MCP server を使い、AI アシスタントから顧客データを引く検証に使えそう"
+  ],
+  "for_whom": "WhatsApp で顧客対応をしていて、自前でホストして改造したい開発者や小規模チーム",
+  "similar": [
+    "Chatwoot：OSS の共有受信箱。複数チャネル対応で、こちらは WhatsApp に特化",
+    "Kommo、Trengo、respond.io、WATI：有料の SaaS で、こちらは MIT のセルフホスト"
+  ],
+  "tech": "TypeScript、Next.js 16（App Router）、React 19、Tailwind。データベースと認証は Supabase（Postgres）。Dockerfile と docker-compose あり。UI は英語、韓国語、ポルトガル語、スペイン語。ライセンスは MIT。",
+  "caveats": "2026-04 に作られた新しいリポジトリ。動かすには Supabase のプロジェクトと、Meta の WhatsApp Business アカウントが別途要る。外部サービスの利用料や Meta の会話課金が発生しうる。README は Hostinger を推奨しており、紹介コード付きのリンクが多い。Node.js が動けば Vercel や自前 VPS でも動くと書かれている。セキュリティ機構（暗号化、RLS など）は README の記載で、コードは読んでいない。顧客データを扱うので導入前に確認が要る。forks が stars を上回っている（fork して使う前提のテンプレートのため）。",
+  "tags": [
+    "セルフホスト",
+    "Web",
+    "自動化・ワークフロー"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:package.json",
+    "manifest:Dockerfile",
+    "manifest:docker-compose.yml"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}

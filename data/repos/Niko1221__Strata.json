@@ -1,0 +1,47 @@
+{
+  "repo": "Niko1221/Strata",
+  "summarized_at": "2026-12-06",
+  "short": "Strata は、大きめの LLM を消費者向け GPU や Mac で動かす推論エンジンとデスクトップアプリ。Windows、Linux、Mac 用のインストーラがあり、Claude Code などを OpenAI / Anthropic 互換 API でつなげる。",
+  "what": "家庭用 GPU・Mac で大きな LLM を動かす推論エンジン",
+  "can_do": [
+    "デスクトップアプリでモデルを選んでダウンロードし、チャットとコード生成を実行",
+    "ターミナルから `strata launch` でモデルのダウンロードと起動、`strata connect` で各ツールの接続手順を表示",
+    "NVIDIA、AMD、Intel Arc、Apple Silicon に対応（GPU ごとに専用 engine を配布）",
+    "VRAM 12〜32 GiB 向けなどのサイズ別 pack（量子化版）を用意。Qwen4-35B-A3B などは 6 GiB の GPU や 16 GiB の Mac から動くと主張",
+    "Claude Code、Codex CLI、OpenCode などに対し OpenAI / Anthropic 互換 API を提供",
+    "手元のモデルファイルの認識（`strata scan PATH`）、ダウンロードの再開と管理"
+  ],
+  "install": [
+    "デスクトップアプリ: Releases からインストーラ（Windows の .exe、Linux の AppImage、Mac の .dmg）をダウンロード",
+    "Linux / Mac: `curl -fsSL --connect-timeout 15 --max-time 120 https://github.com/Niko1221/Strata/releases/latest/download/install.sh -o install.sh && sh install.sh`",
+    "Windows PowerShell: `irm -TimeoutSec 120 https://github.com/Niko1221/Strata/releases/latest/download/install.ps1 | iex`"
+  ],
+  "how_to_use": "インストール後、新しい端末で `strata launch` を実行し、案内に従ってモデルをダウンロードして起動する。エージェントにつなぐときは `strata connect` で手順を確認する。",
+  "use_cases": [
+    "VRAM の小さい手元のマシンで、35B クラスの MoE モデルをローカル実行する検証に使えそう",
+    "Claude Code などのコーディングエージェントのバックエンドをローカル化する用途に使えそう",
+    "GPU の種類が混在する環境で、同じ UI でローカル LLM を試す用途に向きそう"
+  ],
+  "for_whom": "高価な GPU なしで大きめの LLM をローカルで動かしたい人",
+  "similar": [
+    "llama.cpp：GGUF を動かす定番の推論エンジン。こちらは独自 engine と専用 pack、アプリまで一式",
+    "Ollama：ローカル LLM 実行で用途は近い。こちらは低 VRAM での大型モデル実行を前面に出している",
+    "LM Studio：GUI アプリである点は近い。こちらは MIT ライセンスで、独自 engine を持つ"
+  ],
+  "tech": "C++ 製 engine と、app/desktop・app/host のデスクトップアプリ。Windows x64、Linux x86_64、macOS arm64。NVIDIA RTX 20〜50、AMD Radeon RX 6000 以降、Intel Arc（Linux）、Apple Silicon、Strix Halo、DGX Spark に対応。Docker とソースからのビルドもある。ライセンスは MIT。",
+  "caveats": "2026-09 に作られた新しいリポジトリで、リリースは 0.2.x。仕様は変わりやすいと思われる。低メモリで動くという説明や速度は README の主張で、こちらでは確認していない。engine の中身（独自の量子化など）は読んでいない。engine は初回起動時に別途ダウンロードされる。配布物の出どころは公式ページで確認したほうがよい。インストールは curl や irm で取得したスクリプトを実行する形。実行前に中身を確認したい。個人アカウント（Niko1221）のリポジトリで、README は Sponsor や寄付への案内を載せている。",
+  "tags": [
+    "LLM",
+    "機械学習",
+    "デスクトップアプリ",
+    "セルフホスト"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "release"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README とリリースノートだけを読んだ。engine 本体（C++）や docs は読んでおらず、性能や対応 GPU の主張は未確認"
+}

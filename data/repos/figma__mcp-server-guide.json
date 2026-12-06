@@ -1,0 +1,46 @@
+{
+  "repo": "figma/mcp-server-guide",
+  "summarized_at": "2026-12-06",
+  "short": "mcp-server-guide は、Figma 公式の MCP server（https://mcp.figma.com/mcp）の使い方ガイドと、エージェント用の skill 集。デザインの情報を AI エージェントに渡してコードを生成させたり、キャンバスに書き込ませたりする。サーバー本体のコードではない。",
+  "what": "Figma MCP server の接続手順と skill 集",
+  "can_do": [
+    "選択した Figma の frame から、エージェントにコードを生成させる",
+    "variables、components、レイアウトなどのデザイン情報を IDE 側の AI に渡す",
+    "Code Connect で、生成コードに実際のコードベースの component を使わせる",
+    "キャンバスへの書き込み（frame、component、variables、auto layout の作成・更新）。リモートサーバーのみで、現在は beta 期間中の無料機能",
+    "プレースホルダー画像の生成（Figma AI のクレジットを消費する）",
+    "VS Code、Cursor、Claude Code、Gemini CLI などへの接続手順と、plugin 化された skill（skills-figquery/）"
+  ],
+  "install": [
+    "Claude Code（plugin）: `claude plugin install figma@claude-plugins-official`",
+    "Claude Code（手動）: `claude mcp add --transport http figma https://mcp.figma.com/mcp`",
+    "Cursor: エージェントのチャットで `/add-plugin figma`",
+    "Gemini CLI: `gemini extensions install https://github.com/figma/mcp-server-guide`",
+    "その他のエディタは Streamable HTTP の MCP として、url に `https://mcp.figma.com/mcp` を設定する"
+  ],
+  "how_to_use": "Figma で frame か layer のリンクをコピーし、MCP クライアントに「このリンクのデザインを実装して」と頼む。クライアントはリンクを開けないが、node-id を取り出して MCP server に渡す。Gemini CLI では最初に `/mcp auth figma` で認証する。",
+  "use_cases": [
+    "Figma のデザインを、既存のデザインシステムの component を使った実装に落とす作業に使えそう",
+    "デザイン変更をコードに反映する作業を、エージェントに任せる試験に使えそう",
+    "インフラ寄りの仕事では、社内ツールの画面を Figma の案から素早く作る場面に使えそう"
+  ],
+  "for_whom": "Figma を使うデザイナーやフロントエンド開発者で、AI エージェントにデザインを読ませたい人",
+  "similar": [
+    "Figma REST API：同じ会社の API。こちらはエージェント向けにデザイン文脈を整えて返す層",
+    "Framelink の Figma-Context-MCP：コミュニティ製で用途は近い。こちらは Figma 公式"
+  ],
+  "tech": "実体は Markdown の文書、JSON の設定ファイル（.mcp.json、plugin.json、gemini-extension.json など）、skill のファイル。言語は Python と表示されるが、中心はドキュメント。動作は Figma のホスト型サーバーが前提で、このリポジトリだけでは動かない。",
+  "caveats": "サーバー本体のコードは含まない。Figma のアカウントが必要。利用回数に上限がある。Starter プランや View / Collab seat は月6回まで。Dev / Full seat は REST API の Tier 1 と同じ毎分の上限。キャンバスへの書き込みは、将来は従量課金の機能になる予定。skill は beta 版。利用には Figma Developer Terms への同意が必要。ライセンスの記載が見当たらない（meta の license が null）。",
+  "tags": [
+    "AI エージェント",
+    "開発ツール",
+    "ドキュメント・知識管理"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}
