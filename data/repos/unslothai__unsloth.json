@@ -1,0 +1,49 @@
+{
+  "repo": "unslothai/unsloth",
+  "summarized_at": "2026-12-06",
+  "short": "unsloth は、LLM や diffusion モデルをローカルで動かし、fine-tuning もできるデスクトップアプリと Python ライブラリ。GGUF や MLX を扱え、Claude Code などのエージェントをローカルモデルにつなぐコマンドも持つ。",
+  "what": "LLM をローカルで動かし学習もできるアプリ兼ライブラリ",
+  "can_do": [
+    "Windows / macOS / Linux のデスクトップアプリ（Unsloth Desktop）や Web UI（Studio）でモデルを実行・チャット",
+    "LoRA、QLoRA、フル fine-tuning、強化学習（GRPO、DPO）で LLM、diffusion、TTS、embedding モデルを学習。README では学習が 2倍速く VRAM が 70% 減ると主張（未検証）",
+    "GGUF、NVFP4、FP8 などへのエクスポート",
+    "OpenAI 互換 API でのモデル提供と、LAN や Cloudflare 経由のリモートアクセス",
+    "`unsloth start claude` などで Claude Code、Codex、OpenCode などをローカルモデルにつなぐ",
+    "PDF、CSV、DOCX からのデータセット作成"
+  ],
+  "install": [
+    "`curl -fsSL https://unsloth.ai/install.sh | sh`",
+    "`brew install --cask unsloth`",
+    "ライブラリ（Linux、WSL）: `curl -LsSf https://astral.sh/uv/install.sh | sh`、`uv venv unsloth_env --python 3.13`、`source unsloth_env/bin/activate`、`uv pip install unsloth --torch-backend=auto`",
+    "Windows は `irm https://unsloth.ai/install.ps1 | iex` か `winget install --id UnslothAI.Unsloth -e`。Docker イメージは unsloth/unsloth"
+  ],
+  "how_to_use": "デスクトップアプリを起動してモデルをダウンロードし、チャットか学習を始める。エージェントにつなぐなら `unsloth start claude --model unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS` のように実行する。Studio は `unsloth studio -p 8888` で起動する。",
+  "use_cases": [
+    "社内データで小さめの LLM を LoRA で fine-tuning する検証に使えそう",
+    "GPU サーバーに Studio を立て、LAN 内のローカル LLM 環境として共有できそう",
+    "ローカルモデルをコーディングエージェントの接続先にして、外部 API を使わず試すのに使えそう"
+  ],
+  "for_whom": "LLM をローカルで動かしたい人、手元の GPU で fine-tuning したい人",
+  "similar": [
+    "Ollama：ローカル実行が中心。学習機能はなく、こちらは学習と GUI まで含む",
+    "LM Studio：GUI でローカル実行できる点は近い。こちらは fine-tuning とエクスポートもできる",
+    "Hugging Face TRL / PEFT：学習ライブラリ。こちらはそれらを高速化・GUI 化した位置づけと思われる"
+  ],
+  "tech": "Python（3.9〜3.14）、PyTorch ベースで、デスクトップアプリも含む。NVIDIA、AMD、Intel GPU、CPU、Vulkan に対応し、Windows、Linux、WSL、macOS で動く。依存に typer、pydantic、rich など。Docker イメージあり。",
+  "caveats": "リポジトリが大きい（約 850MB、ファイル 1.4万件）。リリースは beta 版（v0.1.929-beta）。速度やメモリ削減の数字は README の主張で、こちらでは確認していない。unsloth.ai の運営会社が公式にモデルや docs も提供しており、リポジトリは製品の入口でもある。install.sh を直接パイプで実行する方法が主に案内されている。実行前に中身を確認したほうがよい。",
+  "tags": [
+    "LLM",
+    "機械学習",
+    "デスクトップアプリ",
+    "セルフホスト"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:pyproject.toml",
+    "release"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}

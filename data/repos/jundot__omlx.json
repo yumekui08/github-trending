@@ -1,0 +1,50 @@
+{
+  "repo": "jundot/omlx",
+  "summarized_at": "2026-12-06",
+  "short": "omlx は、Apple Silicon の Mac で LLM を動かす推論サーバー。continuous batching と RAM+SSD の2段 KV cache を持ち、macOS のメニューバーから管理できる。OpenAI 互換 API で Claude Code などのローカル利用を狙う。",
+  "what": "Apple Silicon 向けの LLM 推論サーバー",
+  "can_do": [
+    "OpenAI 互換 API（http://localhost:8000/v1）で LLM / VLM / OCR / embedding / reranker を提供",
+    "continuous batching と、RAM（hot）と SSD（cold）の2段 KV cache で過去の文脈を再利用",
+    "メニューバーのアプリと Web 管理画面（/admin）からモデルの常駐・入れ替え・コンテキスト上限を設定",
+    "画像入力つきの VLM、MCP、tool calling に対応",
+    "複数 Mac にモデルを分割する実験的な分散推論"
+  ],
+  "install": [
+    "macOS アプリ: Releases から .dmg をダウンロードして Applications に入れる",
+    "`brew tap jundot/omlx https://github.com/jundot/omlx`",
+    "`brew install jundot/omlx/omlx --with-custom-kernel`",
+    "ソースから: `git clone https://github.com/jundot/omlx.git`、`cd omlx`、`make install`",
+    "macOS 15.0 以上、Python 3.11〜3.13、Apple Silicon（M1 以降）が必要。native custom kernel のビルドには Xcode が要る"
+  ],
+  "how_to_use": "`omlx serve --model-dir ~/models` でサーバーを起動し、OpenAI 互換クライアントから http://localhost:8000/v1 につなぐ。常駐させるなら `omlx start`。ブラウザで http://localhost:8000/admin/chat を開くとチャット画面がある。",
+  "use_cases": [
+    "手元の Mac で LLM を動かし、コーディングエージェントの接続先にできそう",
+    "社内検証用に、クラウドへ出さないローカル推論環境を作るのに使えそう",
+    "OpenAI 互換なので、既存ツールの接続先をローカルに差し替える用途に向きそう"
+  ],
+  "for_whom": "Apple Silicon の Mac で LLM をローカル運用したい人",
+  "similar": [
+    "Ollama：ローカル LLM 実行で用途は近い。こちらは MLX 特化で KV cache の SSD 退避が特徴",
+    "LM Studio：GUI で使える点は近い。こちらは Apache-2.0 でサーバー機能が中心",
+    "mlx-lm：MLX の公式実行系。こちらは batching、cache 管理、管理画面を足したもの"
+  ],
+  "tech": "Python 製（3.11〜3.13）。MLX ベースで Apple Silicon（macOS 15 以上）専用。macOS アプリ（apps/omlx-mac）と Web UI を同梱。一部モデルは Metal の custom kernel が必要。Linux の NVIDIA GPU を補助に使う helper もある。",
+  "caveats": "Apple Silicon の macOS 専用。Linux や Intel Mac では動かない。GLM-5.2 などは native custom kernel がないと大幅に遅くなる。ビルドには Xcode が必要。分散推論と prefill accelerator は実験的。2026-02 に作られ、リリースが速く更新も活発。仕様は変わりやすいと思われる。",
+  "tags": [
+    "LLM",
+    "機械学習",
+    "セルフホスト",
+    "デスクトップアプリ"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:pyproject.toml",
+    "manifest:setup.py",
+    "release"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}
