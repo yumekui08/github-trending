@@ -1,0 +1,44 @@
+{
+  "repo": "RinDig/icm-architect",
+  "summarized_at": "2026-12-07",
+  "short": "icm-architect は、作業や問題を「フォルダ構造」で表した agent 向けのワークスペースに設計する agent skill。既存のフォルダを同じ形に作り直すこともできる。Agent Skills 形式なので Claude Code や Codex などで使える。",
+  "what": "作業をフォルダ構造の agent ワークスペースに設計する skill",
+  "can_do": [
+    "作業の手順や段階の説明から、番号付きフォルダと markdown でできたワークスペースを作る（Build）",
+    "既存のフォルダや repo、vault のファイルを分類し、移行案を出してから作り直す（Restructure）",
+    "形として Pipeline、Record library、Knowledge bundle、Context map、System map から選ぶ",
+    "各ステップに check（人、スクリプト、小さなモデル）を置き、agent が記憶なしでもファイルだけで状況を把握できるかを確認する",
+    "付属の Python スクリプトで、リンクの検査、ワークスペースのグラフ化、index の生成、引用が出典と合うかの検査ができる"
+  ],
+  "install": [
+    "`icm-architect/` フォルダを、使う agent の skills ディレクトリに置く（フォルダ名は `icm-architect` のまま）",
+    "Claude Code：`~/.claude/skills/`（全体）か、プロジェクトの `.claude/skills/`",
+    "Codex：`~/.agents/skills/` か、repo の `.agents/skills/`",
+    "Gemini CLI：`~/.gemini/skills/` か `~/.agents/skills/`"
+  ],
+  "how_to_use": "skill を置いたあと、agent に「ICM this」「structure this for agents」「build me a workspace for X」のように頼む。",
+  "use_cases": [
+    "運用手順や調査作業を、agent が毎回読むフォルダと markdown に整理するのに使えそう",
+    "散らばった runbook や社内メモの置き場を、agent が迷わない構造に作り直すのに使えそう",
+    "agent に渡す文脈の分け方の考え方の参考になりそう"
+  ],
+  "for_whom": "Claude Code などの agent に任せる作業を、コードではなくフォルダと markdown で組み立てたい人",
+  "similar": [
+    "CLAUDE.md や AGENTS.md の手書き：文脈を agent に渡す点は近い。こちらは構造の設計手順まで含む",
+    "LangGraph などの multi-agent framework：役割は近いが、こちらはコードではなくフォルダ構造で順序と文脈を表す"
+  ],
+  "tech": "中身は `SKILL.md` と references、テンプレートの markdown が中心。スクリプトは標準ライブラリだけの Python 3。Agent Skills の形式。",
+  "caveats": "作られて約5か月（2026年7月）。作者のコミュニティ（skool.com）の案内が README にあり、論文は著者らによるもの。方法論（ICM）の効果は README の主張で、検証はしていない。",
+  "tags": [
+    "AI エージェント",
+    "ドキュメント・知識管理",
+    "自動化・ワークフロー"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README と tree は読んだが、方法の本体である SKILL.md と references の中身は読んでいない。生成されるワークスペースの質は分からない"
+}

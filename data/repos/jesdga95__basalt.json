@@ -1,0 +1,51 @@
+{
+  "repo": "jesdga95/basalt",
+  "summarized_at": "2026-12-07",
+  "short": "basalt は、NVIDIA Blackwell GPU 1枚で LLM を動かすローカル推論エンジン。MoE の experts のうち VRAM に載らない分を system RAM に置いて動かし、OpenAI / Anthropic 互換の API サーバーを立てる。Strata の fork。",
+  "what": "NVIDIA Blackwell 向けのローカル LLM 推論エンジン",
+  "can_do": [
+    "Qwen、DeepSeek、Gemma 4、GLM などの対応モデルをローカルの GPU で動かす",
+    "VRAM に載らない MoE の experts を system RAM に置いて動かす（複数 GPU も使える）",
+    "OpenAI 互換と Anthropic 互換の API サーバー（`basalt serve`）と web UI を提供する",
+    "モデルによっては画像・動画・PDF などの文書を読ませられる",
+    "drafter（投機的デコード用の小モデル）がモデルごとに用意され、既定で有効"
+  ],
+  "install": [
+    "前提：Linux x86-64（AVX2）か Windows 10 1903+ x64 か DGX Spark、NVIDIA Blackwell GPU、CUDA 13、CMake 3.24+、GCC 13+、Python 3.12+",
+    "`git clone https://github.com/jesdga95/basalt && cd basalt`",
+    "`cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DBASALT_MODELS=all`",
+    "`cmake --build build -j`",
+    "`pip install -r requirements.txt`",
+    "ビルド済みアーカイブと Docker イメージも用意されている"
+  ],
+  "how_to_use": "`hf download` でモデルの pack（`.basalt` ファイル）を取得し、`basalt_config.json` にモデルのパスや GPU、port を書いて `bin/basalt serve --config basalt_config.json` で起動する。サーバーは 127.0.0.1 で待ち受ける。",
+  "use_cases": [
+    "手元の Blackwell GPU で、社内向けの OpenAI 互換のローカル LLM エンドポイントを立てるのに使えそう",
+    "GPU メモリに収まらない MoE モデルを RAM 併用で試す用途に使えそう",
+    "`serve` に prometheus 連携のコードがあるので、推論サーバーの監視の例として参考になりそう"
+  ],
+  "for_whom": "Blackwell 世代の NVIDIA GPU を持ち、大きめの LLM をローカルで動かしたい人",
+  "similar": [
+    "llama.cpp：ローカル推論という用途は近い。こちらは Blackwell（sm_120）専用で、モデルごとの pack 形式を使う",
+    "vLLM：API サーバーという点は近い。こちらは1台のマシンでの利用が中心",
+    "Strata：fork 元のプロジェクト"
+  ],
+  "tech": "C++20 と CUDA（sm_120 / Arm64 は 121）、サーバー部は Python（numpy、jinja2、pillow など）。CMake でビルド。Linux / Windows x64 / DGX Spark。Docker イメージあり。",
+  "caveats": "NVIDIA Blackwell GPU と CUDA 13 が必須で、それ以外の GPU は対象外（Ada は peer 用の experts としてのみ任意）。prebuilt の Linux は glibc 2.38 が要り Ubuntu 22.04 では動かない。作られて約2か月でリリースは 0.7.x。直近のリリースでも長い prompt の欠落などの不具合修正があり、成熟途上と思われる。モデルの pack は別途ダウンロードが要り、容量が大きい（例：46GB 級）。",
+  "tags": [
+    "LLM",
+    "機械学習",
+    "セルフホスト"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:requirements.txt",
+    "manifest:CMakeLists.txt",
+    "manifest:Dockerfile",
+    "release"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}
