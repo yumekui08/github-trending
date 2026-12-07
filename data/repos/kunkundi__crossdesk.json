@@ -1,0 +1,47 @@
+{
+  "repo": "kunkundi/crossdesk",
+  "summarized_at": "2026-12-07",
+  "short": "crossdesk は、デスクトップ、ブラウザ、モバイル、ターミナルから別のコンピュータを操作する、軽量でクロスプラットフォームのリモートデスクトップ。複数台を並べて見る DeskHub と、自前のサーバーでの運用に対応する。",
+  "what": "Web クライアントもあるクロスプラットフォームのリモートデスクトップ",
+  "can_do": [
+    "Windows、macOS、Linux のデスクトップを、PC、ブラウザ、iOS / Android から操作する",
+    "9桁の ID とパスワードで接続する。LAN では IP とポートで直接つなぐ（クラウドの signaling 不要）",
+    "DeskHub で複数台のライブ表示、グループ入力、ファイルの一括配布をする",
+    "H.265 / H.264 / AV1 の映像、音声、最大 144 FPS、ファイル転送、クリップボードに対応する",
+    "ターミナル用 CLI と、Codex などから操作する MCP がある（開発中）"
+  ],
+  "install": [
+    "Windows：website か GitHub Releases の installer / portable を使う",
+    "macOS（14.0+）：`.pkg`（Intel / Apple Silicon）",
+    "Linux（Ubuntu 20.04+）：`crossdesk-linux-…deb`（既存のデスクトップ用）か `crossdesk-virtual-desktop-xfce-…deb`（サーバー用）",
+    "Web：https://web.crossdesk.cn/ をブラウザで開く（インストール不要。操作する側のみ）",
+    "ソースからのビルドは Xmake 3.1.1 以上"
+  ],
+  "how_to_use": "操作される側で CrossDesk を起動して ID モードにし、Local Desktop に出る9桁の ID とパスワードを確認する。操作する側で ID を入れて Connect し、パスワードを入力する。LAN なら Direct IP モードで `IP:ポート`（既定は 52888）と6文字のパスワードを使う。",
+  "use_cases": [
+    "自宅や検証環境の Linux デスクトップ、GUI 付きの機器に、ブラウザからつなぐのに使えそう",
+    "self-host した TURN / signaling 付きの構成で、社内向けのリモート操作に使えそう",
+    "複数の検証機を DeskHub で並べて監視する用途に使えそう"
+  ],
+  "for_whom": "リモートデスクトップを自前で運用したい人、またはブラウザやモバイルから手軽に PC を操作したい人",
+  "similar": [
+    "RustDesk：self-host できるリモートデスクトップで、用途は近い",
+    "TeamViewer、AnyDesk：用途は近いが商用のサービス",
+    "Apache Guacamole：ブラウザからの操作は近い。こちらは専用のクライアントと WebRTC を使う"
+  ],
+  "tech": "C++（xmake でビルド）、WebRTC 系の自作ライブラリ MiniRTC、libdatachannel、GUI は Slint。Windows / macOS / Linux、iOS、Android、HarmonyOS（開発中）、Web。",
+  "caveats": "ライセンスは README と badge では GPL-3.0-only（GitHub の meta では判定不能の NOASSERTION）。CLI、MCP、HarmonyOS は開発中で、リリース版に含まれないことがある。README の上部は LLM API 中継サービスのスポンサー広告。公式のサーバーや Web クライアントは作者のサービス（crossdesk.cn）で、self-host するなら docs/SELF_HOSTING の手順に従う必要がある。ドキュメントの一部は中国語のみ。",
+  "tags": [
+    "デスクトップアプリ",
+    "ネットワーク",
+    "セルフホスト"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "release"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}
