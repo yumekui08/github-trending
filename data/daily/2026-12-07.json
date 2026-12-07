@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-07",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "language": "C++",
+      "stars": 54047,
+      "stars_today": 1170,
+      "status": "continuing"
+    },
+    {
+      "rank": 2,
+      "repo": "bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "stars": 91721,
+      "stars_today": 276,
+      "status": "continuing"
+    },
+    {
+      "rank": 3,
+      "repo": "andrewyng/openworker",
+      "description": "",
+      "language": "Python",
+      "stars": 21410,
+      "stars_today": 427,
+      "status": "continuing"
+    },
+    {
+      "rank": 4,
+      "repo": "jundot/omlx",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "language": "Python",
+      "stars": 24773,
+      "stars_today": 306,
+      "status": "continuing"
+    },
+    {
+      "rank": 5,
+      "repo": "jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "language": "C++",
+      "stars": 3455,
+      "stars_today": 304,
+      "status": "new"
+    },
+    {
+      "rank": 6,
+      "repo": "Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "stars": 32613,
+      "stars_today": 702,
+      "status": "continuing"
+    },
+    {
+      "rank": 7,
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "stars": 61374,
+      "stars_today": 405,
+      "status": "continuing"
+    },
+    {
+      "rank": 8,
+      "repo": "RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "language": "Python",
+      "stars": 7372,
+      "stars_today": 2723,
+      "status": "new"
+    },
+    {
+      "rank": 9,
+      "repo": "unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "stars": 81685,
+      "stars_today": 476,
+      "status": "continuing"
+    },
+    {
+      "rank": 10,
+      "repo": "thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": 19382,
+      "stars_today": 1056,
+      "status": "continuing"
+    },
+    {
+      "rank": 11,
+      "repo": "ArnasDon/wacrm",
+      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "language": "TypeScript",
+      "stars": 3601,
+      "stars_today": 357,
+      "status": "continuing"
+    },
+    {
+      "rank": 12,
+      "repo": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 7861,
+      "stars_today": 73,
+      "status": "continuing"
+    }
+  ],
+  "errors": []
+}
