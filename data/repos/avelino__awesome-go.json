@@ -1,0 +1,38 @@
+{
+  "repo": "avelino/awesome-go",
+  "summarized_at": "2026-12-08",
+  "short": "awesome-go は、Go のフレームワーク、ライブラリ、ソフトウェアを分野別に集めた awesome リスト。README がそのまま一覧で、サイト awesome-go.com の元になっている。",
+  "what": "Go のライブラリやツールを集めた awesome リスト",
+  "can_do": [
+    "Go のライブラリ・フレームワーク・ツールを、分野ごとの節にまとめている",
+    "Actor Model、Artificial Intelligence、Audio and Music、Authentication and Authorization、Blockchain、Bot Building、Build Automation、Command Line などの分類がある",
+    "追加は pull request で受け付け、CONTRIBUTING に基準がある",
+    "メンテされていないものは PR で外す運用と書かれている"
+  ],
+  "install": [],
+  "how_to_use": "README.md の Contents から分野を選び、使いたいライブラリを探す。サイト版は awesome-go.com。",
+  "use_cases": [
+    "Go でツールを書くときに、使えるライブラリを分野別に探すのに使えそう",
+    "社内の Go プロジェクトで、ライブラリを選ぶ候補を洗い出すのに使えそう"
+  ],
+  "for_whom": "Go で開発する人。使えるライブラリを探したい人",
+  "similar": [
+    "pkg.go.dev：公式のパッケージ検索。こちらは人が選んだ一覧",
+    "awesome-python：形式は同じで、対象が Python"
+  ],
+  "tech": "Go（サイト生成用の main.go と go.mod がある）。リストの実体は Markdown。",
+  "caveats": "リンク集で、各項目の品質や最新性を保証するものではない。数が多く、古い項目が残っている可能性がある。スポンサーの掲載がある。",
+  "tags": [
+    "ライブラリ・SDK",
+    "言語・ランタイム",
+    "学習資料"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:go.mod"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}

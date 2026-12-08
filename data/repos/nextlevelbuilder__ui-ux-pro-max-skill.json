@@ -1,0 +1,44 @@
+{
+  "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+  "summarized_at": "2026-12-08",
+  "short": "ui-ux-pro-max-skill は、AI coding agent に UI / UX の設計知識を与える skill。要件から配色・フォント・レイアウト・スタイルを選んで design system を出し、Claude Code、Cursor、Codex など多くの agent に入れられる。",
+  "what": "AI agent に UI/UX の設計指針を与える skill",
+  "can_do": [
+    "プロジェクトの要件から、パターン・スタイル・配色・フォント・効果をまとめた design system を生成する",
+    "約80種の UI スタイルや多数の推論ルールを、検索できるデータとして持つ（README の数値）",
+    "BM25 による検索で、agent が必要な指針を引ける",
+    "Claude Code、Cursor、Windsurf、Copilot、Codex CLI、Gemini CLI など多くの agent に入れられる",
+    "Claude Code の plugin、`gh skill install`、npm の CLI のいずれでも入れられる"
+  ],
+  "install": [
+    "`/plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill`",
+    "`/plugin install ui-ux-pro-max@ui-ux-pro-max-skill`",
+    "`npm install -g ui-ux-pro-max-cli`",
+    "`uipro init --ai claude`（プロジェクトのディレクトリで実行。claude を cursor などに変えられる）"
+  ],
+  "how_to_use": "Claude Code では plugin を入れたあと、UI の作成を頼むと skill が使われる。他の agent は、プロジェクトで `uipro init --ai <agent名>` を実行する。",
+  "use_cases": [
+    "Web の管理画面や社内ツールの見た目を、agent に整えさせるときの下地に使えそう",
+    "Markdown とデータで作る skill の構成の参考になりそう"
+  ],
+  "for_whom": "agent に画面を作らせていて、見た目が毎回ばらつくのが気になる人",
+  "similar": [
+    "Anthropic の frontend-design skill など：agent に見た目の指針を与える点は同じ。こちらは検索できるデータが大きい",
+    "shadcn/ui、Tailwind：実装側の部品。こちらは設計判断を agent に渡す"
+  ],
+  "tech": "Python 3（検索スクリプト）と Markdown / CSV のデータ。npm の CLI（ui-ux-pro-max-cli）。MIT。",
+  "caveats": "生成されるのは設計の提案で、品質は agent と要件の書き方に依ると思われる。README の数値は作者の自己申告。README に別製品（3Dviz Pro Max）の宣伝と寄付の案内がある。スター数に対して中身の検証は調べていない。",
+  "tags": [
+    "AI エージェント",
+    "開発ツール",
+    "Web"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "release"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README とリリースノートを読んだが、skill の実際の出力や検索データの中身は読んでおらず、機能は README の記述に依る"
+}

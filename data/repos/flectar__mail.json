@@ -1,0 +1,45 @@
+{
+  "repo": "flectar/mail",
+  "summarized_at": "2026-12-08",
+  "short": "Flectar Mail は、メール・カレンダー・連絡先を1つにまとめた、Rust 製のネイティブなメールクライアント。ブラウザ engine を使わず、アイドル時のメモリは約 20 MB とされる。",
+  "what": "Rust 製の軽量なメール・カレンダークライアント",
+  "can_do": [
+    "IMAP、POP3、SMTP、JMAP、CalDAV、CardDAV に対応し、Gmail や Outlook も使える",
+    "メール、カレンダー、連絡先を1つのアプリで扱う",
+    "メールとカレンダーをローカルに保存し、オフラインでも使える",
+    "メールの HTML を WebView を使わず Rust の renderer で描画する（実験的）",
+    "外部画像は既定でブロックして、トラッキングピクセルを防ぐ",
+    "Windows、macOS、Linux、Android、iOS で動く。設定を端末間で同期する Flectar Mail Sync がある（end-to-end 暗号化と書かれている）"
+  ],
+  "install": [
+    "プレビュー版は GitHub Releases から入手する",
+    "ソースからは `cargo run --bin flectar-mail` で動かす",
+    "Linux の keyring、Flatpak、RPM などの詳細は docs/install.md にある"
+  ],
+  "how_to_use": "GitHub Releases から自分の OS 用のビルドを入れ、起動してアカウントを追加する。Gmail / Outlook のサインインは、OAuth のキーがないビルドでは無効になる。",
+  "use_cases": [
+    "Thunderbird の代わりに、メモリが少ないクライアントを試すのに使えそう",
+    "Rust と Slint で作るデスクトップ・モバイル兼用アプリの参考になりそう"
+  ],
+  "for_whom": "メールクライアントのメモリや起動の遅さが気になる人。IMAP / JMAP を使う人",
+  "similar": [
+    "Thunderbird：機能は近い。こちらは Rust 製でメモリが少ないと主張している",
+    "Geary、Evolution：Linux のメールクライアント。こちらはモバイルにも対応"
+  ],
+  "tech": "Rust（edition 2024 相当、1.95 以上）。UI は Slint、メールの描画は Blitz。Windows / macOS / Linux / Android / iOS。リポジトリは約 320MB で、patch 済みの依存を多数含む。",
+  "caveats": "beta 1（0.1.0-beta.1）で、まだ安定版ではない。HTML メールの描画は実験的で、複雑なメールは崩れうる。メモリの比較は作者自身の測定。AGPL-3.0 で、LICENSES に複数のライセンスが混在する。作られて約3か月。Gmail / Outlook の OAuth は、キーを設定したビルドが要る。",
+  "tags": [
+    "デスクトップアプリ",
+    "モバイル",
+    "その他"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:Cargo.toml",
+    "release"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README とリリースノートを読んだが、実際に動かしておらず、性能の数値は README の自己申告のまま。AI 機能（opt-in）の中身も調べていない"
+}

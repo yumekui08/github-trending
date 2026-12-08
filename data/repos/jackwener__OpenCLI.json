@@ -1,0 +1,48 @@
+{
+  "repo": "jackwener/OpenCLI",
+  "summarized_at": "2026-12-08",
+  "short": "OpenCLI は、ログイン済みの Chrome を AI agent や人間が CLI から操作できるようにするツール。170 以上のサイト別 adapter と、汎用のブラウザ操作コマンドを持つ。",
+  "what": "サイトを CLI 化し、ログイン済み Chrome を操作する CLI",
+  "can_do": [
+    "Bilibili、Zhihu、Reddit、HackerNews、Twitter/X など170以上のサイトを、決まった形のコマンドで操作・取得できる",
+    "`opencli browser` で、ログイン済みの Chrome の画面を開く・クリック・入力・抽出・スクリーンショットできる",
+    "出力は既定で JSON（`ok` / `data` / `error`）で、agent が扱いやすい",
+    "Claude Code や Cursor に opencli-browser の skill を入れ、任意のサイトを操作させられる",
+    "opencli-adapter-author の skill で、新しいサイト用の adapter を書ける",
+    "Cookie を書き出さず、LLM を内蔵しないので、トークンを消費しないと書かれている"
+  ],
+  "install": [
+    "Node.js 20.18.1 以上が必要",
+    "`npm install -g @jackwener/opencli`",
+    "Chrome Web Store から Browser Bridge 拡張機能を入れる（手動の場合は Releases の zip を展開して読み込む）",
+    "macOS / Windows ならデスクトップ版の OpenCLIApp（opencli.info/download）が推奨とある"
+  ],
+  "how_to_use": "`opencli doctor` で接続を確認する。`opencli list --site github` で使えるコマンドを見て、`opencli browser open <URL> --session <名前>` でページを開く。",
+  "use_cases": [
+    "ブラウザ経由でしか見られない管理画面の情報を、agent に取得させるのに使えそう",
+    "ログイン済みのブラウザ操作を、スクリプトや定期処理に組み込むのに使えそう"
+  ],
+  "for_whom": "AI agent にブラウザ操作をさせたい人。Web サービスの情報を CLI で取りたい人",
+  "similar": [
+    "Playwright MCP：ブラウザ操作を agent に渡す点は同じ。こちらはログイン済みの Chrome を使う",
+    "browser-use：LLM を使ってブラウザを操作する。こちらは LLM を内蔵しない",
+    "agent-browser：README が代替として比較している"
+  ],
+  "tech": "JavaScript / TypeScript の Node.js 製 CLI（ESM）。Chrome の拡張機能と、ローカルの daemon を使う。Chrome または Chromium が要る。Apache-2.0。",
+  "caveats": "v2.0 系で CLI の構文と JSON 出力が大きく変わった（README より）。ログイン済みのブラウザを操作するため、agent に渡す権限が大きい。サイトの仕様変更で adapter が壊れうる。多くのサイトの自動操作は、各サービスの利用規約に注意が要ると思われる。README に NiuProxy の広告がある。作られて約9か月。",
+  "tags": [
+    "CLI",
+    "AI エージェント",
+    "自動化・ワークフロー",
+    "Web"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:package.json",
+    "release"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README と package.json を読んだが、実際に動かしておらず、170 の adapter の中身と各サイトでの動作は確認していない"
+}
