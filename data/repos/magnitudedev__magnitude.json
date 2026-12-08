@@ -1,0 +1,48 @@
+{
+  "repo": "magnitudedev/magnitude",
+  "summarized_at": "2026-12-08",
+  "short": "Magnitude は、GPU・RAM・SSD にモデルを分散して、大きなオープンモデルを普通の Mac / PC で動かす推論エンジン。MoE の expert を SSD から先読みして VRAM を超えるモデルを扱い、Pi、OpenCode、Codex など既存の agent から使える。",
+  "what": "普通の Mac / PC で大きなモデルを動かす推論エンジン",
+  "can_do": [
+    "GPU の VRAM、RAM、NVMe SSD の3層にモデルを置き、MoE の expert を SSD→RAM→VRAM と先読みして動かす",
+    "Apple Silicon、NVIDIA、AMD、Intel の GPU、または CPU のみで動作する",
+    "モデルごと・チップごとに kernel を自動で調整し、speculative decoding 用の drafter を組み合わせる",
+    "Hugging Face の GGUF モデル（対応 family のもの）を実行できる",
+    "OpenAI 互換 API を出し、ワンクリックで Pi、OpenCode、Codex、Claude Code、Cline などに接続できる",
+    "複数 GPU での推論（tensor / expert parallel）に対応（リリースノートより）"
+  ],
+  "install": [
+    "`curl -fsSL https://magnitude.dev/install.sh | sh`（macOS / Linux、CLI のみ）",
+    "`irm https://magnitude.dev/install.ps1 | iex`（Windows PowerShell、CLI のみ）",
+    "デスクトップアプリは magnitude.dev から macOS / Windows / Linux のインストーラーを入手",
+    "Docker の手順は公式 docs にある"
+  ],
+  "how_to_use": "CLI のみ入れた場合の起動コマンドは README に書かれておらず、docs.magnitude.dev の installation / CLI only の節を見る。デスクトップアプリは、起動すると自分のマシンに合うモデルを推奨してくれる。",
+  "use_cases": [
+    "GPU が1枚しかない検証機や手元の PC で、ローカル LLM を OpenAI 互換 API として立てるのに使えそう",
+    "社内で外に出せないコードを agent に読ませる、完全ローカルの推論基盤の候補になりそう",
+    "NVMe の速度や RAM 量で速度がどう変わるかを見る、ハードウェア検証の題材になりそう"
+  ],
+  "for_whom": "手元のハードウェアで大きなオープンモデルを動かしたい人。ローカル LLM の推論基盤を試したい人",
+  "similar": [
+    "llama.cpp：同じく GGUF を動かすローカル推論。こちらは MoE の expert を SSD から先読みする点が売り",
+    "Ollama：手軽にローカルで LLM を動かす点は近い。こちらは VRAM に収まらないモデルの扱いが特徴",
+    "vLLM：推論サーバーという点は近いが、vLLM は主に GPU サーバー向け"
+  ],
+  "tech": "Rust 製のエンジン本体に、TypeScript（bun workspace）の CLI・desktop（Electron）・web がある。CUDA、Metal、Vulkan、CPU の backend を持つ。macOS / Windows / Linux（x64、ARM64）で動く。Apache-2.0。",
+  "caveats": "作られて約6か月で、リリースは 0.3.x 台。速度の主張（他のエンジンより速い）は README の自己申告で、benchmark は自前のもの。速度は NVMe SSD の性能に左右されると書かれている。対応する model family は限られる。",
+  "tags": [
+    "LLM",
+    "インフラ・運用",
+    "セルフホスト"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:package.json",
+    "release"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README とリリースノートを読んだが、実機での速度や、CLI のみの使い方（コマンド名）は docs を読んでおらず確認していない"
+}
