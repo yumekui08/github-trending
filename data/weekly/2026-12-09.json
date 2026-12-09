@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-09",
+  "period": "weekly",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "language": null,
+      "stars": 137677,
+      "stars_period": 7273
+    },
+    {
+      "rank": 2,
+      "repo": "anthropics/formal-math",
+      "description": "",
+      "language": "Lean",
+      "stars": 2330,
+      "stars_period": 804
+    },
+    {
+      "rank": 3,
+      "repo": "p-e-w/heretic",
+      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "language": "Python",
+      "stars": 46469,
+      "stars_period": 1942
+    },
+    {
+      "rank": 4,
+      "repo": "jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "language": "C++",
+      "stars": 4690,
+      "stars_period": 1879
+    },
+    {
+      "rank": 5,
+      "repo": "stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "stars": 167127,
+      "stars_period": 17137
+    },
+    {
+      "rank": 6,
+      "repo": "andrewyng/openworker",
+      "description": "",
+      "language": "Python",
+      "stars": 22274,
+      "stars_period": 2300
+    },
+    {
+      "rank": 7,
+      "repo": "magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "stars": 13450,
+      "stars_period": 3172
+    },
+    {
+      "rank": 8,
+      "repo": "bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "stars": 92233,
+      "stars_period": 1486
+    },
+    {
+      "rank": 9,
+      "repo": "jundot/omlx",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "language": "Python",
+      "stars": 25186,
+      "stars_period": 1007
+    },
+    {
+      "rank": 10,
+      "repo": "mvanhorn/last30days-skill",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "language": "Python",
+      "stars": 82484,
+      "stars_period": 3692
+    },
+    {
+      "rank": 11,
+      "repo": "kunkundi/crossdesk",
+      "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
+      "language": "C++",
+      "stars": 12837,
+      "stars_period": 2514
+    },
+    {
+      "rank": 12,
+      "repo": "zhouxiaoka/autoclip",
+      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "language": "Python",
+      "stars": 23438,
+      "stars_period": 3360
+    },
+    {
+      "rank": 13,
+      "repo": "cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "stars": 22600,
+      "stars_period": 1782
+    },
+    {
+      "rank": 14,
+      "repo": "cathrynlavery/diagram-design",
+      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "language": "HTML",
+      "stars": 80873,
+      "stars_period": 3943
+    },
+    {
+      "rank": 15,
+      "repo": "Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "stars": 33415,
+      "stars_period": 2408
+    }
+  ]
+}
