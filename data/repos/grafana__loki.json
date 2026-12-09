@@ -1,0 +1,40 @@
+{
+  "repo": "grafana/loki",
+  "summarized_at": "2026-12-09",
+  "short": "loki は、ログを集めて保管・検索する log aggregation system。ログの中身は index せず、Prometheus と同じ label だけを index するので、運用が簡単で安く済む設計。",
+  "what": "label だけを index するログ基盤",
+  "can_do": [
+    "ログを stream ごとの label で整理し、圧縮して保管する（全文 index はしない）",
+    "Prometheus と同じ label でログを引き、メトリクスとログを行き来できる",
+    "Kubernetes の Pod ログを保管する（Pod の label などの metadata を自動で取り込む）",
+    "Grafana の data source として、ログを検索・表示する",
+    "水平スケール、高可用性、multi-tenant に対応する",
+    "LogCLI（CLI から検索）、Docker driver、Loki Canary（ログ欠落の監視）などが用意されている"
+  ],
+  "install": [],
+  "how_to_use": "公式ドキュメントの Installing Loki と Getting Started（grafana.com/docs/loki/latest/）に従って入れる。ログの収集には Alloy（agent）を使い、閲覧には Grafana を使う構成。README にはインストールのコマンドはない。",
+  "use_cases": [
+    "Prometheus と Grafana を使っている環境に、ログの基盤を足すのに使えそう",
+    "Kubernetes のログを、全文検索基盤より低い運用コストで貯めるのに使えそう",
+    "label で絞り込む使い方が中心になるため、全文検索が要る用途とは使い分けが要ると思われる"
+  ],
+  "for_whom": "Prometheus と Grafana で監視していて、ログも同じ流儀で扱いたいインフラ担当のエンジニア",
+  "similar": [
+    "Elasticsearch / OpenSearch：全文 index を作る。Loki は metadata だけを index するので軽いが、全文検索は苦手と思われる",
+    "Promtail：Loki の旧 agent。現在は feature complete で、開発は Alloy に移っている"
+  ],
+  "tech": "Go。単一の binary で動く（README）。収集は Grafana Alloy、表示は Grafana（v6.0 以上）。Kubernetes と Helm での構成が想定されている。",
+  "caveats": "ライセンスは AGPL-3.0（ネットワーク経由で使う場合のソース公開義務に注意）。2026年3月16日から Helm chart が grafana-community/helm-charts に fork され、このリポジトリの chart は GEL（有償版）利用者向けの保守のみ。agent は Promtail から Alloy に替わっている。最新は v3.7.11。",
+  "tags": [
+    "監視・可観測性",
+    "インフラ・運用",
+    "セルフホスト"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "release"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}

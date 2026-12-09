@@ -1,0 +1,47 @@
+{
+  "repo": "helm/helm",
+  "summarized_at": "2026-12-09",
+  "short": "helm は、Kubernetes のアプリを Chart というパッケージにまとめて、インストール・更新・削除を管理する Go 製の CLI。apt や Homebrew の Kubernetes 版にあたる。",
+  "what": "Kubernetes 向けのパッケージマネージャー CLI",
+  "can_do": [
+    "Chart（Chart.yaml とテンプレート化した Kubernetes manifest の一式）から、アプリを Kubernetes にインストールする",
+    "公開されている Chart を探して使う（ArtifactHub など）",
+    "自作アプリを Chart にして共有する",
+    "インストールしたものを release として管理し、更新やバージョン管理をする",
+    "テンプレートを描画して Kubernetes API に送る。手元でも CI/CD でも動く"
+  ],
+  "install": [
+    "`brew install helm`",
+    "`choco install kubernetes-helm`",
+    "`winget install Helm.Helm`",
+    "`snap install helm --classic`",
+    "Releases ページの binary を展開し、PATH に置く方法もある"
+  ],
+  "how_to_use": "公式の Quick Start Guide（helm.sh/docs/intro/quickstart）に沿って、公開 Chart を入れるところから始める。README には具体的なコマンド例がないため、使い方の詳細は公式ドキュメントを見る必要がある。",
+  "use_cases": [
+    "Kubernetes 上のミドルウェアを、Chart で再現可能な形で入れるのに使えそう",
+    "社内アプリの manifest をテンプレート化し、環境ごとの差を values で切り替えるのに使えそう",
+    "CI/CD から Kubernetes へデプロイする手順の一部に使えそう"
+  ],
+  "for_whom": "Kubernetes 上のアプリのインストールや更新を、手書きの manifest ではなくパッケージ単位で管理したい人",
+  "similar": [
+    "Kustomize：manifest をテンプレートではなく重ね合わせで管理する。こちらはパッケージ配布と release 管理まで含む",
+    "apt / Homebrew：パッケージ管理の考え方は同じ。対象が Kubernetes"
+  ],
+  "tech": "Go（go.mod は go 1.27.0、モジュール名は helm.sh/helm/v4）。Kubernetes API に接続して使う。Linux、macOS、Windows 向けの binary がある。",
+  "caveats": "最新は v4 系で main ブランチ。v3 は dev-v3 ブランチで保守のみ（バグ修正は2026年7月まで、セキュリティ修正は2026年11月まで）。最新の v4.3.3 はセキュリティ修正のリリースで、更新が勧められている。CNCF のプロジェクトで、Apache-2.0。",
+  "tags": [
+    "コンテナ・Kubernetes",
+    "インフラ・運用",
+    "CLI"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:go.mod",
+    "release"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}

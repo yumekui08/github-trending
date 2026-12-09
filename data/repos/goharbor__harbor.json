@@ -1,0 +1,43 @@
+{
+  "repo": "goharbor/harbor",
+  "summarized_at": "2026-12-09",
+  "short": "harbor は、container image と Helm chart などの OCI artifact を保管する、セルフホストの container registry。アクセス制御、脆弱性スキャン、署名、レプリケーションなどの管理機能を持つ。",
+  "what": "アクセス制御と脆弱性スキャン付きの container registry",
+  "can_do": [
+    "container image と Helm chart を project 単位で保管し、role based access control で権限を分ける",
+    "policy（repository、tag、label の filter）に基づき、複数の registry 間で image を複製する",
+    "image の脆弱性を定期的にスキャンし、脆弱な image の deploy を policy で防ぐ",
+    "LDAP/AD や OIDC と連携して認証する（OIDC では SSO も可能）",
+    "不要な image の削除と garbage collection で容量を空ける",
+    "Web UI での閲覧・検索、監査ログ、REST API（Swagger UI つき）",
+    "Docker compose か Helm chart で deploy する"
+  ],
+  "install": [],
+  "how_to_use": "Releases から installer をダウンロードし、公式の Installation & Configuration Guide（goharbor.io/docs/latest/install-config/）に従って入れる。Kubernetes に入れるときは別リポジトリの Harbor chart（goharbor/harbor-helm）を使う。README にはインストールのコマンドはない。",
+  "use_cases": [
+    "社内で使う container image の置き場として、外部の registry への依存を減らすのに使えそう",
+    "image の脆弱性スキャンと deploy 制限を、registry 側で一括して行うのに使えそう",
+    "複数拠点やクラウド間で image を複製する構成に使えそう"
+  ],
+  "for_whom": "社内で container registry を運用し、権限管理や脆弱性対策も registry に持たせたいインフラ担当のエンジニア",
+  "similar": [
+    "Docker Distribution（registry:2）：Harbor の土台。保管だけで、認証や UI、スキャンは薄い",
+    "GitLab Container Registry、Amazon ECR：registry として近い。Harbor は単体でセルフホストできる"
+  ],
+  "tech": "Go が中心（README と tree から。go.mod は集められていない）。Linux ホストで docker 20.10.10 以上と docker-compose 1.18.0 以上が要る。Kubernetes には Helm chart で入れる。",
+  "caveats": "main ブランチは不安定または壊れていることがあるので、release を使うよう README に書かれている。CNCF の graduated project で、Apache-2.0。v2.15.0 から release の artifact に Cosign の署名がある。最新は v2.15.5。",
+  "tags": [
+    "コンテナ・Kubernetes",
+    "インフラ・運用",
+    "セキュリティ",
+    "セルフホスト"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "release"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}

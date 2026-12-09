@@ -1,0 +1,42 @@
+{
+  "repo": "rancher/rancher",
+  "summarized_at": "2026-12-09",
+  "short": "rancher は、複数の Kubernetes クラスタを一か所から管理するコンテナ管理プラットフォーム。Docker の container 1つで管理サーバーを立ち上げられる。開発元は SUSE。",
+  "what": "Kubernetes クラスタを管理するセルフホストのプラットフォーム",
+  "can_do": [
+    "Kubernetes クラスタを、場所を問わず作成・運用する（README の説明）",
+    "管理サーバーを Docker の container 1つで起動し、ブラウザから使う",
+    "Helm などの本番向けのインストール方法も用意されている（詳細は公式ドキュメント）",
+    "AWS Marketplace で SUSE Rancher for EKS として提供されている"
+  ],
+  "install": [
+    "`sudo docker run -d --restart=unless-stopped -p 80:80 -p 443:443 --privileged rancher/rancher`"
+  ],
+  "how_to_use": "上のコマンドで起動したら、ブラウザで https://localhost を開く。本番向けの導入や更新は公式ドキュメントの Installing/Upgrading Rancher を見る。",
+  "use_cases": [
+    "複数の Kubernetes クラスタを1つの画面で管理するのに使えそう",
+    "検証用に、Docker 1つで管理サーバーを立てて試すのに使えそう",
+    "チームごとにクラスタの権限を分けた運用に使えそう"
+  ],
+  "for_whom": "複数の Kubernetes クラスタを運用するインフラ担当のエンジニア",
+  "similar": [
+    "OpenShift：コンテナ基盤として近い。こちらは既存の Kubernetes を束ねて管理する立場",
+    "Portainer：Docker や Kubernetes の GUI 管理ツール。用途は近い"
+  ],
+  "tech": "Go（go.mod は go 1.27.4）。Docker image（rancher/rancher）で配布。対応 OS とハードウェア要件は公式の Support Matrix を見る。",
+  "caveats": "Quick Start の `--privileged` は強い権限なので、検証用と考えるのがよいと思われる。このリポジトリは packaging 用の meta-repo で、コードの大部分はほかのリポジトリにもある。最新は v2.16.0。release の注意書きに、AD FS 認証で v2.10.1 以降に更新すると手動対応が要る問題の案内がある。Apache-2.0。",
+  "tags": [
+    "コンテナ・Kubernetes",
+    "インフラ・運用",
+    "セルフホスト"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:go.mod",
+    "release"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}
