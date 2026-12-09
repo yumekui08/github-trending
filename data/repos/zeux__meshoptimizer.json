@@ -1,0 +1,44 @@
+{
+  "repo": "zeux/meshoptimizer",
+  "summarized_at": "2026-12-09",
+  "short": "meshoptimizer は、3D の triangle mesh を GPU で速く描画でき、データも小さくなるように最適化する C/C++ ライブラリ。glTF を最適化する CLI の gltfpack も同梱されている。",
+  "what": "3D mesh の最適化・圧縮をする C/C++ ライブラリ",
+  "can_do": [
+    "vertex buffer の重複を除く indexing（remap table の生成と適用）",
+    "vertex cache、overdraw、vertex fetch の最適化で、GPU の描画効率を上げる",
+    "vertex の quantization や index の filtering で、データ量を減らす",
+    "mesh の simplification（頂点数を減らす）。v1.3 では voxel remeshing や normal 生成が追加された",
+    "gltfpack（CLI）で glTF ファイルを自動で最適化する",
+    "C のヘッダ経由で他の言語から使える（Rust の meshopt crate、JavaScript の meshoptimizer.js がある）"
+  ],
+  "install": [
+    "`git clone -b v1.3 https://github.com/zeux/meshoptimizer.git`"
+  ],
+  "how_to_use": "`src/meshoptimizer.h` を `#include` し、必要な `src/*.cpp` をビルドに足す（CMake でも可）。README の Core pipeline の順（indexing → vertex cache → overdraw → vertex fetch → quantization）に、`meshopt_generateVertexRemap` などを呼ぶ。順序が重要とされている。",
+  "use_cases": [
+    "自作の 3D viewer やゲームエンジンに組み込み、読み込む mesh を軽くするのに使えそう",
+    "glTF の資産を、配信前に gltfpack で一括して小さくするのに使えそう",
+    "Web 向け 3D 配信のデータ量削減に使えそう"
+  ],
+  "for_whom": "3D 描画やゲーム、glTF の配信を扱い、mesh のデータを軽くしたい開発者。インフラ寄りの用途とは距離がある",
+  "similar": [
+    "Draco（Google）：mesh の圧縮ライブラリ。meshoptimizer は GPU 描画の効率化も対象にしている",
+    "glTF-Transform：glTF の加工ツール。用途は一部重なる"
+  ],
+  "tech": "C++（ヘッダは C 互換）。CMake 3.5 以上でビルドでき、特別な設定なしに主要な compiler でビルドできると README にある。gltfpack の texture 圧縮には Basis Universal や libwebp を別に指定する。",
+  "caveats": "インフラやサーバー運用向けではなく、3D グラフィックス寄りのライブラリ。アルゴリズムの順序を守らないと効果が落ちる。gltfpack は native binary が推奨で、npm package もある。MIT。",
+  "tags": [
+    "ライブラリ・SDK",
+    "音声・画像・動画",
+    "ゲーム"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:CMakeLists.txt",
+    "release"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}

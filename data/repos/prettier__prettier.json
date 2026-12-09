@@ -1,0 +1,42 @@
+{
+  "repo": "prettier/prettier",
+  "summarized_at": "2026-12-09",
+  "short": "prettier は、コードを構文解析して独自の規則で整形し直す code formatter。JavaScript、TypeScript、CSS、HTML、Markdown、YAML など多くの言語に対応し、行の最大幅を見て折り返す。",
+  "what": "多言語対応の opinionated なコード整形ツール",
+  "can_do": [
+    "JavaScript、TypeScript、Flow、JSX、JSON を整形する",
+    "CSS、SCSS、Less を整形する",
+    "HTML、Vue、Angular のテンプレートを整形する",
+    "GraphQL、Markdown、YAML を整形する",
+    "エディタの保存時、pre-commit hook、CI（差分の一覧を出す）から使える",
+    "plugin で対応言語を増やせる"
+  ],
+  "install": [],
+  "how_to_use": "README にはインストールや実行のコマンドがなく、公式ドキュメント（prettier.io/docs/install、CLI の節）に案内されている。エディタ連携、pre-commit hook、CI での利用方法も同じドキュメントにある。",
+  "use_cases": [
+    "チームのコード style の議論を、整形ツールに任せて減らすのに使えそう",
+    "CI で整形漏れを検出して、レビューでの style 指摘をなくすのに使えそう",
+    "設定ファイル（YAML、JSON）や Markdown の書式の統一にも使えそう"
+  ],
+  "for_whom": "フロントエンドや設定ファイルを含むコードの書式を、自動で統一したい人",
+  "similar": [
+    "ESLint：主にルール違反の検出。prettier は整形だけを担当し、併用されることが多い",
+    "Biome：整形と lint を1つにした別のツール。対応範囲や設定の自由度は異なると思われる"
+  ],
+  "tech": "JavaScript（ESM）。Node.js 22 以上が必要（package.json の engines）。依存に @babel/parser、@angular/compiler などの parser がある。browser 用の standalone 版もある。",
+  "caveats": "main の version は 3.11.0-dev で、開発中のコード。最新のリリースは 3.10.2。設定できる項目を意図的に絞った opinionated な方針。ライセンスは MIT。",
+  "tags": [
+    "開発ツール",
+    "CLI",
+    "Web"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:package.json",
+    "release"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}

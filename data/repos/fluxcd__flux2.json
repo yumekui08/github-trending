@@ -1,0 +1,42 @@
+{
+  "repo": "fluxcd/flux2",
+  "summarized_at": "2026-12-09",
+  "short": "flux2 は、Kubernetes クラスタを Git リポジトリや OCI artifact の設定と同期し続ける GitOps ツール。flux CLI と、Kubernetes の custom resource で動く複数の controller（GitOps Toolkit）で構成される。",
+  "what": "Kubernetes 向けの GitOps による継続的デリバリーツール",
+  "can_do": [
+    "Git リポジトリ、OCI artifact、Helm repository、bucket を source として、クラスタの状態をそこに同期する",
+    "Kustomization（Kustomize controller）で manifest を適用する",
+    "HelmRelease（Helm controller）で Helm chart の release を管理する",
+    "通知（Notification controller）で外部への alert や、外部からの webhook 受信をする",
+    "Image Automation controller で、新しい image を検知して Git の設定を自動更新する",
+    "マルチテナントと、複数の Git リポジトリの同期に対応する"
+  ],
+  "install": [],
+  "how_to_use": "公式の Get started guide（fluxcd.io/flux/get-started）で、Kubernetes クラスタに Flux を bootstrap し、サンプルアプリを GitOps で deploy する流れを試す。README にはインストールのコマンドは書かれていない。",
+  "use_cases": [
+    "Git を唯一の正とした Kubernetes のデプロイ運用に使えそう",
+    "SOPS と組み合わせた secret の Git 管理に使えそう",
+    "Helm や Kustomize を使う既存の構成を、pull 型の自動同期に移すのに使えそう"
+  ],
+  "for_whom": "Kubernetes のデプロイを Git の変更で自動化したいインフラ担当のエンジニア",
+  "similar": [
+    "Argo CD：同じ GitOps の CD ツール。Web UI が中心だが、Flux は CLI と custom resource が中心"
+  ],
+  "tech": "Go（go.mod は go 1.27.0）。Kubernetes の API 拡張（CRD）と controller で動く。Prometheus と連携できる。Dockerfile では kubectl を同梱した image を作る。",
+  "caveats": "CNCF の graduated project で、Apache-2.0。v2.7 以降への更新には専用の upgrade 手順がある（v2.6 からの場合）。最新は v2.10.1 で、認証情報のキャッシュなどの修正。controller 群を Kubernetes に入れるため、導入にはクラスタの管理権限が要ると思われる。",
+  "tags": [
+    "コンテナ・Kubernetes",
+    "インフラ・運用",
+    "自動化・ワークフロー"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:go.mod",
+    "manifest:Dockerfile",
+    "release"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}
