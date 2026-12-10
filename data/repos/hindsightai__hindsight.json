@@ -1,0 +1,47 @@
+{
+  "repo": "hindsightai/hindsight",
+  "short": "hindsight は、AI エージェントに長期記憶を持たせるサーバー。会話履歴を保存して引き出すだけでなく、蓄積から学習して振る舞いを変えることを狙う。MIT ライセンスで、Docker か pip で動かせる。",
+  "what": "AI エージェント向けの長期記憶サーバー",
+  "can_do": [
+    "retain で情報を記憶 bank に保存",
+    "recall で記憶を検索",
+    "reflect で記憶をもとに応答を生成",
+    "Python / Node.js / Go のクライアントと CLI を提供",
+    "MCP サーバーとして使える",
+    "25 以上の LLM provider（OpenAI、Anthropic、Ollama など）に対応"
+  ],
+  "install": [
+    "`docker run -it --pull always --name hindsight --restart unless-stopped -p 8888:8888 -p 9999:9999 -e HINDSIGHT_API_LLM_API_KEY=$OPENAI_API_KEY -v hindsight-data:/home/hindsight/.pg0 images.hindsight.ai/hindsight:latest`",
+    "`pip install hindsight-api`",
+    "`pip install hindsight-client -U`（Python クライアント）"
+  ],
+  "how_to_use": "LLM の API key を `HINDSIGHT_API_LLM_API_KEY` に設定してサーバーを起動（API は 8888、UI は 9999）。クライアントから `retain` で保存し、`recall` で検索、`reflect` で応答を作る。",
+  "use_cases": [
+    "社内の運用支援エージェントに、過去の障害対応の経緯を覚えさせるのに使えそう",
+    "チャット型の runbook 支援で、ユーザーごとの文脈を引き継ぐのに使えそう",
+    "外部 PostgreSQL や Helm での本番構成も用意されており、自前ホストの記憶基盤として試せそう"
+  ],
+  "for_whom": "AI エージェントに会話をまたいだ記憶を持たせたい開発者",
+  "similar": [
+    "Mem0：用途は近い。こちらは記憶から学習・reflect することを前面に出している（README の主張）"
+  ],
+  "tech": "Python 製。PostgreSQL（埋め込み pg0 または外部）を使う。Docker、Helm、pip で動く。クライアントは Python / Node.js / Go。要 LLM API（ローカル LLM も可）",
+  "caveats": "性能面の主張（ベンチマークで最高精度）は README の自己申告。第三者による再現があるとも書かれている。LLM provider の API 利用料が別にかかる（Ollama などローカルなら不要）。マネージド版 Hindsight Cloud は有料（従量課金）。リポジトリが大きく（約 850MB）、更新が非常に活発で変化が速い。",
+  "tags": [
+    "AI エージェント",
+    "LLM",
+    "データベース",
+    "ライブラリ・SDK"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:pyproject.toml",
+    "manifest:package.json",
+    "release"
+  ],
+  "confidence": "high",
+  "confidence_note": "",
+  "summarized_at": "2026-12-10"
+}

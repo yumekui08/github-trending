@@ -1,0 +1,45 @@
+{
+  "repo": "ethanplusai/sellbird",
+  "short": "sellbird は、営業のアウトバウンドを自動化する OSS（旧名 Harvey）。見込み客の企業を探し、メールアドレスを検証し、cold email を書いて送り、返信まで扱う。送信は既定で承認制。",
+  "what": "営業 cold email の探索から返信対応までを自動化するアプリ",
+  "can_do": [
+    "条件に合う企業の探索（OpenStreetMap など）",
+    "企業サイトから購入シグナルを読み取る",
+    "決裁者を探し、メールアドレスを検証する",
+    "個別の cold email と follow-up を作成",
+    "Gmail・Microsoft 365・SMTP から送信（既定では承認するまで送らない）",
+    "返信の分類・下書き、オプトアウトの処理",
+    "Claude Code / Claude desktop / Codex から `sellbird connect` で操作"
+  ],
+  "install": [
+    "`git clone https://github.com/ethanplusai/sellbird.git`",
+    "`python3.13 -m venv .venv && source .venv/bin/activate && pip install -e .`",
+    "`cp .env.example .env`"
+  ],
+  "how_to_use": "`.env` に認証情報を入れ、`sellbird train https://your-company.com` で自社製品を学習させてから、ダッシュボードで承認しながら運用する（`sellbird dashboard`）。リポジトリで `claude` を起動して「set up Sellbird for me」と言う方法も案内されている。",
+  "use_cases": [
+    "営業チームがいる会社のツール評価の題材として見られそう",
+    "送信前に人が承認する agent 設計の例として読めそう"
+  ],
+  "for_whom": "自分の Claude / ChatGPT プランで営業メールを回したい個人・小規模事業者",
+  "similar": [
+    "Apollo.io：見込み客探索とメール送信を含む SaaS。こちらは自前運用の OSS"
+  ],
+  "tech": "Python 3.11 以上。FastAPI、uvicorn、playwright、aiosqlite、mcp など。Docker も使える。Claude Pro/Max の CLI か Codex CLI が必要",
+  "caveats": "cold email は国や地域の法規制（スパム規制）と送信ドメインの評判に注意が必要。Claude / ChatGPT の契約、メールボックス、アドレス検証サービス（Reoon など、有料の場合あり）が別に要る。README は特定の外部サービスを推奨している。ライセンスは AGPL-3.0。ホスト版は準備中（coming soon）。作成は 2026-03 で、バージョンは 0.5.0。",
+  "tags": [
+    "自動化・ワークフロー",
+    "AI エージェント",
+    "セルフホスト"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:pyproject.toml",
+    "release"
+  ],
+  "confidence": "high",
+  "confidence_note": "",
+  "summarized_at": "2026-12-10"
+}
