@@ -1,0 +1,45 @@
+{
+  "repo": "Asymptote-Labs/agent-beacon",
+  "short": "agent-beacon は、Claude Code・Cursor・Codex など20以上の coding agent のセッション履歴を集め、再利用できる知識にする Go 製ツール。MCP や Agent Skills で未来の agent に渡せる。",
+  "what": "coding agent のセッション履歴を知識にする記憶ツール",
+  "can_do": [
+    "複数の agent（Claude Code、Cursor、Codex、OpenCode、Cline など）の履歴を一か所に集める",
+    "プロンプト、ツール実行、編集、承認、MCP の動きなどを1つの trace として再生",
+    "ワークフローや修正の傾向を知識として抽出",
+    "MCP と Agent Skills で、その知識を agent から取り出せるようにする",
+    "ローカルの JSONL に保存。送信先を明示して選ぶ"
+  ],
+  "install": [
+    "`brew tap asymptote-labs/tap`",
+    "`brew install beacon`",
+    "`beacon endpoint install`",
+    "Linux は次のコマンドで .deb / .rpm を入れる（macOS は上の brew）",
+    "`curl -fsSL https://github.com/asymptote-labs/agent-beacon/releases/latest/download/install.sh | bash`"
+  ],
+  "how_to_use": "インストール後に `beacon endpoint install` で、使っている agent に hook を入れる。対話式の設定では beacon.sh にサインインし、Cloud か Local を選ぶ。",
+  "use_cases": [
+    "チームの coding agent の利用ログを集めて、監査や振り返りに使えそう",
+    "agent ごとに別々だった知見を共有するのに使えそう"
+  ],
+  "for_whom": "複数の coding agent を使い、履歴の監査や知識の共有をしたい開発者・チーム",
+  "similar": [
+    "claude-mem：Claude Code 向けの記憶 plugin。こちらは20以上の agent に対応する点が違う"
+  ],
+  "tech": "Go 製。macOS（Homebrew）、Linux（.deb / .rpm）。MCP、Agent Skills、ブラウザ拡張、MDM 向けの導入も用意されている",
+  "caveats": "既定の導線は beacon.sh へのサインインと Beacon Cloud への接続。ローカルのみで使うときは Local を明示して選ぶ。セッション履歴にはプロンプトやコードが含まれうるため、送信先の確認が必要。リリースが非常に頻繁で、変化が速い。2026-05 作成の新しいプロジェクト。",
+  "tags": [
+    "AI エージェント",
+    "開発ツール",
+    "監視・可観測性"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:package.json",
+    "release"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README の概要とインストールの節は読んだが、実装と、knowledge を抽出する仕組みの詳細は読んでいない。「self-improving」の中身は README の説明に頼っている",
+  "summarized_at": "2026-12-10"
+}

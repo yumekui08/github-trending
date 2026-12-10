@@ -1,0 +1,46 @@
+{
+  "repo": "langbot-app/LangBot",
+  "short": "LangBot は、LLM を Discord・Slack・Telegram・LINE・WeChat・Lark などのチャットに接続して bot を作る Python 製プラットフォーム。Web 管理画面、plugin、RAG、workflow（Beta）を備える。",
+  "what": "LLM をチャットアプリにつなぐ bot 開発プラットフォーム",
+  "can_do": [
+    "複数の IM（Discord、Telegram、Slack、LINE、QQ、WeChat、Lark、DingTalk など）に同じ bot を展開",
+    "Web 管理画面で bot・pipeline・モデルを設定",
+    "Dify、n8n、Langflow、Coze などの外部エージェントとの連携",
+    "knowledge base による RAG",
+    "plugin と MCP に対応。LangBot 自身も `/mcp` を公開",
+    "workflow をビジュアルキャンバスで作る（Beta）"
+  ],
+  "install": [
+    "`git clone https://github.com/langbot-app/LangBot`",
+    "`cd LangBot/docker`",
+    "`docker compose --profile all up -d`"
+  ],
+  "how_to_use": "起動したら http://localhost:5300 を開き、Web 管理画面でモデルと IM の接続先を登録して bot を作る。",
+  "use_cases": [
+    "社内の Slack や Discord に、runbook を読ませた問い合わせ bot を置くのに使えそう",
+    "Dify などで作った agent を複数のチャットアプリに出すゲートウェイとして使えそう"
+  ],
+  "for_whom": "自前でチャット bot を複数の IM に展開したい開発者・運用者",
+  "similar": [
+    "Dify：LLM アプリ構築基盤。こちらは IM への接続が中心",
+    "Botpress：bot 構築基盤。用途は近い"
+  ],
+  "tech": "Python 3.11.5 以上。Docker（Dockerfile、compose あり）。依存に aiohttp、anthropic、dashscope など。フロントは Web 管理画面",
+  "caveats": "workflow 機能は Beta。中国のサービス（WeChat、企業微信、QQ、Feishu など）への対応が厚く、README も中国語が主な翻訳の1つ。クラウド版（LangBot Cloud）は別サービス。LLM の API 利用料は別途かかる。",
+  "tags": [
+    "AI エージェント",
+    "LLM",
+    "セルフホスト",
+    "自動化・ワークフロー"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:pyproject.toml",
+    "release"
+  ],
+  "confidence": "high",
+  "confidence_note": "",
+  "summarized_at": "2026-12-10"
+}

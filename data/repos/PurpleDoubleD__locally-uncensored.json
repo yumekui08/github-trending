@@ -1,0 +1,43 @@
+{
+  "repo": "PurpleDoubleD/locally-uncensored",
+  "short": "locally-uncensored は、ローカルの LLM とのチャット、画像・動画生成、コーディング agent を1つにまとめたデスクトップアプリ。Docker やターミナルなしで使える作りで、AGPL-3.0。",
+  "what": "ローカル AI をまとめて使うデスクトップアプリ",
+  "can_do": [
+    "ローカルモデルとのチャット",
+    "画像生成と動画生成（Scene to Video など）",
+    "コーディング agent（変更を hunk ごとにレビュー、実行中のタスクへ指示）",
+    "Windows / Linux / macOS（Apple Silicon）/ Android 向けのビルドを配布",
+    "任意で有料のクラウド GPU（LU Cloud）に切り替え"
+  ],
+  "install": [
+    "Releases ページから、Windows は `Locally.Uncensored_3.1.6_x64-setup.exe`、Linux は `.AppImage` / `.deb` / `.rpm`、macOS は `.dmg` を取得して入れる"
+  ],
+  "how_to_use": "インストーラを実行してアプリを起動し、モデルを選んで使い始める（README では「3 steps」と説明）。チャットは 8GB RAM 程度の PC で動く想定。",
+  "use_cases": [
+    "手元の PC で LLM や画像生成を、環境構築なしで試すのに使えそう",
+    "クラウドに出したくないコードの相談相手として、ローカル coding agent を試せそう"
+  ],
+  "for_whom": "ターミナルや Docker なしでローカル AI を試したい人",
+  "similar": [
+    "LM Studio：ローカル LLM を GUI で動かす点は近い。こちらは画像・動画生成と coding agent も同梱",
+    "Open WebUI：チャット UI として近い。こちらはデスクトップアプリ"
+  ],
+  "tech": "TypeScript 製（デスクトップアプリ。ビルド構成から Tauri と思われる）。ComfyUI や Ollama と連携するコードがある。画像生成は VRAM 6〜8GB、大きい動画モデルは 12GB 以上が目安",
+  "caveats": "名前のとおり検閲のないモデルを前提にしたアプリで、用途と出力の扱いは利用者の責任。macOS 版は Beta で、動作確認は Mac 1台のみと README に書かれている。Windows 版は署名証明書がまだなく、SmartScreen の警告が出る。クラウド版（LU Cloud）は有料。ローカル利用は無料。2026-03 作成の新しいプロジェクト。",
+  "tags": [
+    "デスクトップアプリ",
+    "LLM",
+    "音声・画像・動画",
+    "AI エージェント"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:package.json",
+    "release"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README と release は読んだが、内部の実装（使っている推論エンジンなど）までは読んでいない。Tauri 製という点はビルド構成からの推測",
+  "summarized_at": "2026-12-10"
+}
