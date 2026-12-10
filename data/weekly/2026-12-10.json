@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-10",
+  "period": "weekly",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": 22259,
+      "stars_period": 6157
+    },
+    {
+      "rank": 2,
+      "repo": "VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "language": null,
+      "stars": 138382,
+      "stars_period": 7360
+    },
+    {
+      "rank": 3,
+      "repo": "magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "stars": 15494,
+      "stars_period": 4609
+    },
+    {
+      "rank": 4,
+      "repo": "jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "language": "C++",
+      "stars": 5339,
+      "stars_period": 2308
+    },
+    {
+      "rank": 5,
+      "repo": "andrewyng/openworker",
+      "description": "",
+      "language": "Python",
+      "stars": 22713,
+      "stars_period": 2660
+    },
+    {
+      "rank": 6,
+      "repo": "Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "language": "C++",
+      "stars": 59293,
+      "stars_period": 8593
+    },
+    {
+      "rank": 7,
+      "repo": "stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "stars": 170965,
+      "stars_period": 17969
+    },
+    {
+      "rank": 8,
+      "repo": "jundot/omlx",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "language": "Python",
+      "stars": 25324,
+      "stars_period": 1097
+    },
+    {
+      "rank": 9,
+      "repo": "bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "stars": 92291,
+      "stars_period": 1541
+    },
+    {
+      "rank": 10,
+      "repo": "Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "stars": 33569,
+      "stars_period": 2562
+    },
+    {
+      "rank": 11,
+      "repo": "anthropics/formal-math",
+      "description": "",
+      "language": "Lean",
+      "stars": 2407,
+      "stars_period": 750
+    },
+    {
+      "rank": 12,
+      "repo": "cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "stars": 22908,
+      "stars_period": 1758
+    },
+    {
+      "rank": 13,
+      "repo": "ArnasDon/wacrm",
+      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "language": "TypeScript",
+      "stars": 4196,
+      "stars_period": 1118
+    },
+    {
+      "rank": 14,
+      "repo": "tt-a1i/archify",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "language": "JavaScript",
+      "stars": 107139,
+      "stars_period": 4378
+    },
+    {
+      "rank": 15,
+      "repo": "mvanhorn/last30days-skill",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "language": "Python",
+      "stars": 82991,
+      "stars_period": 3451
+    },
+    {
+      "rank": 16,
+      "repo": "figma/mcp-server-guide",
+      "description": "A guide on how to use the Figma MCP server",
+      "language": "Python",
+      "stars": 2543,
+      "stars_period": 268
+    },
+    {
+      "rank": 17,
+      "repo": "Asymptote-Labs/agent-beacon",
+      "description": "The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu",
+      "language": "Go",
+      "stars": 4396,
+      "stars_period": 654
+    },
+    {
+      "rank": 18,
+      "repo": "kunkundi/crossdesk",
+      "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
+      "language": "C++",
+      "stars": 13206,
+      "stars_period": 2241
+    }
+  ]
+}
