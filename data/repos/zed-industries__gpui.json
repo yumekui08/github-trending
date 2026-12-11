@@ -1,0 +1,39 @@
+{
+  "repo": "zed-industries/gpui",
+  "summarized_at": "2026-12-11",
+  "short": "gpui は、Zed エディタを作っているチームの Rust 製 UI framework。Metal、DirectX 11、wgpu、WebAssembly で GPU に直接描画し、macOS・Windows・Linux・ブラウザで動く。まだ 1.0 前で、API は壊れうる。",
+  "what": "Zed 由来の GPU 描画の Rust 製 UI framework",
+  "can_do": [
+    "Rust のコードだけでデスクトップアプリや Web（WebAssembly）の GUI を作る",
+    "Flexbox のレイアウトと、Tailwind のクラスのように読めるメソッド呼び出しでスタイルを書く",
+    "plain な Rust の struct を更新して `cx.notify()` を呼ぶと次のフレームが描画される、React に近い宣言的な view（Virtual DOM と hooks はない）",
+    "レイアウト、テキスト入力、仮想化リスト、カスタム shader、メニュー、AccessKit などの example が付属する",
+    "macOS、Windows、Linux に対応。iOS は experimental"
+  ],
+  "install": [],
+  "how_to_use": "公式の Get Started Guide（gpui.rs）でプラットフォームごとの toolchain を整える。リポジトリ内の example は `cargo run -p gpui --example hello_world` で動かせる。最新の stable Rust を使う想定（MSRV の保証はない）。",
+  "use_cases": [
+    "Rust で、軽い GUI ツールやエディタ系のアプリを作る候補として検討できそう",
+    "Zed のような高速な GUI がどう組まれているかを読む教材として使えそう"
+  ],
+  "for_whom": "Rust でネイティブ GUI アプリを書きたく、API の変更に付き合える人",
+  "similar": [
+    "egui：Rust の immediate mode GUI。こちらは retained 寄りの view と GPU 描画を組み合わせるとうたう",
+    "iced、Slint：Rust のネイティブ GUI framework。用途は近い"
+  ],
+  "tech": "Rust（edition 2024、最新 stable 追従）。複数の crate からなる workspace（gpui、gpui_platform_*、gpui_renderer_wgpu、gpui_renderer_d3d11 など）。描画は Metal、DirectX 11、wgpu、WebAssembly。バージョンは 0.3.0。",
+  "caveats": "README に pre-1.0 で破壊的変更が入りうると明記されている。MSRV の保証がなく、最新の stable Rust が必要。一部の依存の修正は fork にしかなく、使う側の Cargo.toml に [patch] を足す必要がある場合がある。GitHub 上のライセンス表示は判別不能（NOASSERTION）だが、README は Apache-2.0 と書いている。同梱のフォントやサンプル画像は別ライセンス。120fps や「実運用で使われている」は README の記述。",
+  "tags": [
+    "ライブラリ・SDK",
+    "デスクトップアプリ",
+    "言語・ランタイム"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:Cargo.toml"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README・Cargo.toml・tree を読んだが、examples やソースは読んでおらず、API の使い心地や性能は確認していない"
+}

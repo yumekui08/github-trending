@@ -1,0 +1,51 @@
+{
+  "repo": "BaaRai/ARTEX",
+  "summarized_at": "2026-12-11",
+  "short": "ARTEX は、LLM が自律的にペネトレーションテスト（侵入テスト）を進める、self-hosted のプラットフォーム。planner が目標を分解し、worker が実際のツールを動かし、見つけた脆弱性に、証拠となる HTTP の request と response を紐づける。元の Autumn-27/ARTEX を引き継ぐコミュニティ版と README にある。",
+  "what": "LLM で自律的に侵入テストをする self-hosted の基盤",
+  "can_do": [
+    "目標を planner が intent に分け、worker が本物のツールで実行して結果を書き戻すループで、テストを進める",
+    "「対象について分かっていること（asset graph）」と「テストの進み具合（exploration graph）」の2つのグラフで管理する",
+    "録画用の MITM proxy とブラウザ拡張で通信を取り込み、finding（脆弱性）に request と response の証拠を紐づける",
+    "scope のルール、人の承認、token と turn の予算、対象への負荷を抑える仕組みで、自律動作に歯止めをかける",
+    "タスクごとに、使い捨ての worker コンテナ（root は読み取り専用）で実行し、外への通信は egress proxy だけに限る（0.7.1）",
+    "Anthropic や OpenAI 互換の API、ローカルの Ollama を使える。複数の LLM を順番に使う rotation もある"
+  ],
+  "install": [
+    "`git clone https://github.com/BaaRai/ARTEX.git`",
+    "`cp .env.example .env`（POSTGRES_PASSWORD と ARTEX_RUNNER_TOKEN を設定する）",
+    "`docker compose build artex artex-runner`",
+    "`docker compose --profile build-only build artex-worker artex-egress-proxy`",
+    "`docker compose up -d`",
+    "Docker Desktop（Windows、macOS）では、`docker-compose.desktop.yml` を重ねて起動する必要がある"
+  ],
+  "how_to_use": "起動後に http://localhost:8787 を開く。初回は /setup で、起動ログに出る setup token（`docker compose logs artex | grep \"Setup token\"`）を入力する。System → LLM で LLM を設定し、対象と scope を決めてタスクを作る。",
+  "use_cases": [
+    "自分が管理する検証環境や、許可を得た対象に対する、脆弱性診断の下調べと自動化に使えそう",
+    "LLM エージェントに危険なツールを持たせるときの、sandbox や承認フロー、scope 制御の設計の参考になりそう"
+  ],
+  "for_whom": "診断の許可を得た対象に対して、LLM を使った侵入テストの自動化を試したいセキュリティ担当者や bug bounty の参加者",
+  "similar": [
+    "PentestGPT：LLM で侵入テストを補助する。こちらは自律実行と証拠の紐づけ、Web UI まで持つとうたう",
+    "Burp Suite、OWASP ZAP：手動や半自動の Web 診断ツール。こちらは LLM が計画して実行する"
+  ],
+  "tech": "Go（go.mod は 1.26 系）の1バイナリに Next.js の UI を埋め込む。PostgreSQL（SQLite も使う）、Docker Compose。go-mitmproxy、projectdiscovery/dnsx などを使う。Linux の amd64 と arm64 の image を ghcr.io で配布。AGPL-3.0。",
+  "caveats": "攻撃的なセキュリティツールで、許可のない対象に使うのは違法になりうる。使うのは自分が所有または許可を得た環境に限る。Docker socket を使って、タスクごとにコンテナを起動する構成で、権限の扱いに注意が要る（README は sandbox 化を進めたとする）。元のリポジトリは Autumn-27/ARTEX で、これはコミュニティによる継続版（go.mod のモジュール名は元のまま）。「証拠つき」「自律」という説明は README の記述で、検出の精度は確認していない。最新は v0.7.1 で、1.0 前。LLM の API 利用料がかかる。",
+  "tags": [
+    "セキュリティ",
+    "AI エージェント",
+    "セルフホスト",
+    "自動化・ワークフロー"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:go.mod",
+    "manifest:Dockerfile",
+    "manifest:docker-compose.yml",
+    "release"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README（先頭 60KB）・go.mod・release を読んだが、実際に動かしておらず、診断の精度や sandbox の堅牢さは確認していない"
+}

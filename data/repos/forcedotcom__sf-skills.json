@@ -1,0 +1,38 @@
+{
+  "repo": "forcedotcom/sf-skills",
+  "summarized_at": "2026-12-11",
+  "short": "sf-skills は、Salesforce 公式の agent skill と plugin を集めたリポジトリ。Apex、LWC、Flow、SOQL、Agentforce などの開発作業を、Claude Code や Codex などの AI ツールにやらせるための手順書が並ぶ。",
+  "what": "Salesforce 開発向けの agent skill と plugin の集合",
+  "can_do": [
+    "skills/ 以下に、Apex・SOQL・Flow・LWC・カスタムオブジェクト・permission set などの生成や設定の手順（SKILL.md）が数百個ある",
+    "Agentforce、Experience Cloud、Service、Field Service、OmniStudio など、業種・製品ごとの設定用 skill も含む",
+    "builder plugin（Salesforce Development など）が、skill に agents、hooks、commands、MCP サーバー設定を束ねる",
+    "React などのサンプルアプリを samples/ に同期して置く"
+  ],
+  "install": [
+    "`npx skills add forcedotcom/sf-skills`"
+  ],
+  "how_to_use": "Claude Code なら、Salesforce Development plugin を公式ドキュメントの手順で入れる。plugin を使わない場合は上の npx コマンドで skill だけを入れ、AI ツールに Salesforce 向けの作業を依頼する。Agentforce Vibes では自動で入る。",
+  "use_cases": [
+    "Salesforce の Apex や LWC の開発で、Claude Code に定型作業を任せるときの下地に使えそう",
+    "skill を大量に整理する構成（命名規則、plugin への束ね方）の参考になりそう"
+  ],
+  "for_whom": "Salesforce Platform 上でアプリを作り、AI コーディングツールを併用したい開発者",
+  "similar": [],
+  "tech": "中身の大半は Markdown の skill 定義とスクリプト（Python、JavaScript）。npm パッケージ @salesforce/afv-skills として配布。Node.js を使う（.nvmrc あり）。Claude Code、Codex、Cursor、OpenCode などが対象。",
+  "caveats": "README 自身が「頻繁に変わる」と警告しており、skill の改名・削除・再構成がありうる。実利用には Salesforce の環境（org）が要ると思われる。個々の skill の中身や品質は読んでいない。ファイル数が 13,000 を超える大きなリポジトリ。Apache-2.0。",
+  "tags": [
+    "AI エージェント",
+    "開発ツール",
+    "ライブラリ・SDK"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:package.json",
+    "release"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README・tree・release を読んだが、個々の SKILL.md の中身は読んでおらず、skill の質や plugin の細部は分からない"
+}

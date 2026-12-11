@@ -1,0 +1,48 @@
+{
+  "repo": "MiniMax-AI/minimax-code",
+  "summarized_at": "2026-12-11",
+  "short": "minimax-code は、MiniMax が公開した terminal 向けのコーディングエージェント（コマンド名 `mcode`）。TUI、CI 向けの headless 実行、TypeScript と Python の SDK、ACP サーバーを同じ runtime で提供する。MiniMax のアカウントか、自分の API キーで使う。",
+  "what": "MiniMax 製のコーディングエージェント CLI（TUI と SDK）",
+  "can_do": [
+    "`mcode` で対話型の TUI を開き、リポジトリ上のコードの修正やテストの実行を任せる",
+    "`mcode exec` で CI やスクリプトから headless に実行する。`mcode exec review` で未コミットの差分をレビューさせる",
+    "TypeScript と Python の SDK から、同じ agent を自分のアプリに組み込む",
+    "`mcode acp` で、ACP 対応のエディタ（Zed、JetBrains、Neovim など）につなぐ",
+    "OpenAI、Anthropic、Gemini の各 API 形式の自前のキー（BYOK）や、MiniMax のアカウントでモデルを選ぶ",
+    "subagent、Plan Mode、MCP（OAuth 対応）、plugin、hooks、OS の sandbox を使える",
+    "ツール呼び出しをまとめて JavaScript で書かせる PTC（`run_code`）と、自動の context 圧縮で token を節約するとうたう"
+  ],
+  "install": [
+    "`curl -fsSL https://filecdn.minimax.chat/public/install.sh | bash`（macOS、Linux、WSL）",
+    "`irm https://filecdn.minimax.chat/public/install.ps1 | iex`（Windows の PowerShell）",
+    "`npm install -g @minimax-ai/code@latest --registry=https://registry.npmjs.org/ --ignore-scripts=false --include=optional --allow-scripts=@minimax-ai/code,better-sqlite3`（Node.js 22.19 以上などが要る）"
+  ],
+  "how_to_use": "インストール後に `mcode --version` で確認する。MiniMax のアカウントなら `mcode login`（海外のアカウントは `--region global`）。自分の API キーなら `mcode provider add --name … --base-url … --api-format openai-completions --model … --api-key-env … --use`。そのあとリポジトリで `mcode \"失敗しているテストを直して\"` のように起動する。`mcode init .` で AGENTS.md を作れる。",
+  "use_cases": [
+    "Claude Code や Codex CLI とは別の、モデルを選べる terminal の coding agent として試せそう",
+    "CI で `mcode exec review` を使い、差分の自動レビューを回す用途に使えそう",
+    "SDK や ACP で、自作のツールやエディタに agent を載せる土台として使えそう"
+  ],
+  "for_whom": "MiniMax のモデルや、自前の API キーのモデルで terminal の coding agent を使いたい開発者",
+  "similar": [
+    "Claude Code、Codex CLI：同じ種類の terminal 向けコーディングエージェント。こちらは複数の API 形式の BYOK と、Python・TypeScript の SDK を前面に出している",
+    "opencode：同じく複数のモデルを選べる OSS の coding agent"
+  ],
+  "tech": "TypeScript（pnpm の monorepo）。Node.js 22.19 以上（22.x）、24.2 以上、25、26 が要る。SQLite（better-sqlite3）などのネイティブ依存があり、prebuilt がないと C/C++ の toolchain と Python が要る。QuickJS の WebAssembly、headless Chrome を使う機能もある。MIT がデフォルトのライセンスで、第三者部分は別（LICENSE-STATUS.md）。",
+  "caveats": "Bunny coordinator は Preview。アカウント連携や更新などの managed service はネットワークと MiniMax のアカウント（Token Plan のクレジット）が要る。token の節約や効率の数字は、作者側の技術レポートに基づく。作られてから約6か月でバージョンは 0.8.5。インストーラーを curl や irm でパイプ実行する方式なので、実行前に中身を確認したほうがよい。ドキュメントの一部は中国向けのサイトを指している。",
+  "tags": [
+    "AI エージェント",
+    "開発ツール",
+    "CLI",
+    "LLM"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:package.json",
+    "release"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README・package.json・release を読んだが、実装や実際の使い心地は確認しておらず、効率や機能は README と技術レポートの記述に依る"
+}

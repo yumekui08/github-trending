@@ -1,0 +1,49 @@
+{
+  "repo": "koala73/worldmonitor",
+  "summarized_at": "2026-12-11",
+  "short": "worldmonitor は、地政学、紛争、海運の要衝、市場、国別リスクなどの公開情報を1つの画面に集めるリアルタイムのダッシュボード。Web 版のほか、デスクトップアプリ、ターミナル版、REST API、MCP サーバーがある。",
+  "what": "世界情勢を地図とニュースで一覧する監視ダッシュボード",
+  "can_do": [
+    "地域・分野別のニュースフィードを集め、AI で要約したブリーフにする",
+    "3D の globe と平面の WebGL 地図に、軍事・経済・災害などのレイヤーを重ねて表示する",
+    "31 か国の Country Instability Index（独自の不安定度スコア）を出す",
+    "株式・コモディティ・暗号資産などの金融の画面（finance radar）を持つ",
+    "`npx worldmonitor` で、同じデータをターミナルの TUI で見られる（API キー不要とのこと）",
+    "REST API、MCP サーバー（https://worldmonitor.app/mcp）、Python・Ruby・Go などの SDK で、スクリプトや AI エージェントから使える",
+    "Ollama を使い、API キーなしでローカルの AI で動かすこともできる"
+  ],
+  "install": [
+    "`curl -fsSL https://www.worldmonitor.app/install.sh | bash`（Docker で一式を自前でホストする。dashboard、Redis、AIS relay を起動し、データを seed する）",
+    "`npm install -g worldmonitor`（CLI。`brew install worldmonitor` でも可）",
+    "`pip install worldmonitor-sdk`（Python の SDK）"
+  ],
+  "how_to_use": "まず公式の Web 版 worldmonitor.app を開けば試せる。自前で動かすなら、install.sh のあと localhost:3000 を開く。開発用は Node.js 24 で `npm install` のあと `npm run dev`（環境変数なしで動く）。CLI は `worldmonitor risk IR --api-key wm_xxx` のように使い、API キーは worldmonitor.app/pro で取る。",
+  "use_cases": [
+    "海外の出来事や市場の動きを日本語圏のニュースより早く把握する、情報収集の画面として使えそう",
+    "MCP サーバーとして AI エージェントにつなぎ、地政学や市場の質問に答えさせる用途に使えそう",
+    "Docker の self-host 構成や、Vercel と Redis を使ったダッシュボードの作りの参考になりそう"
+  ],
+  "for_whom": "世界情勢や市場の動きを、画面や API でまとめて追いたい人",
+  "similar": [
+    "Bloomberg Terminal、各種 OSINT ダッシュボード：目的は近いが、こちらは OSS で自前でも動かせる"
+  ],
+  "tech": "TypeScript（フレームワークなしの vanilla）、Vite、globe.gl + Three.js、deck.gl + MapLibre GL。デスクトップは Tauri 2（Rust）に Node.js の sidecar。Redis（Upstash）、Vercel Edge Functions、Protocol Buffers。Node.js 24 が必要。Docker 構成あり。",
+  "caveats": "AGPL-3.0-only なので、改変して SaaS などで公開するならソース公開の義務がある。名前とロゴは公式サイト用で、fork を公式として見せてはいけないと README にある。AI の要約や独自のスコアは、データの質も算出方法も確認していない。一部の機能は外部サービスの API キーや有料プランが要る。install.sh をパイプで実行する方式なので、中身を見てから実行したほうがよい。最新のバージョンは 2.11.11 で、頻繁に更新されている。",
+  "tags": [
+    "Web",
+    "監視・可観測性",
+    "セルフホスト",
+    "AI エージェント"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:package.json",
+    "manifest:Dockerfile",
+    "manifest:docker-compose.yml",
+    "release"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README・package.json・release を読んだが、データの出所や AI 要約、スコアの算出方法は調べておらず、機能は README の記述に依る"
+}

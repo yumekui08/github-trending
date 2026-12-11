@@ -1,0 +1,50 @@
+{
+  "repo": "NousResearch/hermes-agent",
+  "summarized_at": "2026-12-11",
+  "short": "hermes-agent は、Nous Research が作る、自分で skill を作って使い込むほど育つとうたう AI エージェント。ターミナルの TUI と、Telegram・Discord・Slack などから使える gateway を持ち、モデルは provider を選んで切り替えられる。",
+  "what": "skill を自作して育つ、常駐型の AI エージェント",
+  "can_do": [
+    "ターミナルの TUI で対話し、slash コマンドやツール出力のストリーミングを使える",
+    "gateway を1つ動かして、Telegram、Discord、Slack、WhatsApp、Signal、Email から同じエージェントに話しかけられる",
+    "複雑な作業のあとに skill を自動で作り、使いながら改良するとうたう（agentskills.io の標準に対応）。過去の会話の検索と、ユーザーに関する記憶もある",
+    "自然言語で書いた定期実行（cron）と、各プラットフォームへの配信",
+    "subagent の並列実行、MCP サーバーの接続",
+    "ツールの実行環境として local、Docker、SSH、Modal、Daytona、Vercel Sandbox を選べる",
+    "OpenClaw、Claude Code、Codex CLI、Cursor の設定・記憶・skill の取り込み"
+  ],
+  "install": [
+    "`curl -fsSL https://hermes-agent.nousresearch.com/install.sh | bash`（Linux、macOS、WSL2）",
+    "`iex (irm https://hermes-agent.nousresearch.com/install.ps1)`（Windows の PowerShell）",
+    "インストール後はシェルを再読み込みする（`source ~/.bashrc`）"
+  ],
+  "how_to_use": "`hermes` で対話を始める。`hermes model` で provider とモデルを選び、`hermes tools` で使うツールを設定する。メッセージアプリから使うときは `hermes gateway setup` のあと `hermes gateway start`。`hermes setup` で全設定をまとめて行える。不調なら `hermes doctor`。",
+  "use_cases": [
+    "VPS やサーバーに置いて、Telegram などから作業を頼む常駐エージェントとして使えそう",
+    "定期レポートや夜間のチェックを、自然言語の cron で回す用途に使えそう",
+    "OpenClaw など既存のエージェントからの乗り換え先の候補になりそう"
+  ],
+  "for_whom": "モデルを自由に選びつつ、チャットアプリから使える常駐の AI エージェントを自分で動かしたい人",
+  "similar": [
+    "OpenClaw：用途は近く、README に移行手順がある",
+    "Claude Code、Codex CLI：ターミナルで使うコーディングエージェント。こちらは gateway と記憶、定期実行を重視している"
+  ],
+  "tech": "Python（pyproject では 3.11 以上 3.15 未満、依存は exact pin）。TUI、Node.js、ripgrep、FFmpeg も使う。Linux、macOS、WSL2、Windows、Android（Termux）に対応し、Docker 用の定義とデスクトップアプリもある。MIT ライセンス。",
+  "caveats": "「唯一の learning loop を持つ」「使うほど育つ」は README の宣伝で、実際の効果は確認していない。モデルの API キーは別に要る（Nous Portal の有料サブスクで一括にもできる）。install.sh を curl で流し込む方式なので、実行前に中身を確認したほうがよい。最新リリースは v1.0.2 で、デスクトップ版などの変更が頻繁。スター数が非常に多いが、それは品質の根拠にしない。",
+  "tags": [
+    "AI エージェント",
+    "LLM",
+    "自動化・ワークフロー",
+    "セルフホスト"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:package.json",
+    "manifest:pyproject.toml",
+    "manifest:Dockerfile",
+    "release"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README と release を読んだが、実装（agent ループや skill 自動生成の中身）は読んでおらず、機能は README の記述に依る"
+}

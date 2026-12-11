@@ -1,0 +1,46 @@
+{
+  "repo": "laravel/rust",
+  "summarized_at": "2026-12-11",
+  "short": "laravel/rust は、Laravel for Rust（Rust 製のフルスタック Web フレームワーク）で新しいアプリを作るための、アプリのひな形（skeleton）。フレームワーク本体は別リポジトリの laravel/rust-framework にある。",
+  "what": "Laravel for Rust のアプリ用ひな形（skeleton）",
+  "can_do": [
+    "routing、request の validation、session と cache、ORM、migration を使った Web アプリの土台になる",
+    "background job の queue、定期タスク、workflow、event の broadcasting を使える",
+    "フロントは React と Inertia、ビルドは Vite 系（package.json）。Tailwind も入っている",
+    "Cargo.toml では PostgreSQL、Redis、SQS の feature を有効にしている",
+    "`npm run dev` で、サーバー、queue worker、Vite を同時に起動して開発できる"
+  ],
+  "install": [
+    "Rust 1.99 以上、Node.js、Git が前提",
+    "`curl -fsSL https://laravel.com/install.sh | sh`（Laravel CLI。macOS と Linux）",
+    "`powershell -ExecutionPolicy Bypass -c \"irm https://laravel.com/install.ps1 | iex\"`（Windows）"
+  ],
+  "how_to_use": "このリポジトリを直接 clone するのではなく、Laravel CLI の `laravel new` で新しいアプリを作る流れと思われる（公式の installation guide に従う）。開発中は `npm run dev` でサーバーと queue と Vite をまとめて動かす。",
+  "use_cases": [
+    "Rust で Web アプリを作りたいが、Rails や Laravel のような一式がほしい場合の候補になりそう",
+    "既存の PHP の Laravel の経験を、Rust の Web 開発に持ち込む用途に使えそう"
+  ],
+  "for_whom": "Rust で、認証・queue・DB などが揃ったフルスタックの Web アプリを書きたい人。Laravel に慣れていると入りやすいと思われる",
+  "similar": [
+    "Laravel（PHP 版）：同じ設計思想で、こちらは Rust 版",
+    "Axum、Loco：Rust の Web フレームワーク。Laravel for Rust は Axum と Tokio の上に作られている"
+  ],
+  "tech": "Rust（edition 2024、rust-version 1.99）。laravel-rust 0.3 crate、Tokio、serde。フロントは React 19、Inertia、Vite、Tailwind、TypeScript。PostgreSQL、Redis、SQS に対応。",
+  "caveats": "公式の installation guide に、beta で 1.0 より前は API や設定が壊れうると明記されている。作られて約2か月（2026年10月）。要る Rust のバージョンが新しい（1.99 以上）。ひな形のリポジトリで、本体の実装は laravel/rust-framework にある。README が薄く、ここでは公式 docs の installation を読んで補った。install.sh をパイプで実行する方式。",
+  "tags": [
+    "Web",
+    "ライブラリ・SDK",
+    "言語・ランタイム"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:package.json",
+    "manifest:Cargo.toml",
+    "release",
+    "docs/installation.md（laravel/rust-framework）"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README が短いので、package.json、Cargo.toml、framework 側の installation.md を読んだ。実際にアプリを作って動かしてはおらず、Rust 版のできや性能は分からない"
+}

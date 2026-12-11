@@ -1,0 +1,45 @@
+{
+  "repo": "lemomo-ai/lemo-opuscar",
+  "summarized_at": "2026-12-11",
+  "short": "lemo-opuscar は、コーディングエージェントに短編映像を作らせる「映像スタイル」を 99 種類集めた skill 集。スタイルを選んで題材を伝えると、エージェントが canvas や WebGL のコードでフレームを描き、音声と音楽を付けて動画に仕上げる。動画生成モデルは使わない。",
+  "what": "コードだけで短編映像を作る、Claude Code 向けのスタイル集",
+  "can_do": [
+    "99 種類の映像スタイル（STYLE.md と、コードだけで作ったデモ映像つき）から選び、「Neon Tubes のスタイルで、うちのコーヒー農園の映像を作って」と頼む",
+    "エージェントが canvas や WebGL（three.js）で1フレームずつ描画し、ffmpeg で動画にする（標準は 1920×1080、24fps）",
+    "ナレーションは text-to-speech、音楽は無料のサンプル素材から作る。自分の声、音楽、写真も使える",
+    "既存のスタイルを変えたり、白紙から自分のスタイルを作って保存したりできる（`~/lemo-my-styles/`）",
+    "ギャラリーサイトで、各スタイルのデモ映像と静止画を見られる"
+  ],
+  "install": [
+    "`claude plugin marketplace add lemomo-ai/lemo-opuscar`",
+    "`claude plugin install lemo-opuscar@lemolab`",
+    "Node 20 以上、ffmpeg 7 以上、Python 3.11 以上（または uv）が前提。Ubuntu 24.04 の ffmpeg 6.1 は古いので static build を使う"
+  ],
+  "how_to_use": "どのフォルダからでも Claude Code で `/lemo-opuscar:lemo-opuscar` と打つと、言語と、やりたいこと（ライブラリのスタイルで作る、自分のスタイルを作る、など）を聞かれる。初回は `~/lemo-opuscar` にガイドとツールをダウンロードする。または clone して `claude` を起動する。README は effort を high にすることを勧めている（`/effort high`）。",
+  "use_cases": [
+    "技術の解説動画や、プロダクトの紹介の短い動画を、動画編集ソフトなしで作る用途に使えそう",
+    "エージェントにコードで映像を作らせる手法（フレームごとの描画、音のミックス）の参考になりそう"
+  ],
+  "for_whom": "Claude Code を使い、解説や紹介の短い動画を、コードとプロンプトで作ってみたい人",
+  "similar": [
+    "Remotion：React でコードから動画を作るライブラリ。こちらはそれをエージェントに任せるためのスタイル集",
+    "動画生成 AI（Sora など）：こちらは生成モデルを使わず、コードで描く"
+  ],
+  "tech": "JavaScript（Node 20 以上、playwright-core、three.js）と Python（numpy、scipy、soundfile、pillow など）。ffmpeg でエンコードする。Claude Code の plugin と skill。3つのスタイルは、別途画像生成のツール（Codex CLI など）が要る。",
+  "caveats": "Claude 向けに作られ、README は他のモデルでは再現しにくいかもしれないとしている。1本の映像に、エージェントで 30〜60 分と、かなりの token がかかる。ライセンスは GitHub 上では判別不能（NOASSERTION）で、独自の LICENSE と、素材ごとの別ライセンス（CC-BY-NC などを含む）が同梱されている。商用で使う前に確認が要る。リポジトリは約 4,700 ファイルと大きい。README の記述が中心で、実際の映像の質は確認していない。",
+  "tags": [
+    "音声・画像・動画",
+    "AI エージェント",
+    "自動化・ワークフロー"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:package.json",
+    "manifest:requirements.txt",
+    "release"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README（先頭 60KB）と release を読んだが、実際に映像を作ってはおらず、LICENSE の中身も読んでいないため、ライセンスの条件は不明"
+}

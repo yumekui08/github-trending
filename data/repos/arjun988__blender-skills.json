@@ -1,0 +1,43 @@
+{
+  "repo": "arjun988/blender-skills",
+  "summarized_at": "2026-12-11",
+  "short": "blender-skills は、Blender での 3D 制作を AI エージェントに任せるための skill 集。モデリング、UV、マテリアル、ライティング、ゲームエンジンへの export などの手順を約 95 個の skill にまとめ、Blender MCP 経由で実際の Blender を操作させる。",
+  "what": "Blender を AI エージェントに操作させる skill 集",
+  "can_do": [
+    "blender-director という skill が依頼を読み、hard-surface、uv-workflow、materials、export-pipeline などの skill に順に振り分ける",
+    "モデリング、sculpting、retopology、リグ、アニメーション、ライティング、レンダリングなど、制作の各工程の skill がある",
+    "horror、low-poly、anime、pixel-art などの美術スタイルや、ゲームのジャンル別の方針の skill もある",
+    "参考画像を渡すと、カメラとジオメトリ、マテリアルを合わせ、スクリーンショットと比べる流れを繰り返す",
+    "Unity、Unreal、Godot 向けの export と、ポリゴン数の最適化、LOD、collision の skill がある",
+    "meshy-3d の skill で、Meshy の API による 3D 生成と Blender への取り込みもできる（MESHY_API_KEY と API のクレジットが要る）"
+  ],
+  "install": [
+    "`git clone https://github.com/arjun988/blender-skills.git`",
+    "`cp -r blender-skills/.claude/skills /path/to/your/project/.claude/skills/`（Claude Code）",
+    "Blender MCP には uv と BlenderMCP アドオンが要る"
+  ],
+  "how_to_use": "skill をプロジェクトの `.claude/skills/` にコピーし、Blender に BlenderMCP アドオンを入れて、サイドバーの N → BlenderMCP → Connect to Claude を押す。エージェントを再起動し、「Unreal 向けの 3k tris の SF のライフルを作って」のように頼む。詳しくは docs/BLENDER_MCP_SETUP.md。",
+  "use_cases": [
+    "Blender に慣れていない状態で、ゲーム用の簡単なアセットを AI に試作させる用途に使えそう",
+    "skill を役割ごとに分け、director が振り分ける構成の参考になりそう"
+  ],
+  "for_whom": "Blender で 3D アセットを作り、Cursor や Claude Code などのエージェントに作業を任せたい人",
+  "similar": [
+    "blender-mcp（ahujasid）：エージェントから Blender を操作する MCP の本体。これはその上に載せる skill 集"
+  ],
+  "tech": "中身の大半は Markdown の skill と参照文書で、.claude/skills と .cursor/skills に同じものがある。Blender と BlenderMCP アドオン、uv が要る。サイト（site/）は Next.js。Claude Code、Cursor、Kiro、Codex に対応。MIT ライセンス。",
+  "caveats": "README は skill の数を 94 と 95 で書き分けている（説明文は 94、本文は 95）。Claude の marketplace への掲載は審査中とあり、今は GitHub から直接入れる。作られて約5か月でバージョンは 1.3.0。skill の中身と、出てくる 3D の質は読んでおらず確認していない。「Senior Technical Art team」のような表現は README の宣伝。",
+  "tags": [
+    "AI エージェント",
+    "音声・画像・動画",
+    "ゲーム",
+    "開発ツール"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README と tree は読んだが、個々の skill の中身は読んでおらず、実際に Blender で動かしてもいない。機能は README の記述に依る"
+}
