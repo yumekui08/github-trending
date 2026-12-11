@@ -313,6 +313,12 @@
       "2026-11-05"
     ]
   },
+  "MiniMax-AI/minimax-code": {
+    "first_seen": "2026-12-11",
+    "seen": [
+      "2026-12-11"
+    ]
+  },
   "NVIDIA/OpenShell": {
     "first_seen": "2026-09-30",
     "seen": [
@@ -367,6 +373,12 @@
       "2026-12-08"
     ]
   },
+  "NousResearch/hermes-agent": {
+    "first_seen": "2026-12-11",
+    "seen": [
+      "2026-12-11"
+    ]
+  },
   "Nutlope/hallmark": {
     "first_seen": "2026-10-25",
     "seen": [
@@ -409,7 +421,8 @@
   "PurpleDoubleD/locally-uncensored": {
     "first_seen": "2026-12-10",
     "seen": [
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
     ]
   },
   "QwenLM/qwen-code": {
@@ -562,7 +575,8 @@
   "XiaomingX/ai-money-maker-handbook": {
     "first_seen": "2026-12-10",
     "seen": [
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
     ]
   },
   "ZhuLinsen/daily_stock_analysis": {
@@ -1021,7 +1035,8 @@
     "first_seen": "2026-12-09",
     "seen": [
       "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
     ]
   },
   "elayadesign/ai-design-skills": {
@@ -1135,6 +1150,12 @@
     "first_seen": "2026-12-09",
     "seen": [
       "2026-12-09"
+    ]
+  },
+  "forcedotcom/sf-skills": {
+    "first_seen": "2026-12-11",
+    "seen": [
+      "2026-12-11"
     ]
   },
   "garrytan/gbrain": {
@@ -1291,7 +1312,8 @@
   "hindsightai/hindsight": {
     "first_seen": "2026-12-10",
     "seen": [
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
     ]
   },
   "hmjz100/LinkSwift": {
@@ -1407,6 +1429,12 @@
       "2026-11-03"
     ]
   },
+  "koala73/worldmonitor": {
+    "first_seen": "2026-12-11",
+    "seen": [
+      "2026-12-11"
+    ]
+  },
   "kornia/kornia": {
     "first_seen": "2026-11-02",
     "seen": [
@@ -1417,7 +1445,8 @@
   "langbot-app/LangBot": {
     "first_seen": "2026-12-10",
     "seen": [
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
     ]
   },
   "lightpanda-io/browser": {
@@ -1486,7 +1515,8 @@
     "seen": [
       "2026-12-08",
       "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
     ]
   },
   "makecindy/cindy": {
@@ -1630,7 +1660,8 @@
       "2026-10-15",
       "2026-10-16",
       "2026-10-17",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
     ]
   },
   "mlabonne/llm-course": {
@@ -2366,6 +2397,12 @@
     "seen": [
       "2026-10-14",
       "2026-10-15"
+    ]
+  },
+  "zed-industries/gpui": {
+    "first_seen": "2026-12-11",
+    "seen": [
+      "2026-12-11"
     ]
   },
   "zed-industries/zed": {
