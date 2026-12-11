@@ -1,0 +1,40 @@
+{
+  "repo": "laravel/rust-framework",
+  "summarized_at": "2026-12-11",
+  "short": "rust-framework は、Laravel for Rust のフレームワーク本体（crate 名 laravel-rust）。Axum と Tokio の上に、routing、ORM、queue、workflow、event broadcasting などを載せた、Rust 製のフルスタック Web フレームワーク。アプリのひな形は laravel/rust にある。",
+  "what": "Laravel の Rust 版フルスタック Web フレームワーク本体",
+  "can_do": [
+    "routing、middleware、request の validation、session と cache（複数のバックエンド）",
+    "データベースの ORM、DB に依存しない schema migration、factory",
+    "queue による background job、並行タスク、耐障害性のある workflow、定期実行（schedule）",
+    "event の broadcasting（reverb）、通知、メール、検索、feature flag、HTTP client",
+    "Inertia による React や Vue のフロント連携",
+    "docs/ に、認証、認可、暗号化、deployment などの章立ての文書がある"
+  ],
+  "install": [],
+  "how_to_use": "アプリを作るときは、フレームワークを直接 clone せず、ひな形の laravel/rust と Laravel CLI で始めると思われる。入口は公式の installation guide（laravel.com/rust/docs）。",
+  "use_cases": [
+    "Rust で認証・queue・DB まで揃った Web サービスを作る際の土台として検討できそう",
+    "Laravel の API 設計を Rust でどう実現しているかを読む資料になりそう"
+  ],
+  "for_whom": "Rust でフルスタックの Web アプリを作りたい人、PHP の Laravel に慣れている人",
+  "similar": [
+    "Laravel（PHP 版）：同じ設計思想の元になったもの",
+    "Axum、Loco：Rust の Web フレームワーク。これは Axum を土台にしている"
+  ],
+  "tech": "Rust（workspace に cache、database、http、queue、workflow、reverb などの crate）。Axum と Tokio が土台。MIT ライセンス。",
+  "caveats": "公式 docs（installation）に、beta で 1.0 より前は破壊的変更がありうると明記されている。作られて約2か月（2026年10月）。README は機能一覧が中心で、コードの品質や性能は確認していない。Cargo.toml の description 以外のインストール手順は、材料にない。",
+  "tags": [
+    "Web",
+    "ライブラリ・SDK"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:Cargo.toml",
+    "docs/installation.md"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README は機能の一覧だけなので、tree、Cargo.toml、docs/installation.md を読んだ。ソースの中身は読んでおらず、各機能の成熟度は分からない"
+}
