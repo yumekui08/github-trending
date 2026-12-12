@@ -1,0 +1,47 @@
+{
+  "repo": "MervinPraison/PraisonAI",
+  "summarized_at": "2026-12-12",
+  "short": "PraisonAI は、LLM の agent を作る Python の framework。Ollama などのローカルモデルで、ネットワークなし・API key なしでも動かせる。Telegram や Slack の bot、ターミナルの coding agent、MCP server なども同じリポジトリに入っている。",
+  "what": "ローカルでも動く Python 製の AI agent framework",
+  "can_do": [
+    "Python で `Agent(instructions=..., model=...)` を書き、`start()` で agent を動かす。OpenAI など外部 API と、Ollama / vLLM / LM Studio のローカルモデルの両方を指定できる",
+    "memory、knowledge（文書検索）、tools、MCP、approval（人の承認）、guardrails、複数 agent のワークフロー（AgentFlow）を組み合わせる",
+    "実行回数・予算・タイムアウトの上限を決めて、agent の自律ループを止める条件を明示する",
+    "bot（Telegram、Discord、Slack、WhatsApp）、ターミナルの coding agent（praisonai-code）、Cursor などに繋ぐ MCP server（praisonai-mcp）を使う",
+    "ダッシュボード（チャット、agent、memory の UI）と、ローカルモデルの fine-tune 用の praisonai-train を使う",
+    "tools を Docker の sandbox で実行する設定がある"
+  ],
+  "install": [
+    "`pip install praisonai`",
+    "`export OPENAI_API_KEY=\"your-api-key\"`",
+    "軽い core だけなら `pip install praisonaiagents`",
+    "ローカルモデルだけで使う場合は、あらかじめ Ollama で `ollama pull llama3.2` する"
+  ],
+  "how_to_use": "`from praisonai import Agent` して `Agent(instructions=\"...\").start(\"質問\")` を呼ぶ。API key を使わない場合は `model=\"ollama/llama3.2\"` を指定し、Ollama を起動しておく。全部入りは `pip install \"praisonai[dashboard]\"` のあと `praisonai setup`。",
+  "use_cases": [
+    "外部 API に出せないデータを扱う社内の検証で、Ollama と組み合わせて agent を試すのに使えそう",
+    "Slack や Telegram に運用の問い合わせ bot を置く試作に使えそう",
+    "agent の承認・上限・sandbox といった制御の設計例として読むのに使えそう"
+  ],
+  "for_whom": "Python で LLM agent を組みたく、外部 API に頼らない構成（オフライン、オンプレ）も選びたい人",
+  "similar": [
+    "LangChain / LangGraph：agent や workflow を組む汎用 framework。こちらは bot、coding agent、dashboard まで同じリポジトリで揃える",
+    "CrewAI、AutoGen：複数 agent の framework で近い。こちらはローカルモデル前提の説明が厚い"
+  ],
+  "tech": "Python。複数のパッケージ（praisonaiagents、praisonai、praisonai-bot、praisonai-code、praisonai-mcp、praisonai-train）に分かれる。LLM は Ollama、vLLM、LM Studio、各社 API。Docker の Dockerfile と compose 設定あり。MIT ライセンス。",
+  "caveats": "リポジトリは大きく（約 140MB、ファイル約 9000）、README にも多数の機能が並ぶため、すべてが同じ成熟度とは限らない。「Private AI」は early access で、規制業種向けの有料相談の入口（Talk to us）になっている。リリースが頻繁（過去 1 年で 600 回以上と自称）で、API が変わりやすいと思われる。2024年3月に作られた。",
+  "tags": [
+    "AI エージェント",
+    "LLM",
+    "ライブラリ・SDK",
+    "セルフホスト"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "release"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README の前半と release を読んだが、examples や各パッケージのコードは読んでおらず、機能と成熟度は README の記述に依る。README の数字（ダウンロード数、リリース数）は作者自身の記載"
+}

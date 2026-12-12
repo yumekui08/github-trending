@@ -1,0 +1,45 @@
+{
+  "repo": "KKKKhazix/khazix-skills",
+  "summarized_at": "2026-12-12",
+  "short": "khazix-skills は、Claude Code や Codex などの coding agent に読み込ませる Agent Skills 7 個の集まり。多モデル協力、ディスク掃除、文書とメモリの整合などを、agent への指示として与える。説明は中国語。",
+  "what": "coding agent 向け Agent Skills の詰め合わせ",
+  "can_do": [
+    "agent-cast：使っている agent から、PC に入っている別の AI CLI（Codex、Gemini CLI など）を呼び、別案の作成やレビュー、作業の分担をさせる",
+    "leader：曖昧な要望を、目的・完了条件・やってはいけないことを含む「目標」の指示書にまとめ、/goal モードに貼れる形にする",
+    "storage-analyzer：ディスクを読み取り専用で走査し、安全度を 3 色に分けた HTML レポートを出す（macOS / Windows / Linux）",
+    "aihot：aihot.news の AI ニュース日報や動向を、API Key なしで取得する",
+    "neat-freak：作業後に、プロジェクトの文書、CLAUDE.md / AGENTS.md、agent のメモリを実際の変更に揃える",
+    "hv-analysis：製品や概念を調べて長文の PDF レポートにする。khazix-writer：作者の文体で中国語の長文を書く"
+  ],
+  "install": [
+    "`/plugin marketplace add KKKKhazix/khazix-skills`",
+    "`/plugin install khazix-skills@khazix-skills`",
+    "手動の場合は、Skill のフォルダごと `~/.claude/skills/<skill-name>/`（Codex などは `~/.agents/skills/<skill-name>/`）に置く"
+  ],
+  "how_to_use": "Claude Code で上の 2 コマンドを実行して plugin として入れる。あとは skill ごとの呼び出し文を agent に伝える（例：「帮我看看存储」でストレージ分析、作業後に `/neat`、目標づくりは「帮我给 agent 写个目标」）。手動で入れるときは SKILL.md だけでなく、フォルダ全体を置く。",
+  "use_cases": [
+    "長時間走らせる agent の指示書を作る手順の参考として、leader の考え方（完了条件、禁止事項、証拠の出し方）が使えそう",
+    "自分の CLAUDE.md や社内の docs が実装から古くなるのを抑えるのに、neat-freak が使えそう",
+    "複数の AI CLI を並べてレビューさせる運用の叩き台として、agent-cast が使えそう"
+  ],
+  "for_whom": "Claude Code や Codex を日常的に使い、便利な skill を拾って入れたい人。中国語の README を読める、または機械翻訳でよい人",
+  "similar": [
+    "Claude Code 公式の plugin / skill 機構：入れ物は同じで、これはその上に載る個人作者の skill 集",
+    "CleanMyMac、ncdu：storage-analyzer の用途に近い。こちらは agent が内容を説明して処分を提案する"
+  ],
+  "tech": "主言語は Python（agent-cast は Python 3.9 以上、外部依存なし）。skill の本体は SKILL.md（Markdown の指示書）と補助スクリプト。Agent Skills の標準に沿う。Claude Code、Codex など 40 以上の agent で使えるとされる。macOS / Linux / Windows。",
+  "caveats": "README は中国語が主（英語版 README.en.md あり）。ほとんどの skill は agent にファイルの読み書きとネットワーク権限が要る。agent-cast の読み取り専用の場面は、提示の指示と事後の差分確認で守る方式で、強い隔離ではなく、出所の分からないコードには使わないよう README が注意している。aihot は外部サービス aihot.news に依存する。作られて約8か月。",
+  "tags": [
+    "AI エージェント",
+    "開発ツール",
+    "自動化・ワークフロー"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "release"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README と release を読んだが、各 skill の SKILL.md や scripts の中身は読んでおらず、機能は README の記述に依る。hv-analysis と khazix-writer は README の冒頭の説明だけで確認した"
+}

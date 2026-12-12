@@ -1,0 +1,48 @@
+{
+  "repo": "weave-os/router",
+  "summarized_at": "2026-12-12",
+  "short": "router は、LLM API へのリクエストごとに使うモデルを選んで中継する Go 製の proxy。Anthropic、OpenAI、Gemini の API 形式を受け付け、Claude Code や Codex の接続先を差し替えて使える。Weave 社のホスト版と、自分で動かす版がある。",
+  "what": "リクエストごとにモデルを選ぶ LLM 向けの proxy",
+  "can_do": [
+    "Anthropic Messages、OpenAI Chat Completions / Responses、Gemini の形式のリクエストを受け、HMM（隠れマルコフモデル）の分類器で、有効なモデルから 1 つ選んで転送する",
+    "streaming、tool call、画像入力に対応する",
+    "`npx @weave-os/router` のインストーラで、Claude Code、Codex、Copilot、opencode、pi の接続先を router に切り替え、`off` で元に戻す",
+    "`POST /v1/route` で、モデルに送らずに振り分け結果だけ確認する",
+    "自前運用では Postgres と dashboard（/ui）で router key と利用状況を管理し、OpenTelemetry でトレースを送る",
+    "転送先は Anthropic、OpenAI、Gemini、OpenRouter、OpenAI 互換の endpoint"
+  ],
+  "install": [
+    "ホスト版：`npx @weave-os/router`（Node 18 以上が要る。router key は Weave の dashboard で作る）",
+    "自前運用：Docker、Go 1.26 以上、プロバイダの API key が要る",
+    "`git clone https://github.com/weave-os/router.git`",
+    "`make full-setup`（事前に `.env.local` に `OPENROUTER_API_KEY` と `ROUTER_ADMIN_PASSWORD` を書く）"
+  ],
+  "how_to_use": "ホスト版は `npx @weave-os/router --claude` のように使うツールを指定して設定する。自前運用は `make full-setup` のあと、`http://localhost:8080` を接続先にし、表示された `rk_...` の key を Bearer で渡す（`curl http://localhost:8080/v1/chat/completions -H 'Authorization: Bearer rk_...'`）。ツールごとに `--local` を付けるとローカルの router に向く。",
+  "use_cases": [
+    "コーディング agent の利用料を抑えるために、簡単なリクエストを安いモデルへ流す構成の検証に使えそう",
+    "社内で複数のプロバイダを 1 つの endpoint にまとめる gateway の参考として、API 形式の変換とログ収集の作りを読むのに使えそう",
+    "OpenTelemetry で LLM 呼び出しのコストや振り分けを可視化する用途に使えそう"
+  ],
+  "for_whom": "Claude Code や Codex の利用料と品質のバランスを調整したい人。LLM gateway を自前で運用したいインフラ寄りのエンジニア",
+  "similar": [
+    "OpenRouter：複数モデルへの単一 endpoint。こちらはリクエストごとの自動選択が主眼",
+    "LiteLLM：OpenAI 互換の proxy。用途は近い"
+  ],
+  "tech": "Go 1.26（gin、pgx、OpenTelemetry など）。Postgres を使う。HMM 分類器は別の sidecar で、既定ではその embedding が Google の embedding API を呼ぶ。Docker と docker compose（開発用）あり。Apache-2.0。",
+  "caveats": "README は、最良の体験はホスト版（Weave 管理）だと勧めており、自前運用の HMM は学習や online learning を省いた固定版。compose の既定は開発専用で、スタブの分類器は全リクエストを 1 グループに振る。「<50ms」「40〜70% の節約」は宣伝文句で、材料の範囲では検証していない。Cursor は外部から届く URL が必要で localhost 不可。FreeHand は確認なしでシェルを実行するとの注意あり。作られて約 7 か月。",
+  "tags": [
+    "LLM",
+    "ネットワーク",
+    "セルフホスト",
+    "AI エージェント"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:go.mod",
+    "manifest:docker-compose.yml"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README と go.mod、compose を読んだが、ルーティングの実装（分類器、strategy）のコードは読んでおらず、節約率や遅延は未検証"
+}
