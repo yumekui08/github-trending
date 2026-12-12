@@ -1,0 +1,38 @@
+{
+  "repo": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+  "summarized_at": "2026-12-12",
+  "short": "PathOfBuilding-PoE2 は、ゲーム Path of Exile 2 のキャラクター構成（build）を計画するオフラインのデスクトップアプリ。パッシブツリー、スキル、装備を組み、DPS や防御値を計算する。コミュニティが Lua で開発している。",
+  "what": "Path of Exile 2 の build を計算・計画するデスクトップアプリ",
+  "can_do": [
+    "スキルの DPS、継続ダメージ、life / mana / ES、reservation などを計算し、計算の内訳をタブで見られる",
+    "パッシブツリーを組み、ノードを割り振ったときの効果を計算に反映して確認する",
+    "スキルと support gem を複数組み合わせ、aura や curse などの切り替えもできる",
+    "ゲーム内の装備をコピーして貼り付け、全 unique 装備のデータベースやクラフト機能、rare 装備のテンプレートを使う",
+    "既存のキャラクターから、ツリー・装備・スキルをインポートし、共有コードで build を共有する"
+  ],
+  "install": [],
+  "how_to_use": "インストールはコマンドではなく、Releases ページの install wizard か portable zip をダウンロードして使う（Windows 向けと思われる。runtime に .exe と .dll が入っている）。起動後、ツリー・スキル・装備の各タブで build を組み、サイドバーの数値で結果を確認する。",
+  "use_cases": [
+    "ゲームの build を試行錯誤するプレイヤーの計算ツールとして使える（業務用途ではない）",
+    "Lua で書かれた大規模なオフライン計算アプリの構成例として、docs/ の calcOffence.md や modSyntax.md を読む使い方もできそう"
+  ],
+  "for_whom": "Path of Exile 2 のプレイヤー。ソフトウェアとしての用途はゲームに限られる",
+  "similar": [
+    "Path of Building（PoE 1 版）：同じコミュニティの前作。こちらは PoE2 向け"
+  ],
+  "tech": "主に Lua。実行環境は同梱の runtime（SimpleGraphic、lua51.dll など）で、Windows 向けのバイナリが入っている。テストは busted。Dockerfile と docker-compose.yml はテスト環境用と思われる（Lua 5.1 と luarocks を入れる）。",
+  "caveats": "ゲームのためのツールで、一般のソフトウェア用途はない。Path of Exile 2 のアップデートに合わせて頻繁に変わる（v0.25.0 の release は「1.0 のパッシブツリーを追加」など）。GitHub 上のライセンス表示は NOASSERTION で、README は MIT、3rd party は LICENSE.md と書いている。リポジトリが大きい（約 1.9GB）。作られて約 2 年。",
+  "tags": [
+    "ゲーム",
+    "デスクトップアプリ"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:Dockerfile",
+    "release"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}

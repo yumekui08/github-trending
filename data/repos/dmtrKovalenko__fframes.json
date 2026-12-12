@@ -1,0 +1,47 @@
+{
+  "repo": "dmtrKovalenko/fframes",
+  "summarized_at": "2026-12-12",
+  "short": "fframes は、コードから動画を描画する Rust 製の framework。各フレームを SVG のツリーとして Rust の関数で返し、ffmpeg で動画にエンコードする。AI agent に動画を書かせて繰り返し直す使い方を前提にしている。",
+  "what": "コードから動画を作る Rust 製の描画 framework",
+  "can_do": [
+    "`Video` trait を実装し、`render_frame` で `svgr!` マクロを使って各フレームの SVG を返す",
+    "タイムライン（`timeline!`）とイージングで、位置などをアニメーションさせる",
+    "音声の指定、字幕（WebVTT）、3D（three-d）、Skia ベースの描画に対応する",
+    "`cargo fframes new` で、縦横比・fps・テンプレートを選んで新しい動画プロジェクトを作る",
+    "リアルタイムのプレビューと、examples（hello-world、captions、podcast、tiktok など）を使う",
+    "リリースの内容から、ログのレベル制御やエンコーダの設定ができる"
+  ],
+  "install": [
+    "`cargo install --locked cargo-fframes`",
+    "`cargo fframes new my-video`",
+    "AI agent に使わせる場合は `npx skills add https://fframes.studio`",
+    "ffmpeg の codec ライブラリなどが要る（例：Ubuntu は `sudo apt-get install -y yasm nasm ffmpeg libx264-dev libx265-dev libopus-dev libclang-dev clang ninja-build libvpx-dev libasound2-dev`）"
+  ],
+  "how_to_use": "`cargo fframes new my-video` でプロジェクトを作り、`render_frame` に各フレームを SVG で書く。README は、まず skill を入れて AI agent に作りたい動画を頼み、繰り返し直す進め方を勧めている。examples/hello-world が最小の例。",
+  "use_cases": [
+    "社内の説明動画やリリース紹介を、コードと agent で再現可能に作る用途に使えそう",
+    "CI などで、データから動画を自動生成する用途に使えそう（Rust と ffmpeg のビルド環境が要る）",
+    "Remotion からの置き換えを検討するときの比較対象として使えそう"
+  ],
+  "for_whom": "動画をコードで作りたい Rust の書き手。AI agent に動画の制作を任せたい人",
+  "similar": [
+    "Remotion：React でコードから動画を作る。README は 30 倍以上速いと主張しており、render-bench/vs-remotion に比較がある（数値は未検証）"
+  ],
+  "tech": "Rust（workspace に fframes、fframes-skia-renderer、fframes-native-player、fframes-three-d、cargo-fframes など）。ffmpeg の libav を静的にリンクし、macOS と Linux（arm64、x86_64）では事前ビルドが使われ、それ以外はソースからビルドする。Windows は共有ビルドの FFmpeg 9.0 を使う。MIT。",
+  "caveats": "Rust と ffmpeg のビルド環境を整える必要があり、初回のビルドは重い（リポジトリも約 1.6GB）。「速さ」は作者の主張で、30 倍以上という数値は未検証。Windows は ffmpeg の用意が手作業。最新は v1.4.4。作られたのは 2021 年だが、README の内容は最近の AI agent 向けに書き直されている。",
+  "tags": [
+    "音声・画像・動画",
+    "ライブラリ・SDK",
+    "AI エージェント"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:Cargo.toml",
+    "manifest:package.json",
+    "release"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README の前半・インストール節と release、Cargo.toml を読んだが、コード自体は読んでおらず、速度の比較は未検証"
+}
