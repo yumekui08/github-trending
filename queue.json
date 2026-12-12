@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-12",
+  "items": [
+    {
+      "repo": "KKKKhazix/khazix-skills",
+      "rank": 5,
+      "status": "new",
+      "work_dir": ".work/KKKKhazix__khazix-skills",
+      "output": "data/repos/KKKKhazix__khazix-skills.json",
+      "refresh": false,
+      "materials": [
+        "meta",
+        "tree",
+        "readme",
+        "release"
+      ],
+      "errors": []
+    },
+    {
+      "repo": "MervinPraison/PraisonAI",
+      "rank": 9,
+      "status": "new",
+      "work_dir": ".work/MervinPraison__PraisonAI",
+      "output": "data/repos/MervinPraison__PraisonAI.json",
+      "refresh": false,
+      "materials": [
+        "meta",
+        "tree",
+        "readme",
+        "release"
+      ],
+      "errors": []
+    },
+    {
+      "repo": "weave-os/router",
+      "rank": 11,
+      "status": "new",
+      "work_dir": ".work/weave-os__router",
+      "output": "data/repos/weave-os__router.json",
+      "refresh": false,
+      "materials": [
+        "meta",
+        "tree",
+        "readme",
+        "manifest:go.mod",
+        "manifest:Dockerfile",
+        "manifest:docker-compose.yml"
+      ],
+      "errors": []
+    },
+    {
+      "repo": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "rank": 12,
+      "status": "new",
+      "work_dir": ".work/PathOfBuildingCommunity__PathOfBuilding-PoE2",
+      "output": "data/repos/PathOfBuildingCommunity__PathOfBuilding-PoE2.json",
+      "refresh": false,
+      "materials": [
+        "meta",
+        "tree",
+        "readme",
+        "manifest:Dockerfile",
+        "manifest:docker-compose.yml",
+        "release"
+      ],
+      "errors": []
+    },
+    {
+      "repo": "dmtrKovalenko/fframes",
+      "rank": 17,
+      "status": "weekly",
+      "work_dir": ".work/dmtrKovalenko__fframes",
+      "output": "data/repos/dmtrKovalenko__fframes.json",
+      "refresh": false,
+      "materials": [
+        "meta",
+        "tree",
+        "readme",
+        "manifest:package.json",
+        "manifest:Cargo.toml",
+        "release"
+      ],
+      "errors": []
+    }
+  ],
+  "deferred": []
+}
