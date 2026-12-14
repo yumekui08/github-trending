@@ -1,0 +1,50 @@
+{
+  "repo": "abhinavxd/libredesk",
+  "summarized_at": "2026-12-14",
+  "short": "libredesk は、メール、ライブチャット、WhatsApp の問い合わせを1つの受信箱で扱うセルフホストのカスタマーサポート desk。Go 製の単一バイナリで、Zendesk や Intercom の代わりを狙う。",
+  "what": "問い合わせ対応を一元化するセルフホストの support desk",
+  "can_do": [
+    "メール、ライブチャット、WhatsApp（Meta Cloud API）の会話を1つの受信箱で扱う",
+    "チーム、タグ、snooze、カスタム属性で会話を整理する",
+    "自動振り分け、ルールによる automation、macro、SLA 管理",
+    "検索できる多言語の help center（knowledge base）を公開する",
+    "AI assistant と agent copilot（返信の下書き、要約）",
+    "OIDC の SSO、権限ロール、activity log、API と webhook"
+  ],
+  "install": [
+    "`curl -LO https://github.com/abhinavxd/libredesk/raw/main/docker-compose.yml`",
+    "`curl -LO https://github.com/abhinavxd/libredesk/raw/main/config.sample.toml`",
+    "`cp config.sample.toml config.toml`",
+    "`docker compose up -d`",
+    "`docker exec -it libredesk_app ./libredesk --set-system-user-password`",
+    "バイナリの場合は、リリースを展開して `./libredesk --install` を実行する"
+  ],
+  "how_to_use": "`http://localhost:9000` を開き、ユーザー名 `System`、上のコマンドで決めたパスワードでログインする。そのあと inbox（メールなど）を設定する。",
+  "use_cases": [
+    "社内の IT 問い合わせ窓口を、SaaS を使わず自前のサーバーで運用する用途に使えそう",
+    "小規模なプロダクトのサポート窓口を、1バイナリと PostgreSQL / Redis で立てる用途に使えそう",
+    "webhook や API で、障害通知やチケット管理と連携する用途に使えそう"
+  ],
+  "for_whom": "サポート窓口を自前で運用したい人。Docker と PostgreSQL を扱える人。",
+  "similar": [
+    "Chatwoot：セルフホストできる OSS のサポート desk。libredesk は Go の単一バイナリで構成が軽いとされる",
+    "Zendesk、Intercom：商用 SaaS。libredesk はこれらの代替をうたう"
+  ],
+  "tech": "バックエンドは Go、フロントエンドは Vue.js 3（Shadcn UI）。PostgreSQL と Redis を使う（README の Railway の説明と docker-compose による）。Docker イメージあり。",
+  "caveats": "ライセンスは AGPL-3.0。AI assistant などの AI 機能は、外部の LLM provider の設定が要ると思われる（README では未確認）。2024年5月作成で、リリースの頻度が高く、設定項目や挙動が変わりやすい（v2.10.0）。Railway の利用者は、PostgreSQL のデータの volume 移行について告知を読む必要がある。",
+  "tags": [
+    "セルフホスト",
+    "Web",
+    "その他"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:go.mod",
+    "manifest:docker-compose.yml",
+    "release"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}

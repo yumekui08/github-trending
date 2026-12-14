@@ -1,0 +1,42 @@
+{
+  "repo": "antoniaci/blackbird",
+  "summarized_at": "2026-12-14",
+  "short": "blackbird は、ユーザー名またはメールアドレスから、600以上のサイトでアカウントの有無を調べる Python 製の OSINT CLI。結果を PDF / CSV に出力でき、オプションで AI による profiling もできる。",
+  "what": "ユーザー名・メールからアカウントを探す OSINT CLI",
+  "can_do": [
+    "ユーザー名で600以上のサイトにアカウントがあるかを検索する",
+    "メールアドレスで登録先のサイトを検索する",
+    "検索リストに WhatsMyName プロジェクトのデータを使う",
+    "結果を PDF や CSV に書き出す",
+    "`--ai` で、見つかったサイト名から利用者の傾向を推測する profile を作る（送るのはサイト名だけと README にある）"
+  ],
+  "install": [
+    "`git clone https://github.com/p1ngul1n0/blackbird`",
+    "`cd blackbird`",
+    "`pip install -r requirements.txt`"
+  ],
+  "how_to_use": "`python blackbird.py --username johndoe` でユーザー名検索、`--email` でメール検索。`--pdf` で PDF 出力。AI を使うときは先に `--setup-ai` で API キーを作る。",
+  "use_cases": [
+    "自社のセキュリティ調査で、特定のハンドル名が使われているサービスを洗い出す用途に使えそう",
+    "pentest や red team の事前調査（OSINT）で、対象組織の公開アカウントを確認する用途に使えそう",
+    "自分のユーザー名やメールがどのサービスで使われているかの棚卸しに使えそう"
+  ],
+  "for_whom": "OSINT や pentest の事前調査をする人。自分のアカウントの露出を確認したい人。",
+  "similar": [
+    "Sherlock：ユーザー名でアカウントを探す定番ツール。blackbird はメール検索、PDF 出力、AI profiling が加わる"
+  ],
+  "tech": "Python 製。依存は aiohttp、requests、rich、reportlab（PDF 出力）、pillow など。Dockerfile あり。",
+  "caveats": "README の Disclaimer に、教育目的のみで、許可なく使ってはいけないとある。ライセンスが GitHub 上で未設定（meta の license が null）で、利用条件が不明。AI 機能は外部サービスにサイト名を送る。無料だが日次の利用上限がある。リポジトリの owner（antoniaci）と README 内の clone 先（p1ngul1n0/blackbird）が異なる。",
+  "tags": [
+    "セキュリティ",
+    "CLI"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:requirements.txt"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README と tree は読んだが、検索の実装（src/modules）や docs の詳細は読んでいない。サイト数やメール検索の仕組みは README の記述に基づく。"
+}

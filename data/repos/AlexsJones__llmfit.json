@@ -1,0 +1,46 @@
+{
+  "repo": "AlexsJones/llmfit",
+  "summarized_at": "2026-12-14",
+  "short": "llmfit は、手元の CPU・RAM・GPU を検出して、どのオープンな LLM が快適に動くかを一覧にする Rust 製の CLI / TUI。量子化ごとのメモリ使用量と速度を見積もる。",
+  "what": "手元のマシンで動く LLM を探す Rust 製 CLI / TUI",
+  "can_do": [
+    "CPU、RAM、GPU、VRAM、unified memory を自動検出する",
+    "モデルを fit、速度、品質、context の観点でスコアリングして順位付けする",
+    "量子化形式（GGUF、AWQ、GPTQ、EXL2）ごとのメモリ使用量と tokens/sec を見積もる",
+    "Ollama、llama.cpp、MLX、LM Studio などのローカル runtime と連携する",
+    "`llmfit serve` で Web UI と REST API（/api/v1/models など）を出す",
+    "Kubernetes や Ray の GPU クラスタに載せられるモデルを計画する（cluster mode）"
+  ],
+  "install": [
+    "`brew install AlexsJones/llmfit/llmfit`",
+    "`curl -fsSL https://llmfit.axjns.dev/install.sh | sh`",
+    "`uv tool install -U llmfit`",
+    "`docker run -it --rm ghcr.io/alexsjones/llmfit --tui`"
+  ],
+  "how_to_use": "引数なしで `llmfit` を実行すると TUI が開き、検出したスペックとモデルの順位が出る。スクリプトからは `llmfit recommend --json`、表で見るなら `llmfit fit`。",
+  "use_cases": [
+    "GPU サーバーを買う前や借りる前に、載せられるモデルの大きさを見積もる用途に使えそう",
+    "Kubernetes / Ray の GPU プールに vLLM で載せられる構成を事前に確認する用途に使えそう",
+    "`llmfit serve` の API を社内の GPU 台帳やデプロイ自動化から呼ぶ用途に使えそう"
+  ],
+  "for_whom": "ローカルや自前の GPU で LLM を動かしたく、どのモデルが載るかを事前に知りたい人。",
+  "similar": [
+    "LM Studio：モデルの検索と実行ができる GUI。こちらはハードウェアに対する適合度の見積もりが中心"
+  ],
+  "tech": "Rust 製の workspace（llmfit-core、llmfit-tui、llmfit-desktop）。macOS（Apple Silicon / Intel）、Linux（x86_64 / ARM64）、Windows に対応。NVIDIA CUDA、AMD ROCm、Intel OneAPI、Apple Silicon を検出。Docker イメージあり。",
+  "caveats": "速度やメモリは見積もりで、実測と差が出ることがある（README では実測を取り込む benchmark 機能がある）。cluster mode の Ray 対応は preview で、README によればモックの Ray Dashboard でしか試していない。作成は2026年2月でまだ新しく、リリースの頻度が高い（v1.1.24）。",
+  "tags": [
+    "LLM",
+    "CLI",
+    "開発ツール"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:Cargo.toml",
+    "release"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}

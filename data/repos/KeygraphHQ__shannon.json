@@ -1,0 +1,46 @@
+{
+  "repo": "KeygraphHQ/shannon",
+  "summarized_at": "2026-12-14",
+  "short": "shannon は、Web アプリと API を対象に、ソースコードの解析から実際の exploit 実行までを自動で行う AI pentester。exploit で再現できた脆弱性だけをレポートに載せる方針。",
+  "what": "Web アプリと API を攻撃して検証する AI pentester",
+  "can_do": [
+    "ソースコードを解析して攻撃経路の候補を洗い出す",
+    "ブラウザ自動操作やコマンドラインツールで、動いているアプリに実際に exploit を試す",
+    "PoC で再現できた脆弱性だけを PDF / Markdown / JSON / SARIF のレポートにする",
+    "ログイン、TOTP、メール認証を含む認証付きのテストを設定ファイルで指定する",
+    "中断したスキャンを再開する",
+    "GitHub Actions / GitLab CI から実行し、深刻度のしきい値でパイプラインを失敗させる"
+  ],
+  "install": [
+    "前提：Docker と Node.js 22 以上、AI provider の API キー（または対応する subscription）が要る",
+    "`npx @keygraph/shannon@latest setup`",
+    "`npx @keygraph/shannon@latest start -u https://your-app.com -r /path/to/your/repo`"
+  ],
+  "how_to_use": "setup の対話ウィザードで認証情報を設定し、start に対象の URL（-u）とソースのリポジトリ（-r）を渡す。対象は自分が管理するか、書面で許可を得た環境に限る。本番環境には向けない。",
+  "use_cases": [
+    "staging 環境に対して、リリースごとに exploit 付きの脆弱性診断を回す用途に使えそう",
+    "CI に組み込んで、exploit が成功した深刻度の高い脆弱性があればマージを止める用途に使えそう",
+    "自社の社内向け Web アプリや API を、人手の診断が回らない範囲で一次チェックする用途に使えそう"
+  ],
+  "for_whom": "自分で管理する Web アプリ・API の脆弱性診断を自動化したい人。LLM の API 費用を負担できる人。",
+  "similar": [
+    "OWASP ZAP：Web アプリの脆弱性スキャナ。こちらは LLM がソースを読んで exploit まで試す点が違う",
+    "Burp Suite：手動診断の定番ツール。こちらは自律エージェントで動く"
+  ],
+  "tech": "TypeScript 製の monorepo（pnpm、turbo）。worker は Docker コンテナで動き、README の記述から Temporal を使うと思われる。Anthropic / OpenAI / AWS Bedrock などの LLM provider に対応。",
+  "caveats": "実際に exploit を実行するので、許可のない環境や本番環境には使えない。LLM provider の API 費用（または subscription）が要る。Anthropic と OpenAI は cyber 系の用途に safeguard があり、事前の手続きが要る。xAI は現状サポート外と README にある。ライセンスは AGPL-3.0。同じ Shannon が Keygraph の商用版（Pro / Enterprise）にも使われており、README に商用版への案内がある。",
+  "tags": [
+    "セキュリティ",
+    "AI エージェント",
+    "CLI"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:package.json",
+    "release"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}
