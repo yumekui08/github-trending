@@ -1,0 +1,46 @@
+{
+  "repo": "EL4CTEO/blender-skills",
+  "summarized_at": "2026-12-16",
+  "short": "blender-skills は、Blender 5.2 LTS と 5.3 の作業を AI エージェントに任せるための Agent Skills 集。32 の skill と 45 の headless ツールで、scene の確認、コピーへの変更、render の確認、export 後の検査まで行う。",
+  "what": "Blender を agent に操作させる skill とツールの集まり",
+  "can_do": [
+    "blender-core を入口に、modeling、UV、PBR、baking、rigging、animation、rendering、export などの専門 skill を読み込ませる",
+    "Blender を headless（背景）で動かし、保存済みのファイルのコピーを変更して render で結果を確かめる",
+    "--list でツールを探し、--tool NAME -- --help で JSON の引数 schema を読み、--require-pass で検査の失敗を終了コードにする",
+    "v2.0.0 の新 skill：camera framing、compositing、Gaussian splats（PLY・SPZ の検査）、interchange QA（export したファイルの再 import 検査）",
+    "任意で Blender MCP bridge を使い、開いている scene を直接操作する"
+  ],
+  "install": [
+    "`codex plugin marketplace add EL4CTEO/blender-skills`",
+    "`codex plugin add blender-agent-skills@blender-agent-skills`",
+    "`/plugin marketplace add EL4CTEO/blender-skills`（Claude Code）",
+    "`/plugin install blender-agent-skills@blender-agent-skills`（Claude Code）",
+    "`npx @el4cteo/blender-skills --agent codex --project .`（npm、Node.js 18 以上）"
+  ],
+  "how_to_use": "Blender を入れ、必要なら BLENDER_EXE で実行ファイルを指定する。まず `python skills/blender-core/scripts/run_in_blender.py --list` と `--which` で環境を確かめ、`--tool env_report -- --limit 5` を実行する。その後 agent に scene と測れる目標を渡す。",
+  "use_cases": [
+    "ゲーム用アセットの export 後の検査（再 import、スキン、アニメーション）を CI のように自動化するのに使えそう",
+    "Blender の GUI を開かずに、バッチで render や変換をする仕組みの下敷きになりそう",
+    "agent 向けに『検査できる skill』を作るときの設計の参考になりそう"
+  ],
+  "for_whom": "Blender を使う 3D・ゲームアセットの制作者で、Codex や Claude Code などの agent に作業を任せたい人",
+  "similar": [
+    "Blender MCP：開いている Blender を agent から直接操作する。こちらは headless の実行と検査が中心で、MCP は任意",
+    "arjun988/blender-skills：同じ名前の別リポジトリで、skill 集という点は近い"
+  ],
+  "tech": "Python 3.9 以上（runner は外部パッケージ不要）と Blender 5.2 LTS・5.3（Gaussian splats の native import は 5.3 が必要）。installer は Node.js 18 以上の npm パッケージ。MIT ライセンス。",
+  "caveats": "作られて約2か月で、v2.0.0 は 1.x から互換性が変わる（失敗時に nonzero で終わる、引数の指定方法が変わる）。Blender 本体が別に要る。README のテスト結果（Windows 136 件、Linux 129 件）は作者側の報告。Blender 5.3 は 5.3.1 を勧めている。",
+  "tags": [
+    "AI エージェント",
+    "音声・画像・動画",
+    "自動化・ワークフロー"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "release"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README と release を読んだが、個々の SKILL.md やツールの中身、実際の動作は調べていない。similar は一般的な知識による"
+}

@@ -1,0 +1,41 @@
+{
+  "repo": "horizon-rust/horizon",
+  "summarized_at": "2026-12-16",
+  "short": "horizon は、Minecraft Java Edition 26.3 を Rust で一から書き直した互換クライアント・サーバー。既存のワールドとサーバーにそのまま接続でき、Rust 製の mod API も持つ。",
+  "what": "Minecraft を Rust で再実装したゲームクライアント",
+  "can_do": [
+    "既存の Minecraft Java Edition のワールドをそのまま開いて、survival・creative・hardcore を遊ぶ",
+    "vanilla サーバーや Horizon サーバー、LAN に接続する。招待コードでワールドを友達と共有する",
+    "Horizon 独自の mod（zoom、minimap など）と shader pack を使う。mod は Rust で書ける",
+    "専用サーバー（dedicated server）を動かす。低メモリ・高速起動をうたっている",
+    "HDR、コントローラー対応、グラフィックスの preset、動的ライト、1,024 chunk 先までの描画"
+  ],
+  "install": [],
+  "how_to_use": "公式サイト playhorizon.dev か Releases から Horizon の launcher をダウンロードして起動する。Minecraft: Java Edition 26.3 を自分で購入して一度起動しておく必要がある（Horizon は Minecraft のファイルを含まず、手元のゲームから組み立てる）。",
+  "use_cases": [
+    "Minecraft の専用サーバーを少ないメモリで動かす用途に使えそう（README のベンチマークは作者自身の計測）",
+    "Rust 製の大規模な game engine の構成（約 90 の crate に分割）を読む参考になりそう",
+    "wasm や native の mod API を持つ、拡張しやすいゲームの設計例として見られそう"
+  ],
+  "for_whom": "Minecraft Java Edition を持っていて、軽さや mod の Rust 化に興味がある人。Rust の大規模プロジェクトを読みたい人",
+  "similar": [
+    "Minecraft Java Edition + Sodium など：遊べる内容は同じ。こちらはエンジン自体を Rust で作り直している",
+    "Pumpkin：Rust 製の Minecraft サーバー。こちらはクライアントも含む"
+  ],
+  "tech": "Rust（Cargo の workspace、crate は約 90）。描画は wgpu と Vulkan。mod は wasm と native。Windows（x64、ARM64）、macOS 12 以降、Linux（x86-64）で動く。Minecraft: Java Edition の正規コピーが要る。",
+  "caveats": "Minecraft 公式ではなく、Mojang や Microsoft とは無関係と明記されている。ライセンスは LGPL v3 以降（GitHub 上は NOASSERTION で、MIT の過去コードも混在）。「3.5倍速く起動」「FPS が 38% 多い」は作者の環境（Ryzen 7 9800X3D、RTX 5080）での数値。作られてから約2か月で更新が非常に活発。リポジトリは約 790MB と大きい。",
+  "tags": [
+    "ゲーム",
+    "言語・ランタイム",
+    "デスクトップアプリ"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:Cargo.toml",
+    "release"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README は製品紹介が中心で、内部の作りは tree.txt と release から推測した。コードや docs は読んでおらず、性能の数値は検証していない"
+}

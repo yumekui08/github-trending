@@ -1,0 +1,37 @@
+{
+  "repo": "openai/plugins",
+  "summarized_at": "2026-12-16",
+  "short": "plugins は、OpenAI の Codex 向け plugin の例を集めたリポジトリ。Figma、Notion、Slack、Stripe、Vercel など約 60 の plugin があり、skill、MCP、app の設定を束ねた構成の見本になる。",
+  "what": "Codex 向け plugin のサンプル集",
+  "can_do": [
+    "plugins/<名前>/ ごとに、必須の .codex-plugin/plugin.json と、skills/、.mcp.json、.app.json、agents/、commands/、hooks.json などの付属物の構成例を見られる",
+    "Figma、Notion、Slack、Linear、Datadog、Sentry、Stripe、Supabase など外部サービス連携の plugin が揃っている",
+    "iOS、macOS、Web アプリ、Expo など開発向けの skill 束も入っている",
+    "既定の marketplace（.agents/plugins/marketplace.json）と、API キーでログインする人向けの api_marketplace.json がある"
+  ],
+  "install": [],
+  "how_to_use": "Codex から marketplace を登録して plugin を追加する使い方と思われる（README には手順がない）。自作の plugin を書くなら、plugins/ の中から近いものを選んで構成を真似る。",
+  "use_cases": [
+    "自社サービスを Codex から使わせる plugin を作るときの雛形に使えそう",
+    "Datadog や Sentry の plugin を読んで、監視ツールを agent から叩く skill の書き方の参考になりそう",
+    "Claude Code の plugin や skill と構成を比べる材料になりそう"
+  ],
+  "for_whom": "Codex の plugin を作りたい人、agent 向けの外部サービス連携の作り方を見たい人",
+  "similar": [
+    "Claude Code の plugin marketplace：plugin で skill・MCP などを束ねる考え方は近い。こちらは Codex 向けの形式"
+  ],
+  "tech": "主に JSON の manifest と Markdown の skill、一部 JavaScript。Codex の plugin 形式。",
+  "caveats": "README が短く、インストール手順や動作の説明がない。「curated collection of examples」とあり、製品としての保証は不明。ライセンスは GitHub 上で未設定（null）なので、再利用の条件が分からない。README が触れている plugins/netlify などは tree の先頭 2 階層に見えない。plugin の中身は読んでいない。",
+  "tags": [
+    "AI エージェント",
+    "開発ツール",
+    "ライブラリ・SDK"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README と tree だけを読み、個々の plugin の中身（plugin.json や skill）は調べていない。Codex 側での使い方は README に書かれておらず推測"
+}

@@ -1,0 +1,40 @@
+{
+  "repo": "danieldaeschle/rusty-teams",
+  "summarized_at": "2026-12-16",
+  "short": "rusty-teams は、Microsoft Teams の chat・通話・予定表を扱える Rust 製のネイティブクライアント。Teams の web アプリと同じ API を使う非公式ツールで、Windows、Linux、macOS で動く。",
+  "what": "Rust 製のネイティブ Microsoft Teams クライアント",
+  "can_do": [
+    "chat、channel、通話、meeting（lobby、画面共有、背景ぼかし、字幕）を使う",
+    "ローカルの cache から起動し、全文検索を使う。Ctrl+K で切り替える",
+    "Outlook の予定表を見る。Google Calendar も合わせて表示できる",
+    "ローカルの MCP server を立て、coding agent に許可した chat を読ませて返信案を作らせる（送るのは人間）",
+    "guest の組織を切り替える。tray アイコンから常駐させる"
+  ],
+  "install": [],
+  "how_to_use": "Releases から OS ごとのビルドをダウンロードし、職場のアカウントでサインインする。Linux と macOS では既定のブラウザを headless で起動してサインインする。MCP は Settings > MCP で有効にする（既定は off）。",
+  "use_cases": [
+    "公式の Teams クライアントが重い Linux の作業環境で、軽い代替として試せそう",
+    "MCP で chat の内容を agent に読ませ、返信の下書きや要約に使えそう",
+    "GPUI を使った大きなデスクトップアプリの構成の参考になりそう"
+  ],
+  "for_whom": "仕事で Teams を使い、Linux などで動作の軽いクライアントがほしい人。Rust の GUI アプリを読みたい人",
+  "similar": [
+    "Microsoft Teams 公式クライアント：機能の対象は同じ。こちらは非公式で、web アプリの API を借りる",
+    "teams-for-linux：Teams の web を包む Electron アプリ。こちらは Rust のネイティブ UI"
+  ],
+  "tech": "Rust（edition 2024、UI は GPUI）。SQLite で cache と検索、libwebrtc で通話、DevTools protocol（CDP）で Teams の web ページからトークンを借りる。Windows は WebView2、Linux は Chromium 系か Firefox 系のブラウザが要る。",
+  "caveats": "Microsoft 非公式で、Teams の web 用 API に依存するため、予告なく動かなくなる可能性がある。会社の規定で非公式クライアントが許されるかの確認が要る。作られてから約2か月で、v0.9.0 の段階。開発に Claude Code が使われている形跡がある（release 文に session の記載）。",
+  "tags": [
+    "デスクトップアプリ",
+    "その他"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:Cargo.toml",
+    "release"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README と release を読んだが、実際には動かしておらず、機能は README の記述に依る。similar の teams-for-linux との違いは一般的な知識による"
+}
