@@ -1,0 +1,43 @@
+{
+  "repo": "google-gemini/gemini-skills",
+  "summarized_at": "2026-12-18",
+  "short": "gemini-skills は、Gemini API・SDK の使い方を AI コーディングエージェントに教える skill 集。モデルの学習時点より後の API 変更や best practice を、エージェントのコンテキストに足せる。Claude Code、Cursor、Codex などにプラグインとして入れられる。",
+  "what": "Gemini API 向けのエージェント用 skill 集",
+  "can_do": [
+    "Gemini API（Interactions API など）でのテキスト生成、チャット、streaming、function calling、structured output の書き方をエージェントに伝える skill（gemini-api-dev）",
+    "シェルから Gemini API を呼ぶ CLI（gemini-api）の使い方の skill（gemini-api-cli）",
+    "Gemini embeddings と File Search を使った RAG 構築の skill（gemini-embeddings-rag）",
+    "Live API による音声・動画のリアルタイム双方向 streaming アプリの skill（gemini-live-api-dev）",
+    "動画生成・編集（gemini-omni-flash-api）と、リアルタイムの 3D 世界生成（genie-4-live-world）の skill",
+    "Claude Code、Cursor、OpenAI Codex、Antigravity、Vercel skills CLI、Context7 CLI から導入できる"
+  ],
+  "install": [
+    "`npx skills add google-gemini/gemini-skills --skill gemini-api-dev`",
+    "`/plugin marketplace add google-gemini/gemini-skills`",
+    "`/plugin install gemini-skills@gemini-skills`"
+  ],
+  "how_to_use": "インストール後は、エージェントに Gemini API を使うコードを書かせると、skill の内容が参照される。`npx skills add google-gemini/gemini-skills --list` で入れられる skill の一覧を対話的に選べる。",
+  "use_cases": [
+    "Gemini API を使う社内ツールや自動化スクリプトを、エージェントに書かせるときの精度の底上げに使えそう",
+    "モデルや SDK の更新が速いため、古い API の書き方を出させない対策として使えそう",
+    "Claude Code など複数のエージェントに共通の知識として配布する手本になりそう"
+  ],
+  "for_whom": "Gemini API を使うアプリを AI コーディングエージェントと一緒に書く開発者",
+  "similar": [
+    "Context7：ライブラリのドキュメントをエージェントに渡す点は近い。こちらは Gemini 専用の skill 集"
+  ],
+  "tech": "中身は主に Markdown の skill 定義とプラグイン設定（.claude-plugin、.codex-plugin、.cursor-plugin）。リポジトリ自体は小さい（約 534KB）。Gemini API の SDK は Python と TypeScript を扱う。動かすには別途 Gemini API の利用環境が要る。",
+  "caveats": "README に「Google の公式サポート対象の製品ではない」と明記されている。README の評価結果（正答率 87%、96%）は Google 側の自己評価で、独立した検証ではない。Gemini モデルの新しい名前が多数並ぶ。一部のモデルや API が今すぐ誰でも使えるかは材料から分からない。作られて約10か月で、更新が速い。skill の内容は今後変わると思われる。",
+  "tags": [
+    "AI エージェント",
+    "LLM",
+    "ライブラリ・SDK"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README と tree だけを読んだ。各 skill の中身（skills/ 以下）は読んでいないので、実際にどこまで書かれているかは推測。"
+}

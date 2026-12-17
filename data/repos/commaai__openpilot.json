@@ -1,0 +1,41 @@
+{
+  "repo": "commaai/openpilot",
+  "summarized_at": "2026-12-18",
+  "short": "openpilot は、対応する市販車（325車種以上）の運転支援を強化するオープンソースのソフトウェア。専用デバイス comma four を車に付けて使う。最新の 1.0 では、信号や渋滞に応じた速度制御が常時有効になった。",
+  "what": "市販車の運転支援を強化するオープンソース OS",
+  "can_do": [
+    "対応車種で、カメラ映像から車線維持や速度制御を行う運転支援を提供する",
+    "1.0 の Autospeed で、赤信号での停止、カーブでの減速、周囲の車に合わせた速度調整を行う（設定速度は上限として扱う）",
+    "常時有効の居眠り検知（sleep detection）を備える",
+    "ISO26262 のガイドラインに沿って開発され、安全に関わる部分は C で書かれ、車種ごとにシミュレーション上の安全テストがある",
+    "tools/ にデータ解析などの開発用ツールがあり、docs.comma.ai にコードのドキュメントがある"
+  ],
+  "install": [
+    "`bash <(curl -fsSL openpilot.comma.ai)`"
+  ],
+  "how_to_use": "comma four のセットアップ時に、独自ソフトウェアの URL として `openpilot.comma.ai` を入力すると release 版が入る。車種ごとの harness（接続用ケーブル）が別に要る。開発する場合は docs/CONTRIBUTING.md と docs.comma.ai を見る。",
+  "use_cases": [
+    "ロボティクスや組み込み Linux の大規模な実コードとして、プロセス間通信（msgq、cereal）や常時稼働システムの作りを読む教材に使えそう",
+    "車載データの収集・解析ツールの設計を調べる参考になりそう",
+    "対応車種を持っていれば、実車での運転支援の実験に使えそう"
+  ],
+  "for_whom": "対応車種を持ち、専用デバイスを取り付けて試したい人。または自動運転・ロボティクスのソフトウェアの実装を読みたい開発者",
+  "similar": [
+    "Autoware：自動運転用のオープンソースソフトウェア。こちらは市販車への後付けの運転支援が中心"
+  ],
+  "tech": "主に Python（ビルドは SCons）。pyproject.toml の依存は numpy、pycapnp、requests など。安全に関わる部分は C（opendbc、panda）。Python は 3.12.3 以上 3.13 未満。Linux 前提で、実行には comma four などの専用ハードウェアが要る。",
+  "caveats": "実際の車の運転に関わる。使うと自己責任の範囲が大きく、対応車種・ハードウェアの制約がある（README に docs/LIMITATIONS.md と docs/SAFETY.md あり）。専用デバイス（comma four）と car harness の購入が必要。リポジトリが大きい（約 1.6GB）。nightly などの開発ブランチは不安定と README に書かれている。README の「ロボティクス用の OS」という説明は、現状は運転支援が中心で、それ以外の用途は材料から分からない。",
+  "tags": [
+    "機械学習",
+    "その他"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:pyproject.toml",
+    "release"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}
