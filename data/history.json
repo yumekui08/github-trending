@@ -46,7 +46,8 @@
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-16"
+      "2026-12-16",
+      "2026-12-17"
     ]
   },
   "ChromeDevTools/chrome-devtools-mcp": {
@@ -627,6 +628,12 @@
       "2026-12-12"
     ]
   },
+  "Zaneris/passenger": {
+    "first_seen": "2026-12-17",
+    "seen": [
+      "2026-12-17"
+    ]
+  },
   "ZhuLinsen/daily_stock_analysis": {
     "first_seen": "2026-11-10",
     "seen": [
@@ -801,6 +808,12 @@
     "first_seen": "2026-11-19",
     "seen": [
       "2026-11-19"
+    ]
+  },
+  "aquasecurity/trivy": {
+    "first_seen": "2026-12-17",
+    "seen": [
+      "2026-12-17"
     ]
   },
   "ashhart/TensorFold": {
@@ -1044,7 +1057,8 @@
   "danieldaeschle/rusty-teams": {
     "first_seen": "2026-12-16",
     "seen": [
-      "2026-12-16"
+      "2026-12-16",
+      "2026-12-17"
     ]
   },
   "debpalash/VoiceStudio": {
@@ -1284,6 +1298,12 @@
       "2026-10-28"
     ]
   },
+  "gofiber/fiber": {
+    "first_seen": "2026-12-17",
+    "seen": [
+      "2026-12-17"
+    ]
+  },
   "goharbor/harbor": {
     "first_seen": "2026-12-09",
     "seen": [
@@ -1377,7 +1397,8 @@
       "2026-10-01",
       "2026-10-02",
       "2026-10-03",
-      "2026-12-16"
+      "2026-12-16",
+      "2026-12-17"
     ]
   },
   "hindsightai/hindsight": {
@@ -1406,7 +1427,8 @@
   "horizon-rust/horizon": {
     "first_seen": "2026-12-16",
     "seen": [
-      "2026-12-16"
+      "2026-12-16",
+      "2026-12-17"
     ]
   },
   "huggingface/transformers": {
@@ -1444,7 +1466,8 @@
   "jamwithai/production-agentic-rag-course": {
     "first_seen": "2026-10-04",
     "seen": [
-      "2026-10-04"
+      "2026-10-04",
+      "2026-12-17"
     ]
   },
   "jbiaojerry/ebook-treasure-chest": {
@@ -1647,7 +1670,8 @@
       "2026-11-11",
       "2026-12-05",
       "2026-12-06",
-      "2026-12-16"
+      "2026-12-16",
+      "2026-12-17"
     ]
   },
   "max-sixty/worktrunk": {
@@ -1948,7 +1972,8 @@
   "openai/plugins": {
     "first_seen": "2026-12-16",
     "seen": [
-      "2026-12-16"
+      "2026-12-16",
+      "2026-12-17"
     ]
   },
   "openclaw/openclaw": {
@@ -2178,6 +2203,12 @@
     "first_seen": "2026-11-12",
     "seen": [
       "2026-11-12"
+    ]
+  },
+  "shanraisshan/claude-code-best-practice": {
+    "first_seen": "2026-12-17",
+    "seen": [
+      "2026-12-17"
     ]
   },
   "sherlock-project/sherlock": {
@@ -2447,6 +2478,12 @@
     "seen": [
       "2026-10-21",
       "2026-10-22"
+    ]
+  },
+  "vllm-project/vllm-ascend": {
+    "first_seen": "2026-12-17",
+    "seen": [
+      "2026-12-17"
     ]
   },
   "vorssaint/vorssaint-utils": {

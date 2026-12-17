@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-17",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stars": 10128,
+      "stars_today": 620,
+      "status": "continuing"
+    },
+    {
+      "rank": 2,
+      "repo": "danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "language": "Rust",
+      "stars": 2627,
+      "stars_today": 825,
+      "status": "continuing"
+    },
+    {
+      "rank": 3,
+      "repo": "heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "language": "TypeScript",
+      "stars": 108625,
+      "stars_today": 2118,
+      "status": "continuing"
+    },
+    {
+      "rank": 4,
+      "repo": "shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "stars": 71348,
+      "stars_today": 753,
+      "status": "new"
+    },
+    {
+      "rank": 5,
+      "repo": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 349642,
+      "stars_today": 1313,
+      "status": "continuing"
+    },
+    {
+      "rank": 6,
+      "repo": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 17990,
+      "stars_today": 2614,
+      "status": "continuing"
+    },
+    {
+      "rank": 7,
+      "repo": "Zaneris/passenger",
+      "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+      "language": "C#",
+      "stars": 1906,
+      "stars_today": 523,
+      "status": "new"
+    },
+    {
+      "rank": 8,
+      "repo": "horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "language": "Rust",
+      "stars": 14837,
+      "stars_today": 1040,
+      "status": "continuing"
+    },
+    {
+      "rank": 9,
+      "repo": "jamwithai/production-agentic-rag-course",
+      "description": "",
+      "language": "Python",
+      "stars": 10912,
+      "stars_today": 173,
+      "status": "returning"
+    },
+    {
+      "rank": 10,
+      "repo": "vllm-project/vllm-ascend",
+      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "language": "Python",
+      "stars": 3370,
+      "stars_today": 6,
+      "status": "new"
+    },
+    {
+      "rank": 11,
+      "repo": "aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "language": "Go",
+      "stars": 40497,
+      "stars_today": 48,
+      "status": "new"
+    },
+    {
+      "rank": 12,
+      "repo": "gofiber/fiber",
+      "description": "⚡️ Express inspired web framework written in Go",
+      "language": "Go",
+      "stars": 40695,
+      "stars_today": 33,
+      "status": "new"
+    }
+  ],
+  "errors": []
+}
