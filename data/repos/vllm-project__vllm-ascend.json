@@ -1,0 +1,40 @@
+{
+  "repo": "vllm-project/vllm-ascend",
+  "summarized_at": "2026-12-17",
+  "short": "vllm-ascend は、LLM 推論サーバー vLLM を Huawei Ascend NPU 上で動かすためのコミュニティ製ハードウェアプラグイン。Transformer 系、MoE、Embedding、マルチモーダルのモデルを Ascend で動かせる。",
+  "what": "vLLM を Huawei Ascend NPU で動かす plugin",
+  "can_do": [
+    "vLLM 本体の hardware pluggable な仕組みを使い、Ascend NPU を backend として追加する",
+    "Transformer 系、Mixture-of-Experts、Embedding、マルチモーダルの LLM を Ascend 上で推論する",
+    "Atlas 800I A2 / A3、Atlas 300I Duo、950PR/950DT が対象（README の Prerequisites）",
+    "対応モデルや機能は Support Matrix（公式ドキュメント）で確認する形",
+    "リリースごとに vLLM の対応バージョンが決まっており、branch で管理されている"
+  ],
+  "install": [],
+  "how_to_use": "インストールコマンドは README に書かれていない。公式ドキュメントの QuickStart と Installation（v0.30.0 向け）に従う。前提は Python 3.12、CANN 9.2.1、PyTorch 2.13.0 と torch-npu 2.13.0.post1、同じバージョンの vLLM。",
+  "use_cases": [
+    "Ascend NPU を持つ環境（オンプレや中国系クラウド）で、自前の LLM 推論基盤を vLLM で立てる場面に使えそう",
+    "NVIDIA GPU 以外のアクセラレータで推論基盤を検討するときの選択肢の1つになりそう"
+  ],
+  "for_whom": "Huawei Ascend NPU を使って LLM を serving する人、または vLLM の hardware plugin の作りを知りたい人",
+  "similar": [
+    "vLLM 本体（NVIDIA GPU など）：こちらはその Ascend 向け拡張で、単体では動かない"
+  ],
+  "tech": "Python（CMake による C++ 拡張のビルドあり）。依存は torch、torch-npu、transformers、triton-ascend、CANN など。Dockerfile は CANN の image を基にしている。Linux のみ。Apache-2.0。",
+  "caveats": "Huawei Ascend NPU のハードウェアが必須。ふつうの GPU / CPU 環境では使えない。vLLM と同じバージョンを揃える必要がある。CANN や torch-npu のバージョン指定も厳しい。README にインストール手順そのものはなく、公式ドキュメントを読む必要がある（ドキュメント本体は読んでいない）。Dockerfile の base image は Huawei Cloud のレジストリにある。",
+  "tags": [
+    "LLM",
+    "機械学習",
+    "インフラ・運用"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:pyproject.toml",
+    "manifest:Dockerfile",
+    "release"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}

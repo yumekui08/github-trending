@@ -1,0 +1,45 @@
+{
+  "repo": "Zaneris/passenger",
+  "summarized_at": "2026-12-17",
+  "short": "Passenger は、C# と .NET 向けのオープンソース IDE。デバッガ（Hot Reload、Step Back）とプロファイラを内蔵し、MCP サーバー経由でコーディングエージェントにも操作させられる。Windows・macOS・Linux 対応。",
+  "what": "C# / .NET 向けのオープンソース IDE",
+  "can_do": [
+    "独自のデバッガで、実行中の呼び出しを記録して Step Back（巻き戻し）しながら調べる。Hot Reload で実行中に編集を反映できる",
+    "CPU / メモリのプロファイリング（call tree、flame graph、heap snapshot の比較）",
+    "DB Deck で SQLite、PostgreSQL、SQL Server、MySQL、MongoDB、Redis などを参照・クエリ・編集",
+    "Avalonia、WPF、MAUI の XAML プレビューや、compose ファイル・Aspire アプリのコンテナ内デバッグ",
+    "MCP サーバーとして、Claude Code や Codex などのエージェントにビルド・テスト・デバッグ・プロファイルを操作させる",
+    "Godot 4 のゲーム（C# と GDScript）の実行・デバッグ"
+  ],
+  "install": [
+    "`brew install passenger-ide`",
+    "`winget install PassengerIDE.Passenger`",
+    "Linux は公式サイトから archive を取得して展開し、`install.sh` を実行（全ユーザー向けは `--system`）"
+  ],
+  "how_to_use": "インストール後、ターミナルで `passenger-ide [フォルダ、solution、ファイル]` を実行して開く。コーディングエージェントとの連携は README の「Your coding agent」の節を参照。",
+  "use_cases": [
+    "Linux や macOS で、Visual Studio の代わりに .NET を開発する IDE として使えそう",
+    "AI エージェントに IDE のデバッガ・プロファイラを触らせて、.NET アプリの調査を任せる使い方が考えられる",
+    "本番に近い compose 構成の .NET サービスをまとめてデバッグする場面に使えそう"
+  ],
+  "for_whom": "C# / .NET を書く人。特に macOS・Linux で有償 IDE を避けたい人や、エージェントと IDE を連携させたい人",
+  "similar": [
+    "JetBrains Rider：用途はほぼ同じ。Rider は有償（非商用は無料）で、こちらは MIT で無料",
+    "Visual Studio / VS Code（C# Dev Kit）：Visual Studio のキー設定が既定で使える"
+  ],
+  "tech": "C#、Avalonia 製の GUI、.NET 11 ベース（同梱の runtime で動く。対象プロジェクトは .NET 8 以降）。Roslyn によるエディタ。Windows（x64/Arm64）、macOS（Apple Silicon/Intel）、Linux（x64/Arm64）。",
+  "caveats": "作られて約2か月（2026-10 作成）で、バージョンは 0.5 台。まだ若いプロジェクト。最新の 0.5.7 は DB Deck のセキュリティ修正リリース。クラウド認証やエージェントの read-only アクセスを使う場合は更新が必要。いまのところエージェントは IBM Netezza、Snowflake、Redshift にクエリできない。Data breakpoints は Windows x64 のみ。Windows Forms designer も Windows 限定。",
+  "tags": [
+    "エディタ・IDE",
+    "開発ツール",
+    "デスクトップアプリ"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "release"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}

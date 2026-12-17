@@ -1,0 +1,46 @@
+{
+  "repo": "aquasecurity/trivy",
+  "summarized_at": "2026-12-17",
+  "short": "trivy は、コンテナイメージ、ファイルシステム、Git リポジトリ、Kubernetes などを対象に、脆弱性（CVE）、IaC の設定ミス、secret の混入、ライセンス、SBOM を調べるセキュリティスキャナ。Go 製の CLI で、CI への組み込みが前提の使い方もできる。",
+  "what": "コンテナや IaC の脆弱性・設定ミスを調べる scanner CLI",
+  "can_do": [
+    "コンテナイメージ内の OS パッケージや依存ライブラリの既知の脆弱性（CVE）を検出する（`trivy image`）",
+    "ディレクトリを対象に、脆弱性、IaC の設定ミス、secret を一度にスキャンする（`trivy fs --scanners vuln,secret,misconfig`）",
+    "Kubernetes クラスタをスキャンして概要レポートを出す（`trivy k8s --report summary cluster`）",
+    "リモートの Git リポジトリや仮想マシンイメージもスキャン対象にできる",
+    "SBOM の生成と、依存ソフトウェアのライセンスの確認"
+  ],
+  "install": [
+    "`brew install trivy`",
+    "`docker run aquasec/trivy`"
+  ],
+  "how_to_use": "`trivy image <イメージ名>` でコンテナイメージを、`trivy fs <ディレクトリ>` でディレクトリをスキャンする。`--scanners` で検出する種類（vuln、secret、misconfig など）を絞れる。GitHub Actions、Kubernetes operator、VS Code plugin との連携も用意されている。",
+  "use_cases": [
+    "CI でビルドしたコンテナイメージを registry に push する前にスキャンし、脆弱性があれば止める使い方ができそう",
+    "Terraform や Kubernetes の manifest の設定ミスを、レビュー前に自動チェックするのに使えそう",
+    "稼働中の Kubernetes クラスタの棚卸しとして、脆弱性や設定の問題を一覧にする用途に使えそう"
+  ],
+  "for_whom": "コンテナや Kubernetes を運用していて、脆弱性・設定ミス・secret 漏れのチェックを自動化したいインフラ・SRE の人",
+  "similar": [
+    "Grype（Anchore）：脆弱性スキャンが中心。trivy は IaC、secret、ライセンスも1つで扱える",
+    "Snyk：商用 SaaS 中心。trivy は Apache-2.0 の OSS",
+    "Checkov：IaC の設定ミス検査が中心"
+  ],
+  "tech": "Go 製。単一バイナリで、Docker image も提供されている。Apache-2.0。Aqua Security が主導するオープンソース。",
+  "caveats": "検出の質は脆弱性データベースの更新に依存するので、実行時に DB を取得する前提と思われる（README の範囲では未確認）。main への push ごとに canary build が出るが、重大な不具合があり得るので本番では勧められていない。README の末尾で、より高機能な商用製品（Aqua）が案内されている。",
+  "tags": [
+    "セキュリティ",
+    "コンテナ・Kubernetes",
+    "CLI"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:go.mod",
+    "manifest:Dockerfile",
+    "release"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}

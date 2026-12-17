@@ -1,0 +1,38 @@
+{
+  "repo": "shanraisshan/claude-code-best-practice",
+  "summarized_at": "2026-12-17",
+  "short": "claude-code-best-practice は、Claude Code の機能（subagents、commands、skills、hooks、MCP、settings、memory など）ごとの使い方と実装例をまとめた資料集。84個の tips、開発ワークフローや skill・agent の外部コレクションへのリンクも載る。",
+  "what": "Claude Code の使い方・設定例の資料集",
+  "can_do": [
+    "subagents、commands、skills、hooks、MCP、settings、memory など機能別の best practice 解説（best-practice/ 以下）を読める",
+    "実際に動く設定例（.claude/agents、.claude/commands、.claude/skills、.claude/settings.json、CLAUDE.md、.mcp.json）をそのまま参考にできる",
+    "Command → Agent → Skill の orchestration パターンの実装例（/weather-orchestrator）を試せる",
+    "Superpowers、Spec Kit、OpenSpec などの開発ワークフローを比較した表を見られる",
+    "84個の tips and tricks と、skill・agent のコレクション、Codex など他モデルとの併用ワークフローへのリンクを辿れる"
+  ],
+  "install": [],
+  "how_to_use": "README の CONCEPTS の表から、気になる機能の best-practice/*.md と implementation/*.md を読む。orchestration の例は、リポジトリを clone して中で `claude` を起動し、`/weather-orchestrator` を実行する。",
+  "use_cases": [
+    "チームで Claude Code を使い始めるとき、CLAUDE.md や .claude/settings.json の雛形を探す場面に使えそう",
+    "運用の自動化に subagents や hooks を組み込むとき、書き方の実例として参照できそう",
+    "他の人が使っている開発ワークフロー（Research → Plan → Execute → Review → Ship）を比較し、自分の流儀を決める材料になりそう"
+  ],
+  "for_whom": "Claude Code を日常的に使っていて、設定や拡張機能（skills、hooks、MCP）の実例を体系的に見たい人",
+  "similar": [
+    "Claude Code 公式ドキュメント（code.claude.com/docs）：一次情報。こちらは設定例や tips を集めた非公式の資料集"
+  ],
+  "tech": "ソフトウェアというより Markdown と設定ファイルの集まり（GitHub の言語表示は HTML）。実行環境は Claude Code。MIT ライセンス。",
+  "caveats": "個人による非公式の資料集で、内容の正確さは公式ドキュメントで確認したほうがよい（README は Claude Code 自身で更新していると書かれている）。README が非常に長く、他リポジトリへのリンクが多い。スターの数字も他のプロジェクトのものが並ぶ。ベータ機能の記述が多く、Claude Code の更新で古くなりやすいと思われる。README は画像バッジが多く、全文は読んでいない（先頭の約60KB と構成のみ確認）。",
+  "tags": [
+    "AI エージェント",
+    "学習資料",
+    "開発ツール"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}

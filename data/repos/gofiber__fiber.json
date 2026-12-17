@@ -1,0 +1,44 @@
+{
+  "repo": "gofiber/fiber",
+  "summarized_at": "2026-12-17",
+  "short": "fiber は、Node.js の Express を手本にした Go 製の Web framework。HTTP エンジンに fasthttp を使う。Express に慣れた人が Go に移るときの入口として作られている。",
+  "what": "Express 風の API を持つ Go 製 Web framework",
+  "can_do": [
+    "ルーティングの定義、静的ファイルの配信、middleware の組み込み",
+    "Rate Limiter、Server-Sent Events などの内蔵 middleware を使う",
+    "別パッケージで template engine、WebSocket、Socket.io を追加できる",
+    "net/http の handler や fasthttp の handler をそのままルーターに登録できる（adaptor middleware で app 丸ごとの橋渡しも可能）",
+    "v2 から v3 への移行を `fiber migrate --to v3` で自動化できる（Fiber CLI）"
+  ],
+  "install": [
+    "`go mod init github.com/your/repo`",
+    "`go get -u github.com/gofiber/fiber/v3`"
+  ],
+  "how_to_use": "`fiber.New()` で app を作り、`app.Get(\"/\", func(c fiber.Ctx) error { return c.SendString(\"Hello, World\") })` のようにルートを書き、`app.Listen(\":3000\")` で起動する。README の Quickstart に最小のサンプルがある。Go 1.26 以上が必要。",
+  "use_cases": [
+    "Express で書いた小さな API や社内ツールを Go に書き直す場面に使えそう",
+    "ヘルスチェックや webhook の受け口など、軽量な HTTP サービスを Go で素早く作るのに使えそう",
+    "既存の net/http 資産と混在させながら、少しずつ移行する使い方ができそう"
+  ],
+  "for_whom": "Express の書き味で Go の HTTP サービスを作りたい人",
+  "similar": [
+    "Gin：Go で最もよく使われる Web framework の1つ。こちらは net/http ではなく fasthttp ベース",
+    "Echo：同じく軽量な Go の Web framework",
+    "標準の net/http：依存なしで十分な場合も多い。こちらは Express 風の API が加わる"
+  ],
+  "tech": "Go（1.26 以上）。fasthttp の上に構築。主な依存は gofiber/schema、gofiber/utils、google/uuid など。MIT。",
+  "caveats": "unsafe を使っているため、最新の Go のバージョンと合わないことがあると README に書かれている。fasthttp ベースなので、net/http 前提のライブラリとは互換性に注意が要る（adaptor で橋渡しできる）。v3 は新しい major version で、v2 からは API が変わっている。README の「fastest」「zero allocation」といった性能の主張は未検証（ベンチマークは公式サイトにある）。",
+  "tags": [
+    "Web",
+    "ライブラリ・SDK"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:go.mod",
+    "release"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}

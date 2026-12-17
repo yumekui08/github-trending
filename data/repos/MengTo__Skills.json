@@ -1,0 +1,37 @@
+{
+  "repo": "MengTo/Skills",
+  "summarized_at": "2026-12-17",
+  "short": "Skills は、作者の Meng To がランディングページ、ゲーム、映像で作った技法を、Codex、Claude Code、Cursor に渡せる SKILL.md の形で公開した集まり。主に Three.js による 3D 表現や Web デザイン、2D ピクセルゲームの作り方が中心。",
+  "what": "AI コーディングエージェント向けの Web デザイン・3D 表現の skill 集",
+  "can_do": [
+    "Three.js の 3D シーン（サイバーパンクの部屋、本、ゲームカートリッジ、レトロ機材など）を作る skill を渡して、エージェントに実装させる",
+    "雨が流れるガラスのボタン、インクが現れる風景など、Web ページ向けのアニメーション表現の skill",
+    "2D ピクセルアートのアクションゲームや、シェーダー、背景アニメーションの skill（起動して遊べる starter 付き）",
+    "ゲーム用のガラス UI、効果音、3D 地形テクスチャ、3D 建築アニメーションなどの skill（release に ZIP あり）",
+    "各 skill に動作する code 例とデモ画像が付く（と README に書かれている）"
+  ],
+  "install": [],
+  "how_to_use": "README によると、使いたい `SKILL.md` へのリンクを、作りたいページやシーンの指示と一緒に Codex、Claude Code、Cursor に渡す。インストール手順は README に未整備（「install notes を追加予定」と書かれている）。Room 07 の5つの skill は ROOM-07.md に一括導入の説明がある。",
+  "use_cases": [
+    "Three.js を使った見栄えのよい LP や紹介ページを、エージェントに作らせるときの手本として使えそう",
+    "インフラ寄りの用途は薄いが、社内ツールや自作サイトの見た目を上げたいときに部分的に流用できそう",
+    "SKILL.md の書き方の実例として、自分の skill を作るときの参考になりそう"
+  ],
+  "for_whom": "AI コーディングエージェントで、3D やアニメーションを使った凝った Web ページやブラウザゲームを作りたいデザイナー・フロントエンドの人",
+  "similar": [],
+  "tech": "中身は Markdown の SKILL.md と HTML の code 例、および補助の Node.js スクリプト。agent-skills/ 以下に 3d、web-design、game-development、ui、video-editing などの分野別に並ぶ。MIT。",
+  "caveats": "ソフトウェアのライブラリではなく、エージェントに読ませる指示書と作例の集まり。インストール手順は未整備。作者の自作ページ（threeui.com など）の宣伝や、特定の画像・動画生成モデルを使った制作過程の紹介が混ざっている。分量が多い（README は約56KB）。冒頭と構成のみ確認し、個々の skill の中身は読んでいない。動かすには3D や WebGL に対応したブラウザ環境が必要と思われる。",
+  "tags": [
+    "AI エージェント",
+    "Web",
+    "学習資料"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "release"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README と構成のみ確認。個々の SKILL.md の中身と、インストール方法（README に未記載）は読んでいない"
+}
