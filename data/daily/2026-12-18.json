@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-18",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stars": 11211,
+      "stars_today": 1238,
+      "status": "continuing"
+    },
+    {
+      "rank": 2,
+      "repo": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 350820,
+      "stars_today": 1341,
+      "status": "continuing"
+    },
+    {
+      "rank": 3,
+      "repo": "shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "stars": 72480,
+      "stars_today": 1270,
+      "status": "continuing"
+    },
+    {
+      "rank": 4,
+      "repo": "google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "language": "Python",
+      "stars": 5935,
+      "stars_today": 242,
+      "status": "new"
+    },
+    {
+      "rank": 5,
+      "repo": "danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "language": "Rust",
+      "stars": 3050,
+      "stars_today": 669,
+      "status": "continuing"
+    },
+    {
+      "rank": 6,
+      "repo": "gofiber/fiber",
+      "description": "⚡️ Express inspired web framework written in Go",
+      "language": "Go",
+      "stars": 40963,
+      "stars_today": 388,
+      "status": "continuing"
+    },
+    {
+      "rank": 7,
+      "repo": "commaai/openpilot",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "language": "Python",
+      "stars": 65301,
+      "stars_today": 264,
+      "status": "new"
+    },
+    {
+      "rank": 8,
+      "repo": "aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "language": "Go",
+      "stars": 40801,
+      "stars_today": 366,
+      "status": "continuing"
+    },
+    {
+      "rank": 9,
+      "repo": "Zaneris/passenger",
+      "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
+      "language": "C#",
+      "stars": 2150,
+      "stars_today": 388,
+      "status": "continuing"
+    },
+    {
+      "rank": 10,
+      "repo": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 19151,
+      "stars_today": 1432,
+      "status": "continuing"
+    },
+    {
+      "rank": 11,
+      "repo": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stars": 339770,
+      "stars_today": 576,
+      "status": "continuing"
+    }
+  ],
+  "errors": []
+}

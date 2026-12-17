@@ -47,7 +47,8 @@
       "2026-12-09",
       "2026-12-10",
       "2026-12-16",
-      "2026-12-17"
+      "2026-12-17",
+      "2026-12-18"
     ]
   },
   "ChromeDevTools/chrome-devtools-mcp": {
@@ -631,7 +632,8 @@
   "Zaneris/passenger": {
     "first_seen": "2026-12-17",
     "seen": [
-      "2026-12-17"
+      "2026-12-17",
+      "2026-12-18"
     ]
   },
   "ZhuLinsen/daily_stock_analysis": {
@@ -813,7 +815,8 @@
   "aquasecurity/trivy": {
     "first_seen": "2026-12-17",
     "seen": [
-      "2026-12-17"
+      "2026-12-17",
+      "2026-12-18"
     ]
   },
   "ashhart/TensorFold": {
@@ -1008,6 +1011,12 @@
       "2026-10-03"
     ]
   },
+  "commaai/openpilot": {
+    "first_seen": "2026-12-18",
+    "seen": [
+      "2026-12-18"
+    ]
+  },
   "coollabsio/coolify": {
     "first_seen": "2026-10-26",
     "seen": [
@@ -1058,7 +1067,8 @@
     "first_seen": "2026-12-16",
     "seen": [
       "2026-12-16",
-      "2026-12-17"
+      "2026-12-17",
+      "2026-12-18"
     ]
   },
   "debpalash/VoiceStudio": {
@@ -1301,7 +1311,8 @@
   "gofiber/fiber": {
     "first_seen": "2026-12-17",
     "seen": [
-      "2026-12-17"
+      "2026-12-17",
+      "2026-12-18"
     ]
   },
   "goharbor/harbor": {
@@ -1322,6 +1333,12 @@
     "first_seen": "2026-10-25",
     "seen": [
       "2026-10-25"
+    ]
+  },
+  "google-gemini/gemini-skills": {
+    "first_seen": "2026-12-18",
+    "seen": [
+      "2026-12-18"
     ]
   },
   "google-labs-code/stitch-skills": {
@@ -1671,7 +1688,8 @@
       "2026-12-05",
       "2026-12-06",
       "2026-12-16",
-      "2026-12-17"
+      "2026-12-17",
+      "2026-12-18"
     ]
   },
   "max-sixty/worktrunk": {
@@ -1952,7 +1970,8 @@
       "2026-12-01",
       "2026-12-03",
       "2026-12-04",
-      "2026-12-16"
+      "2026-12-16",
+      "2026-12-18"
     ]
   },
   "open-webui/open-webui": {
@@ -1973,7 +1992,8 @@
     "first_seen": "2026-12-16",
     "seen": [
       "2026-12-16",
-      "2026-12-17"
+      "2026-12-17",
+      "2026-12-18"
     ]
   },
   "openclaw/openclaw": {
@@ -2208,7 +2228,8 @@
   "shanraisshan/claude-code-best-practice": {
     "first_seen": "2026-12-17",
     "seen": [
-      "2026-12-17"
+      "2026-12-17",
+      "2026-12-18"
     ]
   },
   "sherlock-project/sherlock": {
