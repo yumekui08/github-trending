@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-19",
+  "items": [
+    {
+      "repo": "Leonxlnx/cinetic",
+      "rank": 2,
+      "status": "new",
+      "work_dir": ".work/Leonxlnx__cinetic",
+      "output": "data/repos/Leonxlnx__cinetic.json",
+      "refresh": false,
+      "materials": [
+        "meta",
+        "tree",
+        "readme",
+        "release"
+      ],
+      "errors": []
+    },
+    {
+      "repo": "unitycatalog/unitycatalog",
+      "rank": 9,
+      "status": "new",
+      "work_dir": ".work/unitycatalog__unitycatalog",
+      "output": "data/repos/unitycatalog__unitycatalog.json",
+      "refresh": false,
+      "materials": [
+        "meta",
+        "tree",
+        "readme",
+        "manifest:Dockerfile",
+        "release"
+      ],
+      "errors": []
+    },
+    {
+      "repo": "fastrepl/anarlog",
+      "rank": 10,
+      "status": "new",
+      "work_dir": ".work/fastrepl__anarlog",
+      "output": "data/repos/fastrepl__anarlog.json",
+      "refresh": false,
+      "materials": [
+        "meta",
+        "tree",
+        "readme",
+        "manifest:package.json",
+        "manifest:Cargo.toml",
+        "release"
+      ],
+      "errors": []
+    },
+    {
+      "repo": "NVIDIA/physicsnemo",
+      "rank": 13,
+      "status": "new",
+      "work_dir": ".work/NVIDIA__physicsnemo",
+      "output": "data/repos/NVIDIA__physicsnemo.json",
+      "refresh": false,
+      "materials": [
+        "meta",
+        "tree",
+        "readme",
+        "manifest:pyproject.toml",
+        "manifest:Dockerfile",
+        "release"
+      ],
+      "errors": []
+    },
+    {
+      "repo": "Ray-lea/Argus",
+      "rank": 6,
+      "status": "weekly",
+      "work_dir": ".work/Ray-lea__Argus",
+      "output": "data/repos/Ray-lea__Argus.json",
+      "refresh": false,
+      "materials": [
+        "meta",
+        "tree",
+        "readme",
+        "manifest:package.json",
+        "manifest:Cargo.toml",
+        "release"
+      ],
+      "errors": []
+    }
+  ],
+  "deferred": []
+}
