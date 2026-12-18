@@ -1,0 +1,48 @@
+{
+  "repo": "fastrepl/anarlog",
+  "summarized_at": "2026-12-19",
+  "short": "anarlog は、会議のメモを取るローカル優先のデスクトップアプリ。bot を通話に参加させず、端末の音声を直接取り込み、SQLite に保存する。Granola の OSS 代替をうたう。",
+  "what": "会議の音声から AI でメモを作る OSS アプリ",
+  "can_do": [
+    "通話に bot を入れず、端末の音声を取り込んで文字起こしする",
+    "オンデバイスの Whisper などで文字起こしする（Apple Silicon、Windows、Linux）",
+    "ノートと文字起こしをローカルの SQLite に保存し、Markdown に書き出す",
+    "自分の API キー、または OpenAI 互換のローカルサーバー（Ollama、LM Studio）で要約・チャットする",
+    "Pro プランで暗号化同期（CloudSync）と共有が使える"
+  ],
+  "install": [
+    "macOS 15 以上：`brew install --cask anarlog`",
+    "Debian / Ubuntu：署名付き APT リポジトリを追加して `sudo apt update && sudo apt install anarlog`",
+    "Windows：anarlog.so/download からインストーラーか Microsoft Store",
+    "Windows と Linux は beta"
+  ],
+  "how_to_use": "インストール後にアプリを起動し、会議を録音してノートを作る。AI の設定で、文字起こしと要約に使うモデル（Whisper、Ollama、自分の API キーなど）を選ぶ。",
+  "use_cases": [
+    "社内会議や顧客会議の議事録を、データを外に出さずに作れそう",
+    "bot を入れにくい会議でメモを取るのに使えそう",
+    "Ollama と組み合わせて完全ローカルで運用できそう"
+  ],
+  "for_whom": "会議メモを自動化したいが、音声データを外部に出したくない人",
+  "similar": [
+    "Granola：同種の商用アプリ。クラウド保存でソースは非公開",
+    "Otter：クラウドの文字起こしサービス。bot の参加も選べる"
+  ],
+  "tech": "Rust（GPUI の desktop アプリ）と TypeScript。SQLite、Whisper。macOS 15 以上、Windows x64、Linux。ライブの文字起こしは Apple Silicon が必要",
+  "caveats": "Windows と Linux のビルドは beta。Intel Mac ではオンデバイスの文字起こしが使えず、ローカルサーバーか外部サービスが要る。ホスト型 AI、CloudSync、共有は Pro（有料）の機能。SOC 2 など第三者の認証は取っていないと README にある。",
+  "tags": [
+    "セルフホスト",
+    "デスクトップアプリ",
+    "音声・画像・動画",
+    "ドキュメント・知識管理"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:package.json",
+    "manifest:Cargo.toml",
+    "release"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}

@@ -1,0 +1,45 @@
+{
+  "repo": "Leonxlnx/cinetic",
+  "summarized_at": "2026-12-19",
+  "short": "cinetic は、コーディングエージェントに動画（モーションデザイン）を作らせるための skill 集。ブリーフを渡すと、台本・アニメーション・音楽に合わせた編集・書き出しの検査までをエージェントが進め、動画と編集できるコードが得られる。",
+  "what": "エージェントに動画を作らせる skill",
+  "can_do": [
+    "ブリーフから動画の台本を作り、読み上げの時間を事前に確認する",
+    "コードでアートワークをアニメーションさせ、映像とソースの両方を出力する",
+    "8種類の合成エフェクトと文字（レタリング）の動きを使う",
+    "音楽と効果音を映像に合わせて比較・確認する",
+    "テンポの確認と書き出しファイルの検査をする",
+    "既存の Remotion キット（cinetic 2）も同梱"
+  ],
+  "install": [
+    "`npx skills add Leonxlnx/cinetic --skill cinetic-studio`",
+    "Codex CLI：`codex plugin marketplace add Leonxlnx/cinetic` のあと `codex plugin add cinetic@cinetic`",
+    "Claude Code：`/plugin marketplace add Leonxlnx/cinetic` のあと `/plugin install cinetic@cinetic`",
+    "ローカルのツールには Python 3.10 以上と FFmpeg（libx264、ffprobe）が要る。全部入れるには `python -m pip install numpy scipy skia-python uharfbuzz opencv-python-headless`"
+  ],
+  "how_to_use": "エージェントに「$cinetic-studio を使って 20 秒の機能紹介動画を作って」のようにブリーフを渡す。既定は 1920×1080、60fps。サイズや長さはブリーフで指定する。",
+  "use_cases": [
+    "プロダクトのリリース紹介動画をコードで作れそう",
+    "機能デモを、修正しやすいソース付きで作れそう",
+    "社内の技術説明を短い動画にまとめる用途に使えそう"
+  ],
+  "for_whom": "Claude Code や Codex で動画制作を自動化したい人。動画を後からコードで直したい人",
+  "similar": [
+    "Remotion：React で動画を書く枠組み。cinetic は Remotion 向けキットも持ち、エージェントへの指示（skill）が中心"
+  ],
+  "tech": "TypeScript（Remotion キット）、Python 3.10 以上のツール群（numpy、scipy、skia-python、opencv など）、FFmpeg。ローカルで動かす",
+  "caveats": "作られて約3か月で、v3 が出たばかり。効果音のカタログは外部の録音へのリンクで、録音ごとにライセンスが違う。リポジトリは約 220MB と大きい（動画素材を含むと思われる）。実際に作れる動画の品質は README の紹介動画からしか分からず、未確認。",
+  "tags": [
+    "AI エージェント",
+    "音声・画像・動画",
+    "開発ツール"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "release"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README とリリースノートは読んだが、skills/ の中身と examples/ は読んでおらず、動画の出来は未確認。"
+}

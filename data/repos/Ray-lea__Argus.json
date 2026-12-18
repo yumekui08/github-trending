@@ -1,0 +1,47 @@
+{
+  "repo": "Ray-lea/Argus",
+  "summarized_at": "2026-12-19",
+  "short": "Argus は、Rust と GPUI で作られた Windows 向けのタスクマネージャー。標準のタスクマネージャーより速く、30日分の履歴、ポートや開いているファイルの調査などを備える。",
+  "what": "Windows 向けの高機能タスクマネージャー",
+  "can_do": [
+    "プロセスの CPU、メモリ、ディスク、ネットワーク、GPU の使用状況を見る",
+    "リソース使用の履歴を既定で30日保存し、過去の任意の時点の負荷を見る",
+    "ポートと接続からプロセスを探し、接続を切る",
+    "ファイルを開いているプロセスを調べる",
+    "サービスと起動項目の開始・停止・削除をする",
+    "優先度や効率モードをルールとして保存する",
+    "MCP で、AI クライアントにプロセスや性能を読み取り専用で見せる（既定は無効）"
+  ],
+  "install": [
+    "GitHub Releases か argustask.com のダウンロードページから、インストール版か免インストール版を入手する",
+    "Windows 10 22H2 以上（x64、ARM64）と DirectX 11 対応の GPU が要る"
+  ],
+  "how_to_use": "起動してプロセス画面を開く。Ctrl+1 から Ctrl+9 でページを切り替え、Ctrl+F で検索、Ctrl+Alt+Esc で表示・非表示を切り替える。",
+  "use_cases": [
+    "手元の Windows で、ポートの使用状況や過去の負荷を調べるのに使えそう",
+    "開いているファイルのロック元を調べる用途に使えそう",
+    "AI クライアントに PC の状態を読ませて原因を探す用途に使えそう"
+  ],
+  "for_whom": "Windows の標準タスクマネージャーに物足りなさを感じる人",
+  "similar": [
+    "Windows 標準のタスクマネージャー：置き換えも可能。こちらは履歴、ポート、ファイル占有の調査が加わる",
+    "Process Explorer（Sysinternals）：詳細な調査用。用途は近い"
+  ],
+  "tech": "Rust（Windows のネイティブ API）、GPUI。UI の文言と scripts は Node 26 系（pnpm）。Windows のみ",
+  "caveats": "バージョンは 0.9.1 で、まだ 1.0 前。README と更新履歴は中国語が中心（英語、日本語版もある）。ライセンスは AGPL-3.0 以上で、組み込みに制約がある。README の速度比較は作者による測定値。作られて約2か月で、スター数の伸びが急。",
+  "tags": [
+    "デスクトップアプリ",
+    "監視・可観測性",
+    "開発ツール"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:package.json",
+    "manifest:Cargo.toml",
+    "release"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README は中国語で一通り読んだが、実機での動作確認や docs/ の中身は読んでいない。"
+}

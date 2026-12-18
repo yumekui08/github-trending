@@ -1,0 +1,47 @@
+{
+  "repo": "NVIDIA/physicsnemo",
+  "summarized_at": "2026-12-19",
+  "short": "physicsnemo は、物理シミュレーションを機械学習で扱うための PyTorch 製フレームワーク。流体、天気、構造解析などのモデルと学習レシピを提供する。1 つのサンプルを複数 GPU に分割して学習できる。",
+  "what": "物理 AI モデルを学習・運用する PyTorch フレームワーク",
+  "can_do": [
+    "空力（CFD）、天気予報、構造解析（衝突）などのモデルと学習レシピを使う",
+    "グリッド、メッシュ、点群、グラフの形を保ったまま扱う",
+    "ShardTensor で 1 サンプルを複数 GPU に分け、DDP や FSDP2 と組み合わせる",
+    "拡散モデルの scheduler・sampler・guidance を使う",
+    "Mesh のトポロジ、再メッシュ、微分可能な変形を扱う",
+    "能動学習のループを再開可能な形で回す"
+  ],
+  "install": [
+    "`pip install \"nvidia-physicsnemo[cu13]\"`",
+    "CUDA 12 の場合：`pip install \"nvidia-physicsnemo[cu12]\" --extra-index-url https://download.pytorch.org/whl/cu129`",
+    "基本のみ：`pip install nvidia-physicsnemo`",
+    "ソースから：`git clone https://github.com/NVIDIA/physicsnemo.git` のあと `uv sync --extra cu13`"
+  ],
+  "how_to_use": "README の examples/ から用途に近いレシピ（external_aerodynamics、weather など）を選び、その手順で学習を始める。",
+  "use_cases": [
+    "CFD の計算を学習済みの代理モデルで置き換える検証に使えそう",
+    "気象予測モデルの研究・再現に使えそう",
+    "大きなメッシュを複数 GPU に分けて学習する用途に使えそう"
+  ],
+  "for_whom": "シミュレーションと機械学習を組み合わせる研究者・エンジニア。GPU 環境のある人",
+  "similar": [
+    "PyTorch Geometric：グラフ NN のライブラリ。こちらはメッシュ・物理向けの部品と学習レシピまで含む"
+  ],
+  "tech": "Python 3.11〜3.14、PyTorch 2.13 以上、NVIDIA Warp など。CUDA 12/13 の NVIDIA GPU 向けで、CUDA 12 は Linux のみ。Dockerfile あり",
+  "caveats": "NVIDIA の GPU 環境が前提と思われる。physicsnemo.experimental 以下の API は変更される可能性がある。研究用の例が中心で、本番運用の手順は読んでいない。",
+  "tags": [
+    "機械学習",
+    "ライブラリ・SDK",
+    "学習資料"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:pyproject.toml",
+    "manifest:Dockerfile",
+    "release"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}

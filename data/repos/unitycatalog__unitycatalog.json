@@ -1,0 +1,50 @@
+{
+  "repo": "unitycatalog/unitycatalog",
+  "summarized_at": "2026-12-19",
+  "short": "unitycatalog は、データと AI 資産（テーブル、ファイル、関数、モデル）をまとめて管理する OSS のカタログサーバー。Delta Lake と Iceberg に対応し、Spark や DuckDB から使える。",
+  "what": "データと AI 資産のオープンなカタログ",
+  "can_do": [
+    "テーブル、ファイル、関数、AI モデルを1つのカタログで管理する",
+    "Delta Lake、Iceberg（UniForm 経由）、Parquet、CSV などの形式を扱う",
+    "Iceberg REST catalog API と Hive metastore API に互換",
+    "CLI（bin/uc）でテーブルの一覧・取得・中身の確認をする",
+    "DuckDB から ATTACH して SQL で読む",
+    "Web の UI で内容を見る",
+    "MCP のエンドポイントで AI エージェントに知識を渡す Unity Ontology を準備中（プロトタイプ、1.0 で提供予定）"
+  ],
+  "install": [
+    "`build/sbt package`",
+    "`bin/start-uc-server`",
+    "Docker で動かすなら `docker compose up`",
+    "JDK 17 以上（17、21、25 をテスト）が要る"
+  ],
+  "how_to_use": "サーバーを起動したあと、別の端末で `bin/uc table list --catalog unity --schema default` を実行してテーブルを確認する。`bin/uc table read --full_name unity.default.numbers` で中身も読める。",
+  "use_cases": [
+    "データレイクのテーブルを Spark と DuckDB で同じカタログ経由で扱う基盤に使えそう",
+    "テーブルのアクセス管理を1か所にまとめたい場面に使えそう",
+    "検証用に Docker Compose で立てて、カタログ API の挙動を確かめられそう"
+  ],
+  "for_whom": "データ基盤やレイクハウスを運用する人。Delta Lake / Iceberg のカタログを自前で持ちたい人",
+  "similar": [
+    "Databricks Unity Catalog：名前の元になった商用版。こちらは OSS 実装",
+    "Apache Polaris：Iceberg REST catalog の OSS 実装。用途は近い",
+    "Hive metastore：古くからあるメタデータ管理。互換 API は持つ"
+  ],
+  "tech": "Java（JDK 17 以上、sbt でビルド）、UI は Node と Bun。Docker、Helm chart あり。Spark 4.0〜4.3 向けのコネクタを Maven で配布",
+  "caveats": "README 上は LF AI & Data の sandbox プロジェクトで、バージョンは 0.8.0（1.0 前）。Unity Ontology は prototype で ontology ブランチにある。README の quickstart は手元ビルド前提で、本番運用の手順は読んでいない。",
+  "tags": [
+    "データベース",
+    "データ処理",
+    "インフラ・運用",
+    "セルフホスト"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:Dockerfile",
+    "release"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}
