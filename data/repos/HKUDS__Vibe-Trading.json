@@ -1,0 +1,49 @@
+{
+  "repo": "HKUDS/Vibe-Trading",
+  "summarized_at": "2026-12-20",
+  "short": "Vibe-Trading は、金融の質問を自然言語で投げると、調査レポート、バックテスト、ペーパートレードにする Python 製の trading agent。CLI、Web UI、API、MCP から使える。対応する証券会社なら、設定した範囲内で実取引もさせられる。",
+  "what": "自然言語でバックテストや調査を行う trading agent",
+  "can_do": [
+    "`vibe-trading run -p \"...\"` で、戦略の説明（例：BTC-USDT の 20/50 移動平均クロス）からバックテストを実行し、買い持ちと比較して最大ドローダウンなどを出す",
+    "25 の市場データソースから、シンボルに応じて自動で取得する（`source: auto`）",
+    "Alpha Zoo（因子のライブラリ）の評価、Research Lab での out-of-sample の検証、スリッページを変えた再実行",
+    "ペーパートレード、取引ジャーナルの再現、複数口座の portfolio の比較、重みの変化のアラート",
+    "SEC の提出書類の引用、オプションの payoff と Greeks、相関の分析",
+    "対応する証券会社（20 の connector がある。読み取り専用のものも）を通じ、mandate（権限の範囲）を決めて実取引をさせる"
+  ],
+  "install": [
+    "`pip install vibe-trading-ai`",
+    "`vibe-trading init`",
+    "Python 3.11 以上が必要"
+  ],
+  "how_to_use": "`vibe-trading init` で LLM やデータソースの設定をしたあと、`vibe-trading run -p \"Backtest a BTC-USDT 20/50 moving-average crossover for 2024...\"` のように英語で頼む。結果は Web UI の Run Detail で、取引やドローダウンを見て確認する。API サーバーと MCP サーバー（`agent/api_server.py`、`agent/mcp_server.py`）も用意されている。",
+  "use_cases": [
+    "戦略のアイデアを、コードを書かずに過去データで素早く検証する下調べに使えそう",
+    "マクロや決算の調査メモを agent に下書きさせ、出典を確認しながら使うのに使えそう",
+    "インフラ寄りの仕事とは遠いが、LLM agent に Web UI、API、MCP、スケジュール実行を載せた大きな実装例として読めそう"
+  ],
+  "for_whom": "個人の投資家やクオンツ志望の人で、LLM でバックテストや調査を回したい人",
+  "similar": [
+    "backtrader、vectorbt：Python のバックテスト用ライブラリ。こちらは戦略のコードも agent が書き、調査や実取引の機能まで含む",
+    "QuantConnect（Lean）：バックテストから実取引までのプラットフォーム。こちらは自然言語での操作が中心"
+  ],
+  "tech": "Python 3.11 以上。バックエンドは FastAPI、フロントは React 19。PyPI で `vibe-trading-ai` として配布。Dockerfile と docker-compose.yml がある。LLM の API（外部サービス）と、データソースや証券会社の API キーが必要になると思われる。",
+  "caveats": "実取引ができる構成なので、権限（mandate）と資金の扱いは慎重に見る必要がある。README は更新履歴が非常に長く、変更が速い（v0.1.21 は 2026-12-18）。バックテストの結果は将来の利益を保証しない。リリースごとに結果が意図的に変わることがあると書かれている（ベンチマークや RSI など）。一部の機能は外部の有料データ（Gildata など）が前提で opt-in。README に SNS や宣伝のバッジが多い。2026年4月に作られたばかり。ライセンスは MIT。",
+  "tags": [
+    "AI エージェント",
+    "LLM",
+    "データ処理",
+    "その他"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:pyproject.toml",
+    "manifest:Dockerfile",
+    "manifest:docker-compose.yml",
+    "release"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README の冒頭、What You Can Do、Quick Example の節と release.md を読んだ。README は大半が更新履歴で、pyproject.toml、Dockerfile、コードの中身は読んでいない。対応する証券会社の範囲と実取引の安全策の実際は未確認。"
+}

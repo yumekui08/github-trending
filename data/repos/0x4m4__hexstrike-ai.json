@@ -1,0 +1,45 @@
+{
+  "repo": "0x4m4/hexstrike-ai",
+  "summarized_at": "2026-12-20",
+  "short": "hexstrike-ai は、AI agent（Claude、GPT、Copilot など）が MCP 経由で nmap や sqlmap など 150 以上のセキュリティツールを実行できるようにする Python 製の MCP サーバー。ペネトレーションテストや bug bounty の自動化を狙っている。",
+  "what": "AI agent にセキュリティツールを実行させる MCP サーバー",
+  "can_do": [
+    "Flask の API サーバー（`hexstrike_server.py`）が、nmap、nuclei、ffuf、sqlmap、hydra、ghidra などの既存ツールを呼び出す",
+    "MCP クライアント（`hexstrike_mcp.py`）が、そのサーバーを MCP のツールとして agent に見せる",
+    "ツールの選択やパラメータの調整を行う decision engine と、bug bounty、CTF、CVE 調査などの用途別の agent を持つ（README の説明）",
+    "ネットワーク、Web、クラウド、バイナリ解析、OSINT などの分野のツールをまとめて扱える",
+    "ブラウザ自動化（selenium）や結果の可視化、キャッシュとプロセス管理"
+  ],
+  "install": [
+    "`git clone https://github.com/0x4m4/hexstrike-ai.git`",
+    "`python3 -m venv hexstrike-env`",
+    "`pip3 install -r requirements.txt`",
+    "`python3 hexstrike_server.py`"
+  ],
+  "how_to_use": "`python3 hexstrike_server.py` でサーバーを起動し（既定は 8888 番、`--port` で変更）、`curl http://localhost:8888/health` で確認する。Claude Desktop や Cursor などの MCP 設定に、`hexstrike_mcp.py --server http://localhost:8888` を起動するコマンドとして登録する。連携するセキュリティツール自体は別に入れる必要がある。",
+  "use_cases": [
+    "許可を得た検証環境や CTF で、偵察や脆弱性スキャンの手順を agent に任せる実験に使えそう",
+    "自社の環境への診断で、既存ツールの実行を agent 経由にまとめる検討の材料になりそう",
+    "MCP サーバーでローカルのコマンドラインツールを束ねる設計の参考になりそう"
+  ],
+  "for_whom": "許可された範囲でペネトレーションテストや脆弱性診断をする人、セキュリティ研究者、CTF 参加者",
+  "similar": [
+    "Metasploit、Burp Suite：攻撃や診断の定番ツール。こちらはそれらを置き換えるのではなく、agent から複数のツールを呼ぶ仲介役",
+    "Kali Linux の MCP 連携を試す他の小さなサーバー：用途は近い。こちらは種類が多いことを売りにしている"
+  ],
+  "tech": "Python（README では 3.8 以上）。依存は flask、requests、psutil、fastmcp、selenium、aiohttp など。実際に使うには nmap などのツール群と、Chrome / chromedriver が別に要る。Kali Linux 向けのツールが多いと思われる。",
+  "caveats": "攻撃用途にもなる強力なツールで、README も許可のないテストを禁止している。許可のないシステムには使わない。agent に任意のコマンドを実行させる構造なので、サーバーを公開しない、隔離した環境で動かすなどの対策が要ると思われる。最終 push は2026年8月で、その後は更新がない。README の「150+ ツール」「12+ agent」は作者の記述で、動作は確認していない。運営会社の宣伝や SNS の案内が README に多い。ライセンスは MIT。",
+  "tags": [
+    "セキュリティ",
+    "AI エージェント",
+    "自動化・ワークフロー"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:requirements.txt"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README、ファイル構成、requirements.txt を読んだ。`hexstrike_server.py` と `hexstrike_mcp.py` のコードは読んでおらず、各機能が実際にどこまで動くかは未確認。"
+}

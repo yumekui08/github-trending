@@ -1,0 +1,44 @@
+{
+  "repo": "sickn33/agentic-awesome-skills",
+  "summarized_at": "2026-12-20",
+  "short": "agentic-awesome-skills は、Claude Code、Codex、Cursor、Gemini CLI などの AI コーディング agent 向けに、3,800 超の skill（`SKILL.md`）を集めたライブラリ。skill を探して選ぶ補助ツール「AAS Core」も入っている。",
+  "what": "AI コーディング agent 向けの skill 集と検索ツール",
+  "can_do": [
+    "PR のレビューや DB マイグレーションの計画など、作業ごとの手順を書いた `SKILL.md` を3,873個（v22.8.0 時点）提供する",
+    "`gh skill install` で、欲しい skill だけをリリースのタグに固定して入れられる",
+    "AAS Core：ローカルで skill のカタログを探し、agent が選んだ skill の組み合わせを確認（plan preview）できる",
+    "Claude Code の plugin、MCP、CLI、Web アプリ（カタログの閲覧）が同梱されている",
+    "カタログ（CATALOG.md、data/catalog.json）やバンドルの一覧"
+  ],
+  "install": [
+    "GitHub CLI（`gh skill` が使えるもの）が必要",
+    "`gh skill install sickn33/agentic-awesome-skills skills/brainstorming/SKILL.md --agent codex --scope user --pin v22.8.0`"
+  ],
+  "how_to_use": "まず `gh skill preview` で中身を確認してから install する。`--agent` には `codex`、`claude-code`、`cursor`、`gemini-cli` などを指定する。skill をまとめて入れたいときは、README が案内する AAS Core のガイドと `aas-stack.json` を使う。",
+  "use_cases": [
+    "Claude Code などに入れる skill を探す入口として使えそう",
+    "チームで使う skill の書き方（`SKILL.md` の構成）の参考になりそう",
+    "セキュリティ系の skill（agent skill や MCP サーバーの採用前の監査）は、導入前の確認に使えそう"
+  ],
+  "for_whom": "AI コーディング agent に定型の手順を覚えさせたい人。skill をまとめて試したい人",
+  "similar": [
+    "anthropics/skills：Anthropic 公式の skill 集。こちらは数が桁違いに多く、コミュニティからの寄せ集め",
+    "awesome-claude-code 系のリスト：リンク集。こちらは `SKILL.md` の実体を同梱している"
+  ],
+  "tech": "skill の本体は Markdown。ツール類は Python と Node.js（`package.json` に多数の validate / sync スクリプト）。Web アプリ、Claude Code plugin、MCP 用のリモートアプリを含む。",
+  "caveats": "skill は第三者の寄稿が多く、品質や安全性は1つずつ違うと思われる。README にも agent に使わせる前に preview で確認する前提の記述がある。`contentPolicy` は dual-use と書かれている。リポジトリは非常に大きく（約 550MB、5万超のファイル）、2026年1月に作られて更新がとても速い。ライセンスは MIT（コンテンツは別ファイル LICENSE-CONTENT）。",
+  "tags": [
+    "AI エージェント",
+    "開発ツール",
+    "ライブラリ・SDK"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:package.json",
+    "release"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README、release、package.json を読んだ。個々の skill の中身と品質、AAS Core の実際の動きは調べていない。ファイル構成は途中で切れている。"
+}

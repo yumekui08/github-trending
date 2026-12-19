@@ -1,0 +1,42 @@
+{
+  "repo": "seemoo-lab/openhaystack",
+  "summarized_at": "2026-12-20",
+  "short": "openhaystack は、自作の Bluetooth デバイスを Apple の Find My network で追跡できるようにする macOS アプリとファームウェアの一式。AirTag のような自作タグを、micro:bit や ESP32 で作れる。TU Darmstadt の研究室による Find My の解析が元になっている。",
+  "what": "自作 Bluetooth タグを Apple の Find My で追跡するフレームワーク",
+  "can_do": [
+    "macOS アプリで、タグ（accessory）ごとに鍵ペアを作り、最後に報告された位置を地図に表示する",
+    "ファームウェアを BBC micro:bit v1、ESP32、Linux（HCI スクリプト、Raspberry Pi 4 で確認）に書き込み、Find My 用の Bluetooth beacon を出す",
+    "近くの iPhone が beacon を見つけると位置を Apple のサーバーに上げ、アプリがそれを取得して復号する",
+    "モバイル版（Flutter、Android と iOS）もある。位置の取得には Mac 上の proxy サーバーが要る"
+  ],
+  "install": [
+    "macOS 11 以上が必要。GitHub の Releases からビルド済みのアプリをダウンロードするか、Xcode でビルドする",
+    "Apple Mail の plugin を有効にするため、Gatekeeper を一時的に切る手順がある：`sudo spctl --master-disable`（終わったら `sudo spctl --master-enable`）"
+  ],
+  "how_to_use": "アプリを開いて Mail plugin を入れ、Apple Mail で `OpenHaystackMail.mailbundle` を有効にして再起動する。そのあとアプリでタグの名前を入れて作り、USB でつないだデバイスに Deploy を押す。最初の位置が出るまで最大30分かかる。",
+  "use_cases": [
+    "鍵や鞄などに付ける安価な自作トラッカーを作るのに使えそう",
+    "Find My の仕組み（beacon、公開鍵暗号、暗号化された位置報告）を調べる学習や研究の題材になりそう",
+    "Raspberry Pi などの Linux 機器の位置を、Apple の端末網を借りて追う実験に使えそう"
+  ],
+  "for_whom": "Find My の仕組みに興味のある人、自作の Bluetooth タグを作りたい Apple 環境のユーザー、セキュリティ研究者",
+  "similar": [
+    "Apple AirTag：目的は同じ。こちらは市販品でなく自作で、Apple とは無関係",
+    "Tile などの追跡タグ：用途は近い。こちらは Apple の端末網を利用する"
+  ],
+  "tech": "macOS アプリは Swift（Xcode）と Apple Mail の plugin。モバイル版は Flutter。ファームウェアは micro:bit（nRF51）、ESP32、Linux HCI 向け。macOS 11 以上が前提。",
+  "caveats": "README に「実験的で未完成」とあり、Apple 非公認。同梱のファームウェアは固定の公開鍵を発信し続けるので、近くの他の機器から追跡されうる。位置の取得には Apple Mail の plugin と private API を使い、Gatekeeper を一時的に切る必要がある（セキュリティ上の負担）。Apple 側の変更で動かなくなる可能性がある。最後のリリースは macOS 13 対応の v0.5.3（2023年）で、最終 push は2026年8月。他人を本人の同意なく追跡する用途に使ってはいけない。ライセンスは AGPL-3.0。",
+  "tags": [
+    "セキュリティ",
+    "デスクトップアプリ",
+    "その他"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "release"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}

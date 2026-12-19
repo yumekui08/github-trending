@@ -1,0 +1,47 @@
+{
+  "repo": "HiveForensics-AI/knolo-core",
+  "summarized_at": "2026-12-20",
+  "short": "knolo-core は、知識を1つのファイル（Knowledge Image）にまとめ、digest で固定して、別の AI agent がローカルに mount して使えるようにする JavaScript 製のフレームワーク。検索は決定的で、使った根拠は receipt に残る。vector DB は要らない。",
+  "what": "agent 間で共有する知識を、検証できるファイルにまとめるフレームワーク",
+  "can_do": [
+    "知識を Knowledge Image（V5）や V4 pack の1ファイルにまとめ、digest（SHA-256 の root）で固定する",
+    "別のマシンの agent がそのファイルをローカルに mount し、pin と照合して検証する",
+    "決定的な検索（EQL というクエリや KAR）で必要な根拠を取り出し、receipt id と state root を返す",
+    "MCP サーバー（`@knolo/mcp`）として Claude Code などから使える",
+    "CLI（`@knolo/cli`）、LangChain / LlamaIndex / AI SDK 向けの連携、n8n のノードも用意されている",
+    "Rust と Python の実装もあるが、V5 の一部の機能に限られる"
+  ],
+  "install": [
+    "`npx create-knolo-app my-knowledge-app`",
+    "`npm install -g @knolo/cli`",
+    "`claude mcp add knolo -- npx -y @knolo/mcp@0.2.5 --config /absolute/knolo-mcp.json`"
+  ],
+  "how_to_use": "CLI を入れたら `knolo search \"refund policy\"` で pack を探し、`knolo add acme/refund-policy@1.2.0` で取り込む。V5 の image は `npm run knolo -- v5 info ./dist/knowledge.v5` で中身を見て、`v5 health` で検証する。",
+  "use_cases": [
+    "複数の agent で同じ資料（手順書やポリシー）を共有し、どの版を使ったかを receipt で残したいときに使えそう",
+    "社内ドキュメントを RAG で使うとき、vector DB を立てずにローカルで検索する選択肢になりそう",
+    "agent の回答の根拠を後から監査したい場面の参考になりそう"
+  ],
+  "for_whom": "agent に参照させる知識の版管理や出典の追跡を、再現できる形でやりたい人",
+  "similar": [
+    "LangChain / LlamaIndex の RAG 用の index：検索層は近い。こちらは決定的な検索と、digest による検証を前面に出している",
+    "SQLite などに文書を入れる自前の方式：1ファイルで持ち運べる点は近い。こちらは検証と receipt の仕組みが付いている"
+  ],
+  "tech": "JavaScript / TypeScript の npm workspaces（`@knolo/core`、`@knolo/cli`、`@knolo/mcp` など多数のパッケージ）。Rust と Python の実装、ICP（Internet Computer）の canister もある。Node.js で動き、モデルは呼ばない。",
+  "caveats": "README は版ごとの履歴が長く、パッケージ数も多くて全体像がつかみにくい。「検証できる」は完全性の確認で、内容が正しいという意味ではないと README 自身が書いている。同梱の Domain Pack は review-required。Rust と Python は V5 の一部のみ対応。スターは400台で、新しめのプロジェクト。リポジトリは2025年8月に作られた。ライセンスは Apache-2.0。",
+  "tags": [
+    "AI エージェント",
+    "LLM",
+    "ドキュメント・知識管理",
+    "ライブラリ・SDK"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:package.json",
+    "release"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README の前半と install の節、release.md、package.json を読んだ。README が非常に長く、Knowledge Image の仕組みと EQL の実際の使い方は docs まで追っていない。release.md は古い v5.5.1 のもの。"
+}

@@ -1,0 +1,46 @@
+{
+  "repo": "immich-app/immich",
+  "summarized_at": "2026-12-20",
+  "short": "immich は、写真と動画を自分のサーバーで管理するセルフホストのアプリ。スマホから自動バックアップし、Web とモバイルで閲覧・検索・共有できる。Google フォトの代わりに使うものとして知られている。",
+  "what": "写真・動画を管理するセルフホストの Web アプリ",
+  "can_do": [
+    "モバイルアプリ（Flutter）から写真と動画を自動バックアップする。背景での実行や、バックアップするアルバムの選択もできる",
+    "Web とモバイルで閲覧、アルバム、共有アルバム、公開共有、お気に入り、アーカイブ",
+    "メタデータ、物体、顔、CLIP（文章による画像検索）で検索する",
+    "複数ユーザー、OAuth、API キー、管理画面でのユーザー管理",
+    "RAW、Live Photo / Motion Photo、地図表示、重複アップロードの防止に対応する",
+    "動画のハードウェアトランスコード（nvenc、quicksync など）の設定が用意されている"
+  ],
+  "install": [
+    "Docker Compose での構成が標準。手順は公式ドキュメント（https://docs.immich.app/install/requirements）にあり、リポジトリには `docker/docker-compose.yml` と `docker/example.env` がある",
+    "README には install のコマンドが直接は書かれていない"
+  ],
+  "how_to_use": "公式ドキュメントの手順で docker-compose.yml と .env（UPLOAD_LOCATION、DB の接続情報など）を用意して起動し、Web で管理者ユーザーを作る。モバイルアプリのサーバー URL にそのアドレスを入れる。試すだけなら、README のデモ（demo.immich.app）が使える。",
+  "use_cases": [
+    "家庭や小さなチームの写真を、クラウドに預けずに自前の NAS やサーバーに集める用途に使えそう",
+    "Docker と Postgres の運用に慣れていれば、バックアップ、アップグレード、監視まで含めた検証用のセルフホストの題材になりそう",
+    "外付けの GPU やトランスコード設定を試す環境としても使えそう"
+  ],
+  "for_whom": "写真・動画を自分のサーバーで管理したい人。Docker でのセルフホストに慣れた人",
+  "similar": [
+    "Google フォト：機能の方向は近い。こちらは自前のサーバーで動く",
+    "PhotoPrism：セルフホストの写真管理。こちらはモバイルアプリからの自動バックアップに力を入れている",
+    "Nextcloud Memories：Nextcloud の機能の一つ。こちらは写真専用のアプリ"
+  ],
+  "tech": "サーバーは TypeScript（NestJS）、Web は SvelteKit、モバイルは Flutter。DB は Postgres（VectorChord 付きの専用イメージ）。Docker Compose で動かす。機械学習（顔認識や CLIP 検索）は別コンテナ。",
+  "caveats": "README に「3-2-1 のバックアップを必ず取る」という警告がある。v4.0.0（2026-12-18）は破壊的変更を含み、Postgres のイメージの入れ替えや `/cache` の mount が勧められている。更新前に移行ガイド（https://immich.app/blog/v4-migration）を読む必要がある。スマホ用のアプリと server のバージョンを合わせる必要があると思われる。ライセンスは AGPL-3.0。",
+  "tags": [
+    "セルフホスト",
+    "音声・画像・動画",
+    "モバイル"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:package.json",
+    "release"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}

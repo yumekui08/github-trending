@@ -1,0 +1,45 @@
+{
+  "repo": "google/GNM",
+  "summarized_at": "2026-12-20",
+  "short": "GNM は、人の頭部の 3D モデル（パラメトリックな統計モデル）と、画像・動画からそれを推定する推論ツールをまとめた Python のライブラリ群。顔の形・表情・頭の向きをパラメータで操作でき、NumPy / JAX / PyTorch / TensorFlow から使える。",
+  "what": "人の頭部の 3D モデルと画像からの推定ツール",
+  "can_do": [
+    "GNM Head：頭部の形（identity）、表情、頭の向きを別々のパラメータで操作できる 3D モデル。眼球・歯・舌も含む",
+    "NumPy、JAX、PyTorch、TensorFlow のどれでもモデルを動かせる",
+    "意味のあるパラメータ（semantic）でのサンプリング",
+    "GNM Prediction：普通の RGB 画像や動画から、GNM Head のメッシュを推定・フィッティングする",
+    "Mitsuba によるメッシュやアバターのレンダリング（CPU は LLVM、GPU は CUDA）"
+  ],
+  "install": [
+    "Python 3.12 以上が必要",
+    "`git clone https://github.com/google/gnm.git`",
+    "`cd gnm`",
+    "`pip install -e \".[all]\"`"
+  ],
+  "how_to_use": "各パッケージの README（gnm/shape、gnm/prediction）と、プロジェクトのページに使い方がある。レンダリングには LLVM、動画の例には ffmpeg が要る。ここでは各 README までは読んでいないので、具体的な最初のコードは未確認。",
+  "use_cases": [
+    "顔や頭部の 3D 推定を使う研究や試作の土台に使えそう",
+    "動画から頭部の動きを取り出して、アバターに当てる実験に使えそう",
+    "インフラ寄りの仕事とは距離があるが、コンピュータビジョンや 3D の研究動向を知る材料になりそう"
+  ],
+  "for_whom": "コンピュータビジョン、CG、生成 AI で顔・頭部の 3D モデルを扱う研究者やエンジニア",
+  "similar": [
+    "FLAME：頭部の 3DMM として有名。GNM は同じ系統の新しいモデルで、体の他の部位へ広げる計画と思われる",
+    "SMPL：人体全体の パラメトリックモデル。GNM は今のところ頭部のみ"
+  ],
+  "tech": "Python 3.12 以上。依存は numpy、scipy、tensorflow、opencv-python、trimesh など。JAX / PyTorch / Mitsuba / drjit は optional。Linux・macOS・Windows の CI あり。リポジトリのサイズは約 380MB。",
+  "caveats": "頭部以外のモデルは今後の予定で、まだ出ていない。2026年3月に作られ、2026年12月に GNM Prediction が追加されたばかりで新しい。必須の依存に tensorflow が入っていて重い。モデルのデータは Kaggle などから取る形と思われる。ライセンスは Apache-2.0。",
+  "tags": [
+    "機械学習",
+    "ライブラリ・SDK",
+    "音声・画像・動画"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:pyproject.toml"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README とルートの pyproject.toml を読んだ。各パッケージの README とコードは読んでおらず、具体的な使い方とモデルの配布方法は分かっていない。"
+}
