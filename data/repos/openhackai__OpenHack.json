@@ -1,0 +1,45 @@
+{
+  "repo": "openhackai/OpenHack",
+  "summarized_at": "2026-12-21",
+  "short": "OpenHack は、AI でソースコードのセキュリティ脆弱性を探し、許可を得た Web アプリに pentest もかけるローカル実行のスキャナ。結果はブラウザの dashboard か terminal で確認する。",
+  "what": "AI でコード審査と pentest を行うローカルのセキュリティスキャナ",
+  "can_do": [
+    "ソースコードを対象にスキャンする。コードを地図化し、担当ごとに審査し、候補の脆弱性を反証したうえで判定する。確定した finding には手元で実行できる PoC が付く",
+    "稼働中の Web アプリを、Docker の sandbox から外側の攻撃者として pentest する。各 finding は別のエージェントが再現して検証する",
+    "pentest が送る全リクエストに `X-OpenHack-Engagement` ヘッダを付け、対象側がテスト通信を識別・遮断できるようにする",
+    "`127.0.0.1:6969` の dashboard で、プロジェクト、スキャン、finding の一覧、assistant との対話ができる",
+    "OpenAI、Anthropic、OpenRouter などの API、OpenAI 互換の自前 endpoint、Codex や Claude Code の CLI ログインを provider に使える",
+    "スキャンごとの費用見積もりと、上限（既定 $50）での停止"
+  ],
+  "install": [
+    "`curl -fsSL https://install.openhack.com | sh`",
+    "`curl -fsSL https://install.openhack.com | sh -s -- --version 2.1.1 --install-dir \"$HOME/.local/bin\"`"
+  ],
+  "how_to_use": "`openhack` を実行すると dashboard が開き、provider の接続、モデル選択、プロジェクト選択、スキャン開始の順に案内される。CLI からは `OPENAI_API_KEY` を設定して `openhack scan /path/to/project --openai` のように実行する。pentest は Docker が動いていて、OpenAI・Morph・OpenAI 互換の endpoint のいずれかが必要。",
+  "use_cases": [
+    "社内ツールや自作サービスのリポジトリを、リリース前に AI でひととおり審査する用途に使えそう",
+    "自分で管理していて許可がある検証環境の Web アプリに、pentest をかけて再現できる脆弱性を洗い出す用途に使えそう",
+    "vLLM や Ollama など自前の model server につなぎ、コードを外部に出さずに試す用途に使えそう（ただし tool calling 対応のモデルが要る）"
+  ],
+  "for_whom": "自分が管理するコードや Web アプリを、AI で脆弱性診断したいエンジニア。",
+  "similar": [
+    "Semgrep：ルールベースの静的解析。こちらは LLM が審査と検証を行う点が違う",
+    "OWASP ZAP：Web アプリの動的スキャナ。こちらは AI エージェントが探索し PoC まで作る点が違うと思われる"
+  ],
+  "tech": "TypeScript 製で、Bun の standalone 実行ファイルとして配布される（Bun は同梱、別途の Node.js などは不要）。macOS（Apple Silicon / Intel）と Linux（x64 / ARM64、glibc のみ）に対応し、Windows は未提供。dashboard は React。pentest は Docker で、engine・sandbox・egress proxy の3つの image を使う。",
+  "caveats": "ライセンスは AGPL-3.0。AI provider が、審査のためのソースの抜粋やリクエストを処理するので、コードが外部の API に送られる。費用は API 利用分が別にかかる。Codex や Claude Code の契約では pentest は動かない。結果が「問題なし」を保証するものではなく、Partial のスキャンはコードが安全という意味でもない。pentest は許可のある対象にだけ使うこと（README も明記）。README の一部は有料の OpenHack Pro（企業向け）の案内で、ローカル版には入っていない。作成は2026年5月で新しく、最終 push は2026年12月20日と更新が速い。",
+  "tags": [
+    "セキュリティ",
+    "AI エージェント",
+    "CLI"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:package.json",
+    "release"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}

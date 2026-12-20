@@ -1,0 +1,46 @@
+{
+  "repo": "1jehuang/jcode",
+  "summarized_at": "2026-12-21",
+  "short": "jcode は、ターミナルで動く Rust 製のコーディングエージェント。1つの常駐プロセスで複数のエージェントを並列に動かし、同じ repo で作業するエージェント同士を連携させる。",
+  "what": "複数エージェントを並列に動かす Rust 製コーディングエージェント",
+  "can_do": [
+    "TUI 上でコーディングエージェントを動かし、複数セッションを1つの共有デーモンで管理する",
+    "同じ repo の複数エージェントが、他のエージェントが読んだファイルを編集すると通知を受け取り、互いにメッセージを送れる（swarm）",
+    "エージェント自身が worker を spawn して、coordinator として並列に作業させる",
+    "Claude OAuth や OpenAI Codex OAuth など複数の provider に対応する",
+    "self-dev mode で自分のソースコードを書き換え、ビルド・テストして再起動する",
+    "`jcode run --video` で動画を渡して質問できる（モデルにより音声の有無が変わる）"
+  ],
+  "install": [
+    "`curl -fsSL https://jcode.sh/install | bash`",
+    "`irm https://jcode.sh/install.ps1 | iex`（Windows の PowerShell）",
+    "`curl -fsSL https://jcode.sh/install | bash -s -- --prerelease`（prerelease を使う場合）"
+  ],
+  "how_to_use": "インストール後に `jcode` を実行すると TUI が開く。非対話なら `jcode run 'プロンプト'`。更新は `jcode update`（`--prerelease` / `--stable` でチャネルを切り替え）。",
+  "use_cases": [
+    "1つの repo に対して調査・実装・テストを別々のエージェントに並列で任せる用途に使えそう",
+    "Claude Code などを複数立ち上げたときのメモリ消費が気になる環境で、代わりに試す用途に使えそう",
+    "provider を切り替えながら、同じ操作感でエージェントを比べる用途に使えそう"
+  ],
+  "for_whom": "ターミナルでコーディングエージェントを複数同時に動かしたい人。",
+  "similar": [
+    "Claude Code：同じくターミナルのコーディングエージェント。こちらは Rust 製で、複数セッションを1つのデーモンで共有する点を売りにしている",
+    "OpenCode：オープンソースのターミナル型エージェント。README で比較対象に挙げられている"
+  ],
+  "tech": "Rust 製の大きな Cargo workspace（edition 2024、多数の crates に分割）。Linux（x86_64 / aarch64）、macOS（Apple Silicon / Intel）、Windows（x86_64 / ARM64）向けのバイナリがある。動作には LLM provider の認証（OAuth か API キー）が要る。",
+  "caveats": "メモリや起動時間の比較は作者自身の測定で、他ツールとの比較は2026年10月時点の古いもの。作成は2026年1月で比較的新しく、リリースが非常に速い（v1.11.x）。Windows の実行ファイルは未署名で、SmartScreen の警告が出うる。インストールは `curl | bash` 形式。コードは MIT。self-dev mode は自分のソースを書き換える機能なので、権限の扱いに注意が要ると思われる。",
+  "tags": [
+    "AI エージェント",
+    "CLI",
+    "開発ツール"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:Cargo.toml",
+    "release"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}

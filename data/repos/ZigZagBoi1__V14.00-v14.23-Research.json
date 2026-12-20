@@ -1,0 +1,40 @@
+{
+  "repo": "ZigZagBoi1/V14.00-v14.23-Research",
+  "summarized_at": "2026-12-21",
+  "short": "V14.00-v14.23-Research は、PS5 のファームウェア 14.00〜14.23 を対象にした jailbreak 研究の資料とコードの集まり。WebKit からのユーザーランド攻略、kernel の脆弱性解析、実機での検証ログ、MarHEN という自作 HEN（homebrew enabler）を含む。",
+  "what": "PS5 ファームウェア 14.x の jailbreak 研究資料とコード",
+  "can_do": [
+    "WebKit の FontFace UAF を使うユーザーランドのチェーン（任意の読み書き、ROP、syscall 実行）を JavaScript のコードとして収録している",
+    "kernel の脆弱性候補（IPMI の double-free、AIO の race、sysctl OID の書き換えなど）の解析と、行き止まりだったものの記録を持つ",
+    "実機で動かした probe（Lua、HTML、JS で約4,000件）と、decompile した kernel 関数、キャプチャのログを持つ",
+    "README によれば、retail 14.00 の kernel R/W と ELF 実行を実機で確認済み（fat 型 CFI-1000 も対応）",
+    "リリース `marhen-v0.1` で、ローカルのホスト経由で動く jailbreak（権限昇格、debug settings、JIT、ELF loader）を配っている",
+    "コンソールを繋がずに道具とオフセットを検査する `tools/verify_offline.py` がある"
+  ],
+  "install": [],
+  "how_to_use": "リリースの説明によると、`python host.py` でファイルをローカルに置き、PS5 の DNS をそのホストに向けて、User's Guide を開く。再起動で解除される tethered 方式。ここは README とリリースノートの要約で、自分では動かしていない。",
+  "use_cases": [
+    "ゲーム機の攻略（WebKit の UAF から kernel R/W まで）が、どんな段階を踏むかを読み物として学ぶ用途に使えそう",
+    "FreeBSD ベースの kernel の attack surface 解析や、証拠の等級付け（PROVEN / ANALYSIS など）の整理の仕方の参考にできそう",
+    "インフラ寄りの観点では、自分の仕事に直接使う場面は少ないと思われる"
+  ],
+  "for_whom": "PS5 の homebrew やゲーム機のセキュリティ研究に関心がある人。",
+  "similar": [
+    "etaHEN：PS5 向けの homebrew enabler。README が着想元として挙げている",
+    "kstuff：PS5 の FSELF/FPKG 検証を回避する kernel フック。README が参考に挙げている"
+  ],
+  "tech": "アセンブリが主言語と表示されているが、実体は JavaScript、Lua、HTML の probe と Markdown の文書、Python のツール。ホスト側に Python、対象は PS5（ファームウェア 14.00〜14.23、slim と fat）。サイズは約170MB、ファイル数は1万を超える。",
+  "caveats": "ライセンスは判定不能（NOASSERTION）。ゲーム機の保護を回避するもので、利用規約や法令に触れうるので、自分の機器でも自己責任になる。READMEの「PROVEN」は作者の自己申告で、こちらでは確認していない。リポジトリには AI 向けの prompt 文書（AGENT_PROMPT.md など）があり、AI の支援で書かれた部分が多いと思われる。homepage は作者への寄付リンクで、作成は2026年10月とまだ新しい。",
+  "tags": [
+    "セキュリティ",
+    "学習資料"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "release"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README とリリースノートだけを読んだ。中のコードや検証ログは読んでおらず、「実機で成功」などは作者の主張のまま。"
+}

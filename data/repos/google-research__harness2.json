@@ -1,0 +1,45 @@
+{
+  "repo": "google-research/harness2",
+  "summarized_at": "2026-12-21",
+  "short": "harness2 は、エージェントの harness（prompt、tools、memory、skills など）をタスクごとに自動で改良する研究用 Python フレームワーク。論文 Harness² の実装で、JobBench などのベンチマークを動かせる。",
+  "what": "エージェントの harness を再帰的に改良する研究用フレームワーク",
+  "can_do": [
+    "system prompt、guardrails、memory、tool guidance、subagents、skills、scripts、plugins の8つの部品を、タスクごとに編集して harness を改良する",
+    "Propose–Probe–Compose：編集案を出し、同じタスクで試し、実行結果の差から改良版を合成する（正解データは使わない）",
+    "改良した harness と得られた教訓を保持し、次のタスクの改良に使う",
+    "parallel / sequential の2つの再帰モードを `--k` の予算で切り替える",
+    "実行側に OpenCode（既定）か Codex を選べる",
+    "JobBench、LAB（法務）、WorkBuddy-Bench の実行・採点・集計ができる"
+  ],
+  "install": [
+    "`uv venv --python 3.12 .venv`",
+    "`source .venv/bin/activate`",
+    "`uv pip install -e '.[render]'`",
+    "`harness2-demo --output runs/demo --k 2`"
+  ],
+  "how_to_use": "まず `harness2-demo` で、モデルの認証なしに決まった動きの editor で両モードを試せる。モデルを使うベンチマークは `.env.example` を `.env` にコピーして Vertex AI のプロジェクトとモデル ID を書き、`gcloud auth application-default login` したうえで `harness2-setup lab`、`harness2 --bench lab --k 1 --mode parallel`、`harness2-judge`、`harness2-report` の順に実行する。",
+  "use_cases": [
+    "自分のエージェント運用の prompt や skills を、タスクの実行結果から自動で直す方法の参考にできそう",
+    "agent harness の改良手法を論文と実装の両方で調べる用途に使えそう",
+    "`--dry-run` でタスク選択だけ確認してから、小さく試す形で評価に使えそう"
+  ],
+  "for_whom": "LLM エージェントの harness 最適化を研究・検証したい人。",
+  "similar": [
+    "DSPy：prompt やパイプラインを自動で最適化するフレームワーク。こちらは harness 全体（tools、skills、subagents なども）をタスク実行中に改良する点が違うと思われる"
+  ],
+  "tech": "Python 3.12 以上 13 未満。Linux 前提。本体の依存は空で、`render`（openpyxl、python-pptx）と `bridge`（litellm、fastapi、google-auth）が任意。モデル実行には Node.js 20+、Google Cloud CLI、Vertex AI が要る。LAB には Pandoc と Poppler、WorkBuddy-Bench には Docker が要る。",
+  "caveats": "研究用の公開物で、「Google 公式のサポート対象ではない」と README に明記されている。モデルを使う実行は API の費用がかかる。executor のネットワークは制限なし、Codex は sandbox 無効で動くので、評価時は自分でネットワークを制限する必要がある。公開ベンチマークの採点基準がネット上にあるため、不正の混入を避ける設定も要る。バージョンは 0.1.0 で、最終 push は2026年11月2日。",
+  "tags": [
+    "AI エージェント",
+    "LLM",
+    "学習資料"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:pyproject.toml"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}
