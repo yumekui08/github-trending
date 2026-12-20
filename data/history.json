@@ -5,6 +5,12 @@
       "2026-12-20"
     ]
   },
+  "1jehuang/jcode": {
+    "first_seen": "2026-12-21",
+    "seen": [
+      "2026-12-21"
+    ]
+  },
   "AgriciDaniel/claude-seo": {
     "first_seen": "2026-10-26",
     "seen": [
@@ -247,7 +253,8 @@
   "HiveForensics-AI/knolo-core": {
     "first_seen": "2026-12-20",
     "seen": [
-      "2026-12-20"
+      "2026-12-20",
+      "2026-12-21"
     ]
   },
   "HunxByts/GhostTrack": {
@@ -331,7 +338,8 @@
     "first_seen": "2026-12-19",
     "seen": [
       "2026-12-19",
-      "2026-12-20"
+      "2026-12-20",
+      "2026-12-21"
     ]
   },
   "Likely7/Veyra-NRVideo": {
@@ -540,7 +548,8 @@
   "SnailSploit/Claude-Red": {
     "first_seen": "2026-10-24",
     "seen": [
-      "2026-10-24"
+      "2026-10-24",
+      "2026-12-21"
     ]
   },
   "Stremio/stremio-web": {
@@ -676,6 +685,12 @@
       "2026-11-14"
     ]
   },
+  "ZigZagBoi1/V14.00-v14.23-Research": {
+    "first_seen": "2026-12-21",
+    "seen": [
+      "2026-12-21"
+    ]
+  },
   "abhinavxd/libredesk": {
     "first_seen": "2026-12-14",
     "seen": [
@@ -713,7 +728,8 @@
       "2026-11-15",
       "2026-11-16",
       "2026-11-17",
-      "2026-11-18"
+      "2026-11-18",
+      "2026-12-21"
     ]
   },
   "akitaonrails/ai-memory": {
@@ -830,7 +846,8 @@
     "first_seen": "2026-10-05",
     "seen": [
       "2026-10-05",
-      "2026-12-20"
+      "2026-12-20",
+      "2026-12-21"
     ]
   },
   "antoniaci/blackbird": {
@@ -1119,7 +1136,8 @@
       "2026-10-18",
       "2026-10-19",
       "2026-10-26",
-      "2026-10-27"
+      "2026-10-27",
+      "2026-12-21"
     ]
   },
   "deepseek-ai/DeepGEMM": {
@@ -1227,7 +1245,8 @@
     "first_seen": "2026-12-19",
     "seen": [
       "2026-12-19",
-      "2026-12-20"
+      "2026-12-20",
+      "2026-12-21"
     ]
   },
   "figma/mcp-server-guide": {
@@ -1409,6 +1428,12 @@
       "2026-12-04"
     ]
   },
+  "google-research/harness2": {
+    "first_seen": "2026-12-21",
+    "seen": [
+      "2026-12-21"
+    ]
+  },
   "google-research/paper-orchestra": {
     "first_seen": "2026-11-17",
     "seen": [
@@ -1420,7 +1445,8 @@
   "google/GNM": {
     "first_seen": "2026-12-20",
     "seen": [
-      "2026-12-20"
+      "2026-12-20",
+      "2026-12-21"
     ]
   },
   "google/skills": {
@@ -1527,7 +1553,8 @@
   "immich-app/immich": {
     "first_seen": "2026-12-20",
     "seen": [
-      "2026-12-20"
+      "2026-12-20",
+      "2026-12-21"
     ]
   },
   "jackwener/OpenCLI": {
@@ -2063,6 +2090,12 @@
       "2026-10-01"
     ]
   },
+  "openhackai/OpenHack": {
+    "first_seen": "2026-12-21",
+    "seen": [
+      "2026-12-21"
+    ]
+  },
   "openssl/openssl": {
     "first_seen": "2026-11-07",
     "seen": [
@@ -2326,7 +2359,8 @@
   "sickn33/agentic-awesome-skills": {
     "first_seen": "2026-12-20",
     "seen": [
-      "2026-12-20"
+      "2026-12-20",
+      "2026-12-21"
     ]
   },
   "solidjs/solid": {
