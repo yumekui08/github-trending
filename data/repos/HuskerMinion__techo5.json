@@ -1,0 +1,42 @@
+{
+  "repo": "HuskerMinion/techo5",
+  "summarized_at": "2026-12-22",
+  "short": "techo5 は、Amazon の Echo Show 5 などの Alexa 端末を、Alpine Linux ベースのオープンな firmware に置き換え、Home Assistant の voice satellite にする Go 製のプロジェクト。Amazon のクラウドを使わず、音声は自前の Home Assistant に送る。",
+  "what": "Echo 端末を Home Assistant の音声端末にする firmware",
+  "can_do": [
+    "Home Assistant の voice satellite として動き、2つの wake word を同時に待ち受ける（11 個同梱、自作も可と README にある）",
+    "画面に時計、天気、now playing、Home Assistant の dashboard、カメラ、タイマー、アラームを出す",
+    "Music Assistant、AirPlay 2、Spotify Connect、DLNA、Bluetooth、インターネットラジオで音楽を流す",
+    "A/B 方式の署名付き OTA 更新。新しい方が起動しなければ古い方に自動で戻る",
+    "SSH は既定で off、鍵のみ。firewall は端末が提供するものだけを通す",
+    "Home Assistant が止まっていても鳴るアラーム、端末間の通話・アナウンス、SIP 電話"
+  ],
+  "install": [],
+  "how_to_use": "端末ごとにまず unlock が要る（他の人の成果で、各ガイドからリンクされている）。そのあと docs/show-quick-start.md などの端末別ガイドに従って書き込み、Home Assistant に接続する。READMEに単一のインストールコマンドはない。",
+  "use_cases": [
+    "使わなくなった Echo を、クラウドに依存しない家庭内の音声操作端末として再利用できそう",
+    "Home Assistant を使った自宅 lab で、Assist の端末として置けそう",
+    "ローカル完結の音声パイプライン（wake word、STT、TTS）を試す場として使えそう"
+  ],
+  "for_whom": "Home Assistant を使っていて、手持ちの Echo の bootloader unlock や firmware 書き換えをやってよい人",
+  "similar": [
+    "EchoLocal、EchoMuse、echo-dot-assist、View Assist：README が比較対象に挙げている（docs/comparison.md）。違いの詳細は未確認",
+    "ESPHome の voice assistant：Home Assistant の API は ESPHome のものを使う。こちらは既存の Echo を丸ごと置き換える"
+  ],
+  "tech": "Go（go 1.26、依存は golang.org/x/image と x/sys のみ）。Alpine Linux の小さな OS と1つのプログラム。Echo Show 5/8、Spot、Dot など MT8163 系などの端末が対象。Home Assistant が必要。",
+  "caveats": "端末の unlock が前提で、失敗すると端末が使えなくなるおそれがある（作者も「趣味のプロジェクトで製品ではない」と書いている）。端末ごとに状態が違い、「1台で動作確認」の機種も多い。リリース頻度が高い（v1.6.86）。作成は2026年9月で新しい。ライセンスは MIT。",
+  "tags": [
+    "デスクトップアプリ",
+    "セルフホスト",
+    "自動化・ワークフロー"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:go.mod",
+    "release"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README と release を読んだ。docs/ 内の各端末の導入ガイドは読んでおらず、unlock の具体的な手順や必要な機材は未確認。"
+}

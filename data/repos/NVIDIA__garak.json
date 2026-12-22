@@ -1,0 +1,46 @@
+{
+  "repo": "NVIDIA/garak",
+  "summarized_at": "2026-12-22",
+  "short": "garak は、LLM や LLM を使ったアプリに攻撃的なプロンプトを送り、jailbreak、prompt injection、情報漏えいなどの弱点を調べる Python 製の脆弱性スキャナー。nmap のような感覚で CLI から動かせる。",
+  "what": "LLM の脆弱性を調べるスキャナー CLI",
+  "can_do": [
+    "probe（190 以上と README にある）が jailbreak、prompt injection、hallucination、データ漏えい、toxicity 生成などを狙うプロンプトを送る",
+    "detector が応答を調べ、失敗した割合を probe ごとに FAIL として表示する",
+    "Hugging Face、Ollama、llama.cpp の gguf、OpenAI、Anthropic、Bedrock、NVIDIA NIM などを対象にできる",
+    "REST や WebSocket のエンドポイントなど、モデル単体でなくアプリ全体も対象にできる",
+    "buff でプロンプトを encoding、言い換え、翻訳してから送れる",
+    "実行ログは .jsonl に残り、分析スクリプトで成功した攻撃を集計できる"
+  ],
+  "install": [
+    "`python -m pip install -U garak`",
+    "`python -m pip install -U git+https://github.com/NVIDIA/garak.git@main`"
+  ],
+  "how_to_use": "`--target_type` と `--target_name` で対象を指定して動かす。例は `python3 -m garak --target_type huggingface --target_name gpt2 --spec probes.dan.Dan_11_0`。`garak --list_probes` で probe の一覧が見られる。API 型の対象は環境変数（`OPENAI_API_KEY` など）に鍵を入れる。",
+  "use_cases": [
+    "社内で LLM を組み込んだ chatbot や RAG を出す前の、prompt injection への耐性の確認に使えそう",
+    "モデルやガードレールを変えたときの、弱点の回帰テストとして CI に組み込めそう",
+    "自前の推論基盤（Ollama など）の前段にあるフィルタの穴探しに使えそう"
+  ],
+  "for_whom": "LLM アプリのセキュリティ検査や red teaming をする人、LLM を運用に載せるインフラ・セキュリティ担当",
+  "similar": [
+    "nmap、Metasploit：README が例えに挙げている。対象がネットワークではなく LLM",
+    "promptfoo：LLM の評価・red teaming ツール。用途は近い（違いの詳細は未確認）"
+  ],
+  "tech": "Python（3.11 以上、3.14 以下と README にある）。flit でパッケージ化。Linux、macOS、Windows で動く。対象の LLM によっては API キーや、ローカルモデル用の GPU が要る。",
+  "caveats": "試験対象の LLM に大量のリクエストを送るので、API の課金やレート制限に注意。許可のあるシステムにだけ使う。v0.18.0 で既定の active probe が変わった（以前のものは無効化されただけで、明示すれば使える）。ライセンスは Apache-2.0。",
+  "tags": [
+    "セキュリティ",
+    "LLM",
+    "CLI"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:pyproject.toml",
+    "manifest:requirements.txt",
+    "release"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}

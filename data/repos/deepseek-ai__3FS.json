@@ -1,0 +1,43 @@
+{
+  "repo": "deepseek-ai/3FS",
+  "summarized_at": "2026-12-22",
+  "short": "3FS（Fire-Flyer File System）は、AI の学習・推論向けに作られた分散ファイルシステム。SSD と RDMA ネットワークを前提に、強い一貫性（CRAQ）と FUSE などのインターフェースを提供する C++ 製。この vnext ブランチは erasure coding と KVCache 用クライアントを追加している。",
+  "what": "AI の学習・推論向けの高性能な分散ファイルシステム",
+  "can_do": [
+    "多数の SSD と RDMA ネットワークを束ねて、共有ストレージとして使う",
+    "CRAQ（Chain Replication with Apportioned Queries）で強い一貫性を保つ",
+    "stateless な metadata サービスが、FoundationDB などのトランザクション KV に状態を持つ",
+    "FUSE と USRBIO（user-space の ring 型 I/O）で mount でき、native client もある",
+    "学習データの準備、dataloader、checkpoint、LLM 推論の KVCache に使える（README の用途）",
+    "vnext ブランチは erasure coding と、chunk API を直接使う KVCache client を持つ"
+  ],
+  "install": [],
+  "how_to_use": "README にビルド手順だけがあり、パッケージのインストールはない。`git submodule update --init --recursive` のあと、docker/Dockerfile.build-env のビルド環境で `cmake -S . -B build ...` と `cmake --build build` を実行する。バイナリは build/bin/ に出る（storage_main、meta_main、mgmtd_main、hf3fs_fuse_main など）。運用にはクラスタ構成が要り、デプロイ手順は未確認。",
+  "use_cases": [
+    "大規模な GPU クラスタ向けの共有ストレージの設計の参考になりそう",
+    "CRAQ や RDMA を使った分散ストレージの実装を読む教材として使えそう",
+    "LLM 推論の KVCache を SSD に置く構成の検討材料になりそう"
+  ],
+  "for_whom": "大規模な AI 基盤のストレージを設計・運用するインフラエンジニア、分散ファイルシステムの実装に興味がある人",
+  "similar": [
+    "Lustre、CephFS、GPFS：HPC・汎用の分散ファイルシステム。こちらは AI の学習・推論と RDMA に絞っている",
+    "JuiceFS：FoundationDB なども使える分散FS。こちらは RDMA と SSD での性能が前提"
+  ],
+  "tech": "C++（clang-18、CMake 3.25 以上）、一部 Rust（Rust 1.95 以上、webui、trash_cli など）と Python バインディング。メタデータに FoundationDB を使う。x86_64 は SSE4.2 と AVX2、ARM64 は LSE が必要。ビルド環境は Ubuntu 24.04。",
+  "caveats": "ビルドに RAM 約32GiB、ディスク約60GiBが要ると README にある。RDMA ネットワークと SSD を持つクラスタ向けで、手元で試すには重い。README の性能値は作者の本番環境のもので、再現は未確認。main と vnext でブランチ構成が違う（vnext が既定ブランチ）。ライセンスは MIT。",
+  "tags": [
+    "インフラ・運用",
+    "データベース",
+    "機械学習"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:setup.py",
+    "manifest:Cargo.toml",
+    "manifest:CMakeLists.txt"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README とファイル構成を読んだ。クラスタのデプロイ手順（deploy/ や docker/ の中身）は読んでおらず、実際にどう運用するかは未確認。"
+}
