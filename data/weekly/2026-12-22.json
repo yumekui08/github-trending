@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-22",
+  "period": "weekly",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 21961,
+      "stars_period": 8514
+    },
+    {
+      "rank": 2,
+      "repo": "Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "stars": 9025,
+      "stars_period": 6203
+    },
+    {
+      "rank": 3,
+      "repo": "openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stars": 12638,
+      "stars_period": 3891
+    },
+    {
+      "rank": 4,
+      "repo": "shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "stars": 74865,
+      "stars_period": 4857
+    },
+    {
+      "rank": 5,
+      "repo": "twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "language": "TypeScript",
+      "stars": 23712,
+      "stars_period": 9060
+    },
+    {
+      "rank": 6,
+      "repo": "Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "language": "Rust",
+      "stars": 31197,
+      "stars_period": 11237
+    },
+    {
+      "rank": 7,
+      "repo": "google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "language": "Python",
+      "stars": 7625,
+      "stars_period": 2247
+    },
+    {
+      "rank": 8,
+      "repo": "deepseek-ai/3FS",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "language": "C++",
+      "stars": 11659,
+      "stars_period": 830
+    },
+    {
+      "rank": 9,
+      "repo": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 354711,
+      "stars_period": 7815
+    },
+    {
+      "rank": 10,
+      "repo": "magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "stars": 23911,
+      "stars_period": 4335
+    },
+    {
+      "rank": 11,
+      "repo": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "stars": 275240,
+      "stars_period": 3412
+    },
+    {
+      "rank": 12,
+      "repo": "horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "language": "Rust",
+      "stars": 15599,
+      "stars_period": 3261
+    },
+    {
+      "rank": 13,
+      "repo": "fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "stars": 12612,
+      "stars_period": 2079
+    }
+  ]
+}
