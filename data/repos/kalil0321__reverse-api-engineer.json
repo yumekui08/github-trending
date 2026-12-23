@@ -1,0 +1,47 @@
+{
+  "repo": "kalil0321/reverse-api-engineer",
+  "summarized_at": "2026-12-23",
+  "short": "reverse-api-engineer は、Web サイトの通信を記録して、そのサイトが使っている API の型付きクライアントを生成する Python 製 CLI。ブラウザは人が操作しても、AI agent に操作させてもよい。内部 API を使う自動化の下調べを楽にしたい人向け。",
+  "what": "Web サイトの通信から API クライアントを生成する CLI",
+  "can_do": [
+    "ブラウザで訪れたサイトの通信を HAR ファイルに記録する",
+    "記録した通信を設定したモデルが読み、Python・JavaScript・TypeScript・Go・Java・C#・PHP・Ruby・C・PowerShell の API クライアントを書く",
+    "manual（人が操作）、agent（AI が操作）、engineer（過去の記録から再生成）のモードを Shift+Tab で切り替える",
+    "agent の capture は Playwright MCP、Chrome MCP（自分の Chrome）、Vercel の agent-browser から選べる",
+    "生成物は api_client.py、README.md、example_usage.py。取得した cookie や token は生成コードではなく `.env` に置く",
+    "Claude Code や Codex などから使えるスキルを `npx skills add` で入れられる"
+  ],
+  "install": [
+    "`uv tool install reverse-api-engineer`",
+    "`pip install reverse-api-engineer`",
+    "manual モードを使うなら：`uv tool install \"reverse-api-engineer[manual]\"` のあと `playwright install chromium`"
+  ],
+  "how_to_use": "`reverse-api-engineer` を起動し、プロンプトに「apple の求人を全部取得したい」のように目的を書く。ブラウザが開くので操作して閉じると、`./scripts/<名前>_api/` にクライアントが出力される。モデルの設定は `~/.reverse-api/config.json` か `/settings` で変える。",
+  "use_cases": [
+    "公式 API がないサービスの内部 API を調べて、監視や定期取得のスクリプトにする下調べに使えそう",
+    "Web 画面でしかできない操作を、API 呼び出しに置き換えられるか検討するのに使えそう",
+    "生成されたクライアントを読んで、サイトの通信の作りを知る教材になりそう"
+  ],
+  "for_whom": "Web サイトの内部 API を使う自動化やデータ取得をしたい開発者",
+  "similar": [
+    "Chrome DevTools の Network タブ + HAR 書き出し：手作業で同じことをする。こちらは解析とクライアント生成までモデルに任せる",
+    "mitmproxy：通信の記録・解析ツール。こちらはクライアントコードの生成が目的"
+  ],
+  "tech": "Python 3.11 以上。agent mode は Node.js 20.19 以上のブラウザ tooling（Playwright MCP / Chrome DevTools MCP / agent-browser）を使う。モデルは Claude、OpenCode 2、Codex、Cursor、Copilot、Ollama などから選ぶ。Linux、Apple Silicon の macOS、64bit Windows が対象。ライセンスは MIT。",
+  "caveats": "サイトの規約や認証の扱いに注意が要る。内部 API は予告なく変わるので、生成されたクライアントが壊れる可能性がある。モデルの利用料や契約が別に要る（Ollama なら不要と思われる）。Intel macOS と 32bit Windows は非対応。v0.18.0 で OpenCode 1 が使えなくなるなど、変更が速い。",
+  "tags": [
+    "自動化・ワークフロー",
+    "AI エージェント",
+    "CLI",
+    "開発ツール"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:pyproject.toml",
+    "release"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}

@@ -1,0 +1,44 @@
+{
+  "repo": "twbs/bootstrap",
+  "summarized_at": "2026-12-23",
+  "short": "Bootstrap は、レスポンシブな Web サイトを作るための CSS と JavaScript のフレームワーク。今の main は 6.0 の開発ブランチ（alpha）で、5.x は `v5-dev` ブランチにある。既存の資産が多い定番の UI ライブラリ。",
+  "what": "レスポンシブ対応の CSS・JavaScript フレームワーク",
+  "can_do": [
+    "グリッド、ボタン、フォーム、ナビゲーションなどの CSS コンポーネントを提供する",
+    "modal、dropdown など動きのある部品の JavaScript プラグインを提供する",
+    "Sass の変数やユーティリティで見た目をカスタマイズできる",
+    "ビルド済みの CSS・JS（dist/）と、Sass のソースの両方がある",
+    "npm、yarn、Bun、Composer、NuGet からインストールできる"
+  ],
+  "install": [
+    "`npm install bootstrap@6.0.0-alpha.2`",
+    "`yarn add bootstrap@6.0.0-alpha.2`",
+    "`composer require twbs/bootstrap:6.0.0-alpha.2`"
+  ],
+  "how_to_use": "CSS と JS を読み込んで、`class=\"btn btn-primary\"` のようにクラスを付けて使う。Sass を使う場合は変数を上書きしてからビルドする。詳しくは公式の Getting started（https://getbootstrap.com/docs/6.0/getting-started/）を参照する。",
+  "use_cases": [
+    "社内の管理画面や運用ツールの画面を、デザインに時間をかけずに作るのに使えそう",
+    "既存の Bootstrap 5 のサイトを 6 に上げるときの変更点の確認に使えそう（alpha なので様子見）"
+  ],
+  "for_whom": "管理画面や小さな Web ツールを手早く作りたい人。すでに Bootstrap を使っている人",
+  "similar": [
+    "Tailwind CSS：utility class 中心。こちらは出来合いのコンポーネントが多い",
+    "Bulma：CSS のみのフレームワーク。JavaScript プラグインは付かない"
+  ],
+  "tech": "CSS（Sass）と JavaScript（ビルドに rolldown など）。npm パッケージ名は bootstrap、package.json の version は 6.0.0-alpha.2。Composer の定義もある。ブラウザで動く。",
+  "caveats": "main は 6.0 の alpha で、API や見た目が変わる可能性がある。安定版として使うなら 5.x（最新リリースは v5.3.9）を見る。リポジトリは2011年からあり、今回の Trending 入りは新機能というより 6.0 の動きによると思われる。",
+  "tags": [
+    "Web",
+    "ライブラリ・SDK"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:package.json",
+    "manifest:composer.json",
+    "release"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}

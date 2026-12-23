@@ -1,0 +1,39 @@
+{
+  "repo": "vitejs/vite",
+  "summarized_at": "2026-12-23",
+  "short": "Vite は、フロントエンド向けのビルドツール。開発時は native ES modules を使う dev server（HMR 付き）、本番ビルドは Rolldown でバンドルする。Plugin API で拡張できる。",
+  "what": "フロントエンド向けの dev server とビルドツール",
+  "can_do": [
+    "native ES modules を使った dev server で、起動が速く、HMR（変更の即時反映）に対応する",
+    "`vite build` で Rolldown を使い、最適化した静的ファイルを出力する",
+    "Plugin API と JavaScript API で拡張できる（型付き）",
+    "`create-vite` でプロジェクトの雛形を作れる",
+    "`@vitejs/plugin-legacy` で古いブラウザ向けの出力にも対応する"
+  ],
+  "install": [],
+  "how_to_use": "この README にはインストールのコマンドがない。公式サイト（https://vite.dev）の手順に従う。npm パッケージ名は vite、雛形は create-vite。モノレポで、本体は packages/vite にある。",
+  "use_cases": [
+    "社内ツールの SPA を作るときの開発・ビルド基盤に使えそう",
+    "既存プロジェクトのビルドを Vite に移すときの調査対象になる"
+  ],
+  "for_whom": "React、Vue などでフロントエンドを書く開発者",
+  "similar": [
+    "webpack：老舗のバンドラ。設定が多い。Vite は dev server の起動の速さを売りにしている",
+    "esbuild：高速なバンドラ。Vite はその上に dev server や plugin の仕組みを載せる位置づけ"
+  ],
+  "tech": "TypeScript 製のモノレポ。Node.js ^20.19.0 または 22.12.0 以上。本番ビルドは Rolldown。ライセンスは MIT。",
+  "caveats": "README に宣伝的な書き方（Lightning Fast など）があるが、速度は確認していない。最新リリースは v8.4.5（2026-12-21）。すでに広く使われているツールで、新しいものではない。",
+  "tags": [
+    "開発ツール",
+    "Web"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:package.json",
+    "release"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}

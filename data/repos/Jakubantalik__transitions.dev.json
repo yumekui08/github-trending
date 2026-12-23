@@ -1,0 +1,42 @@
+{
+  "repo": "Jakubantalik/transitions.dev",
+  "summarized_at": "2026-12-23",
+  "short": "transitions.dev は、UI 向けの CSS transition を集めたサイトのソースで、コピーして使える CSS を配る。npx の CLI と、Claude Code や Cursor などの agent 向けスキルも付く。フロントエンドの動きを足したい人向け。",
+  "what": "UI の動きを付ける CSS transition 集と agent スキル",
+  "can_do": [
+    "カード、modal、dropdown、通知バッジ、成功チェックなど、個別の動きのデモと、貼り付けられる CSS を載せている（README の表は12種、説明文は43種以上）",
+    "CSS は `:root` のカスタムプロパティ、`t-*` の class、`prefers-reduced-motion` への対応を含む形で出力される",
+    "`npx transitions-dev add <名前>` で必要な transition を自分のプロジェクトに追加できる",
+    "`npx skills add` で、agent が transition を適用するスキルを入れられる",
+    "UI が agent に生成されているように見せる演出（skeleton など）のスキルも含む"
+  ],
+  "install": [
+    "`npx transitions-dev add card-resize`",
+    "`npx transitions-dev add --free`",
+    "`npx skills add Jakubantalik/transitions.dev`"
+  ],
+  "how_to_use": "`npx transitions-dev list` で使えるものを見て、`add` で入れる。Pro の transition は `npx transitions-dev login` のブラウザ認証のあとに取れる。サイト（https://transitions.dev/）で動きを見て、コピーボタンから CSS を取る使い方もできる。",
+  "use_cases": [
+    "管理画面の modal や dropdown に、控えめな動きを足すのに使えそう",
+    "コーディング agent に UI を書かせるとき、動きの指定をスキルで揃えるのに使えそう"
+  ],
+  "for_whom": "フロントエンドの見た目や動きを整えたい開発者・デザイナー",
+  "similar": [
+    "Animate.css：CSS animation 集。こちらは UI の状態遷移に絞り、agent スキルも付く",
+    "Framer Motion：React 向けの動きのライブラリ。こちらは CSS のスニペットが中心"
+  ],
+  "tech": "HTML と CSS が中心で、CLI は Node.js（npm パッケージ transitions-dev）。依存は package.json では確認できる範囲では build スクリプトのみ。",
+  "caveats": "ライセンスは独自（NOASSERTION）。個人・商用の利用と改変は自由だが、競合する transition ライブラリとして再配布するのは禁止と README にある。Pro の transition は有料と思われる（README に価格の記載は見つけていない）。インフラ寄りの用途には遠い。",
+  "tags": [
+    "Web",
+    "開発ツール"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:package.json"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README、ファイル構成、package.json を読んだ。cli/ や skills/ の中身、Pro の料金は読んでおらず、Pro の範囲は推測を含む。"
+}

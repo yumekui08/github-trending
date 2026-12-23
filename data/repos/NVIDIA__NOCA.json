@@ -1,0 +1,47 @@
+{
+  "repo": "NVIDIA/NOCA",
+  "summarized_at": "2026-12-23",
+  "short": "NOCA は、AI agent に desktop・browser・terminal を操作させる実験用ツールキット。CLI が VM と sandbox を作り、agent が VM 上のサービス経由で画面を操作する。computer-use agent のセキュリティ制御を研究する人向け。",
+  "what": "computer-use agent を隔離環境で動かす CLI",
+  "can_do": [
+    "CLI（Go 製）が対象の VM（Multipass、または SSH で繋ぐ自分のマシン）と agent 用の sandbox を作り、タスクを開始・監視する",
+    "agent（Python、Pydantic AI 製）が planner・executor・assessor の役割で、画面・ブラウザ・シェルの各ツールを使ってタスクを進める",
+    "計画用と実行用で別のモデルを指定できる（OpenAI 互換のエンドポイント）。モデルの重みは同梱されない",
+    "ツールの承認、入力の要求、記録された操作とイベントログを CLI から確認できる",
+    "MCP server をツールとして繋げる。モデルなしで controller に直接リクエストする Lite mode もある",
+    "複数の VM と sandbox を1つの端末から並列に動かせる（README の例は VM 8台）"
+  ],
+  "install": [
+    "`NOCA_TAG=v0.0.1`",
+    "`curl -fsSL \"https://github.com/NVIDIA/NOCA/releases/download/$NOCA_TAG/install.sh\" | NOCA_INSTALL_VERSION=\"$NOCA_TAG\" sh`",
+    "前提：Docker Engine、cosign、Multipass（VM を作る場合）。NVIDIA OpenShell の gateway も使う（公式 quickstart の手順）。"
+  ],
+  "how_to_use": "公式 quickstart の流れは、Docker などの前提を入れる → 上の installer で `noca` CLI を入れる → gateway を起動 → Ubuntu desktop の VM を用意 → 「画面に何が見えるか説明させる」最初のタスクを実行し、答えと記録された操作を見る、というもの。詳細は docs/cli/README.md と examples/demos/。",
+  "use_cases": [
+    "computer-use agent に与える権限（sandbox の file・network 制限、credential の分離、tool approval）の効き方を検証するのに使えそう",
+    "GUI しかない業務ツールを agent に操作させる実験環境として使えそう",
+    "モデルごとの成功率や失敗例を、記録された操作から比較する評価に使えそう"
+  ],
+  "for_whom": "computer-use agent の安全性や性能を実験・評価したい研究者やエンジニア。Docker と VM を扱える人",
+  "similar": [
+    "OSWorld：computer-use agent の benchmark。NOCA はその実行基盤として使われている（README に結果の記載あり）",
+    "Anthropic の computer use デモ環境：用途は近い。NOCA は sandbox・承認・記録まで含めた実験ツールキット"
+  ],
+  "tech": "CLI は Go（go.mod は Go 1.26.12）、agent は Python（Pydantic AI、container image `ghcr.io/nvidia/noca`）。Docker、cosign、Multipass が要る。sandbox は NVIDIA OpenShell。対象 VM は Ubuntu desktop。ライセンスは Apache-2.0。",
+  "caveats": "README 自身が experimental と書いている。最初のリリース v0.0.1（2026-12-16）で、作られて間もない。モデルの API 利用料が別にかかる。README の benchmark 結果は作者の報告で、再現は確認していない。データセットの一部はアクセス制限あり。",
+  "tags": [
+    "AI エージェント",
+    "インフラ・運用",
+    "セキュリティ"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:go.mod",
+    "release",
+    "hosted_docs/docs/quickstart/index.mdx"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}

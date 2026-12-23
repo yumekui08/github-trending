@@ -1,0 +1,46 @@
+{
+  "repo": "hacksider/Deep-Live-Cam",
+  "summarized_at": "2026-12-23",
+  "short": "Deep-Live-Cam は、1枚の顔画像から、webcam の映像や動画の顔をリアルタイムに入れ替える Python 製のアプリ。deepfake を作れるため、同意と明示が必要と README も述べている。",
+  "what": "顔を入れ替える deepfake 生成アプリ",
+  "can_do": [
+    "webcam の映像の顔を、選んだ1枚の画像の顔にリアルタイムで入れ替える",
+    "保存済みの動画や画像に対して、顔の入れ替えを実行する",
+    "Mouth Mask（元の口を残す）、複数の顔の対応付け（Face Mapping）、forehead の調整などのオプション",
+    "v2.9 のリリースノートでは、AlphaFace、InStyleSwapper、顔の segmentation、async の処理などの追加が書かれている",
+    "README によると、不適切な内容（ヌードなど）を処理しない検査が組み込まれている"
+  ],
+  "install": [
+    "`git clone --depth 1 https://github.com/hacksider/Deep-Live-Cam.git`",
+    "`python -m venv venv`",
+    "`pip install -r requirements.txt`",
+    "前提：Python 3.11〜3.14、pip、git、ffmpeg。モデル（gfpgan-1024.onnx、inswapper_128_fp16.onnx）を別にダウンロードして models フォルダに置く。"
+  ],
+  "how_to_use": "起動すると GUI が開く。顔の画像を選び、使うカメラを選び、Live を押す、というのが README の3ステップ。GPU 向けの実行は README の別の手順（CUDA など）を参照する。",
+  "use_cases": [
+    "許可を得た素材で、配信や映像制作の顔の差し替えを試すのに使えそう",
+    "deepfake の検知や対策を考える際の、生成側の挙動を知る材料になりそう"
+  ],
+  "for_whom": "同意を得た素材で映像表現を作る人、deepfake の検知・対策を調べる人",
+  "similar": [
+    "FaceFusion：顔の入れ替えツール。用途は近い",
+    "roop：初期の顔入れ替えツール。こちらはリアルタイム処理に力を入れていると思われる"
+  ],
+  "tech": "Python（3.11〜3.14）。依存は onnxruntime（macOS の Apple Silicon 向けと GPU 向けで別）、insightface、opencv、PySide6、keras など。GPU がないと CPU で遅くなる（README）。ライセンスは AGPL-3.0。",
+  "caveats": "deepfake は悪用の危険が高い。本人の同意なしに実在の人物の顔を使わない。出力は deepfake と明示することが README で求められている。README には有料の「Ultimate」版（事前ビルド）の宣伝が多く、公式サイトは deeplivecam.net のみとされている。ライセンスは AGPL-3.0 で、ネットワーク越しに提供する場合は注意が要る。",
+  "tags": [
+    "音声・画像・動画",
+    "機械学習",
+    "デスクトップアプリ"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:pyproject.toml",
+    "manifest:requirements.txt",
+    "release"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}
