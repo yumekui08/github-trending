@@ -420,7 +420,8 @@
   "NVIDIA/NOCA": {
     "first_seen": "2026-12-23",
     "seen": [
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
     ]
   },
   "NVIDIA/OpenShell": {
@@ -797,7 +798,8 @@
       "2026-11-16",
       "2026-11-17",
       "2026-11-18",
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
     ]
   },
   "andrewyng/openworker": {
@@ -898,10 +900,17 @@
       "2026-12-14"
     ]
   },
+  "apache/kafka": {
+    "first_seen": "2026-12-24",
+    "seen": [
+      "2026-12-24"
+    ]
+  },
   "appwrite/appwrite": {
     "first_seen": "2026-11-19",
     "seen": [
-      "2026-11-19"
+      "2026-11-19",
+      "2026-12-24"
     ]
   },
   "aquasecurity/trivy": {
@@ -1196,6 +1205,12 @@
       "2026-10-07"
     ]
   },
+  "dmlc/xgboost": {
+    "first_seen": "2026-12-24",
+    "seen": [
+      "2026-12-24"
+    ]
+  },
   "dream-num/univer": {
     "first_seen": "2026-09-30",
     "seen": [
@@ -1218,7 +1233,8 @@
     "seen": [
       "2026-10-02",
       "2026-10-04",
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
     ]
   },
   "earthtojake/text-to-cad": {
@@ -1245,6 +1261,12 @@
       "2026-10-30"
     ]
   },
+  "electron/electron": {
+    "first_seen": "2026-12-24",
+    "seen": [
+      "2026-12-24"
+    ]
+  },
   "elementalsouls/Claude-BugHunter": {
     "first_seen": "2026-11-16",
     "seen": [
@@ -1267,6 +1289,12 @@
       "2026-12-04"
     ]
   },
+  "eslint/eslint": {
+    "first_seen": "2026-12-24",
+    "seen": [
+      "2026-12-24"
+    ]
+  },
   "etcd-io/etcd": {
     "first_seen": "2026-11-07",
     "seen": [
@@ -1277,6 +1305,12 @@
     "first_seen": "2026-12-10",
     "seen": [
       "2026-12-10"
+    ]
+  },
+  "evanw/esbuild": {
+    "first_seen": "2026-12-24",
+    "seen": [
+      "2026-12-24"
     ]
   },
   "expo/skills": {
@@ -1434,6 +1468,18 @@
     "first_seen": "2026-12-09",
     "seen": [
       "2026-12-09"
+    ]
+  },
+  "gohugoio/hugo": {
+    "first_seen": "2026-12-24",
+    "seen": [
+      "2026-12-24"
+    ]
+  },
+  "golang/go": {
+    "first_seen": "2026-12-24",
+    "seen": [
+      "2026-12-24"
     ]
   },
   "google-deepmind/mujoco": {
@@ -1691,13 +1737,20 @@
   "kalil0321/reverse-api-engineer": {
     "first_seen": "2026-12-23",
     "seen": [
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
     ]
   },
   "karpathy/nanochat": {
     "first_seen": "2026-11-03",
     "seen": [
       "2026-11-03"
+    ]
+  },
+  "keycloak/keycloak": {
+    "first_seen": "2026-12-24",
+    "seen": [
+      "2026-12-24"
     ]
   },
   "koala73/worldmonitor": {
@@ -1955,10 +2008,22 @@
       "2026-10-19"
     ]
   },
+  "mlflow/mlflow": {
+    "first_seen": "2026-12-24",
+    "seen": [
+      "2026-12-24"
+    ]
+  },
   "modelcontextprotocol/servers": {
     "first_seen": "2026-10-01",
     "seen": [
       "2026-10-01"
+    ]
+  },
+  "mongodb/mongo": {
+    "first_seen": "2026-12-24",
+    "seen": [
+      "2026-12-24"
     ]
   },
   "morluto/rea": {
@@ -1980,6 +2045,12 @@
     "first_seen": "2026-11-07",
     "seen": [
       "2026-11-07"
+    ]
+  },
+  "mrdoob/three.js": {
+    "first_seen": "2026-12-24",
+    "seen": [
+      "2026-12-24"
     ]
   },
   "msitarzewski/agency-agents": {
@@ -2031,13 +2102,15 @@
   "n8n-io/n8n": {
     "first_seen": "2026-11-19",
     "seen": [
-      "2026-11-19"
+      "2026-11-19",
+      "2026-12-24"
     ]
   },
   "nextlevelbuilder/ui-ux-pro-max-skill": {
     "first_seen": "2026-12-23",
     "seen": [
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
     ]
   },
   "nginx/nginx": {
@@ -2304,6 +2377,12 @@
       "2026-11-19"
     ]
   },
+  "pydantic/pydantic": {
+    "first_seen": "2026-12-24",
+    "seen": [
+      "2026-12-24"
+    ]
+  },
   "pytorch/pytorch": {
     "first_seen": "2026-10-11",
     "seen": [
@@ -2368,7 +2447,8 @@
     "first_seen": "2026-10-29",
     "seen": [
       "2026-10-29",
-      "2026-11-10"
+      "2026-11-10",
+      "2026-12-24"
     ]
   },
   "ruvnet/ruflo": {
@@ -2445,7 +2525,8 @@
   "solidjs/solid": {
     "first_seen": "2026-11-19",
     "seen": [
-      "2026-11-19"
+      "2026-11-19",
+      "2026-12-24"
     ]
   },
   "spotify/portal-ai-plugins": {
@@ -2487,7 +2568,8 @@
     "seen": [
       "2026-11-17",
       "2026-11-18",
-      "2026-11-19"
+      "2026-11-19",
+      "2026-12-24"
     ]
   },
   "symfony/symfony": {
@@ -2704,7 +2786,8 @@
     "first_seen": "2026-10-21",
     "seen": [
       "2026-10-21",
-      "2026-10-22"
+      "2026-10-22",
+      "2026-12-24"
     ]
   },
   "vllm-project/vllm-ascend": {
