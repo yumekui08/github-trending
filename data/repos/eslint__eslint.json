@@ -1,0 +1,42 @@
+{
+  "repo": "eslint/eslint",
+  "summarized_at": "2026-12-24",
+  "short": "eslint は、JavaScript のコードのパターンを検査して問題を報告する linter。ルールはすべてプラグインで、追加もできる。多くのルールで自動修正（autofix）を行える。",
+  "what": "JavaScript の linter",
+  "can_do": [
+    "コードを AST に変えて、ルールに沿って問題を報告する",
+    "ルールを plugin で追加できる",
+    "`--fix` による自動修正（autofix）に対応するルールがある",
+    "設定は `eslint.config.js` で行う",
+    "TypeScript の型定義が付属する（TypeScript 5.3 以上が要る）"
+  ],
+  "install": [
+    "`npm init @eslint/config@latest`",
+    "前提：Node.js `^20.19.0`、`^22.13.0`、`>=24`"
+  ],
+  "how_to_use": "`npm init @eslint/config@latest` で設定を作り、`npx eslint yourfile.js` で検査する。pnpm の場合は `.npmrc` に `auto-install-peers=true` と `node-linker=hoisted` を書く。",
+  "use_cases": [
+    "社内の JavaScript/TypeScript リポジトリの CI に、コード規約チェックを入れる用途に使えそう",
+    "自作ルールで、社内の禁止パターンを検出する用途に使えそう"
+  ],
+  "for_whom": "JavaScript や TypeScript のプロジェクトを持つ人",
+  "similar": [
+    "Biome：linter と formatter を1つにした別の実装。こちらは plugin の拡張性が特徴",
+    "JSHint、JSLint：古い linter。README が自身との違いを述べている"
+  ],
+  "tech": "JavaScript（Node.js 20.19 以上など）。パーサーは Espree。MIT。最新リリースは v10.17.0（2026-12-11）。",
+  "caveats": "設定の形式が版により変わっており（`eslint.config.js` の flat config）、古い版からの移行が要ると思われる。README に資金集めのスポンサー関連の記述が多い。",
+  "tags": [
+    "開発ツール",
+    "CLI"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:package.json",
+    "release"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}

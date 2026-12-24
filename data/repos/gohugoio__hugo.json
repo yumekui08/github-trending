@@ -1,0 +1,45 @@
+{
+  "repo": "gohugoio/hugo",
+  "summarized_at": "2026-12-24",
+  "short": "hugo は、Go 製の static site generator。content から HTML を生成し、開発用の組み込みサーバーも持つ。CSS、画像、JavaScript、Sass、Tailwind CSS の asset 処理も内蔵する。",
+  "what": "Go 製の static site generator",
+  "can_do": [
+    "組み込みの開発サーバーで、変更をすぐ確認できる",
+    "CSS の bundle と minify、Sass、Tailwind CSS の処理",
+    "画像の変換・リサイズ・切り抜き・フィルタ",
+    "TypeScript と JSX の変換と JavaScript の bundle",
+    "Hugo Modules で、content、theme、template などを Git リポジトリ経由で共有する",
+    "deploy edition では S3、Google Cloud Storage、Azure Storage に直接デプロイできる"
+  ],
+  "install": [
+    "`CGO_ENABLED=0 go install github.com/gohugoio/hugo@latest`（Go 1.27.0 以降と Git が要る。ソースからのビルド）",
+    "主な入手方法は prebuilt binary やパッケージマネージャ（https://gohugo.io/installation/）"
+  ],
+  "how_to_use": "インストール後の使い方は README に書かれていない。documentation の quick start を見る（https://gohugo.io/documentation/）。",
+  "use_cases": [
+    "技術ドキュメントや社内の Web サイトを、Markdown から静的に生成する用途に使えそう",
+    "生成した HTML を S3 などに置く運用に使えそう"
+  ],
+  "for_whom": "静的サイトやドキュメントサイトを作る人",
+  "similar": [
+    "Jekyll、Eleventy：同じ static site generator。こちらは Go 製の1バイナリで速さが特徴",
+    "MkDocs：ドキュメント向けに特化"
+  ],
+  "tech": "Go（go.mod）。Docker image のビルド用の Dockerfile あり。Apache-2.0。最新リリースは v0.173.0（2026-12-22）。standard と deploy の2つの edition がある。",
+  "caveats": "最新リリースにはセキュリティ修正が含まれ、信頼できない第三者の theme を使う場合は更新が勧められている（リリースノートより）。質問は issue ではなく forum で行う方針。",
+  "tags": [
+    "Web",
+    "ドキュメント・知識管理",
+    "CLI"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:go.mod",
+    "manifest:Dockerfile",
+    "release"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}

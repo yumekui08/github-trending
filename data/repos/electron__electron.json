@@ -1,0 +1,40 @@
+{
+  "repo": "electron/electron",
+  "summarized_at": "2026-12-24",
+  "short": "electron は、JavaScript、HTML、CSS でクロスプラットフォームのデスクトップアプリを作るフレームワーク。Node.js と Chromium をアプリに同梱する。Visual Studio Code などが使っている。",
+  "what": "Web 技術でデスクトップアプリを作るフレームワーク",
+  "can_do": [
+    "macOS、Windows、Linux 向けのアプリを1つのコードから作る",
+    "Node.js と Chromium を同梱する",
+    "Electron Fiddle で小さな実験を試せる",
+    "`electron` を require して、プログラムからバイナリのパスを得ることもできる（README の項目）"
+  ],
+  "install": [
+    "`npm install electron --save-dev`"
+  ],
+  "how_to_use": "アプリの dev dependency として入れる。ビルド済みバイナリは macOS（Ventura 以降）、Windows 10 以降、Linux（x64、arm64）向けで、使い始めは `docs/tutorial/` や Electron Fiddle で試す。",
+  "use_cases": [
+    "社内向けの小さな GUI ツールを Web 技術で作る用途に使えそう",
+    "Electron 製アプリ（VS Code など）の内部の仕組みを理解する手がかりになる"
+  ],
+  "for_whom": "Web 技術でデスクトップアプリを作りたい人",
+  "similar": [
+    "Tauri：同じ用途。OS の WebView を使うのでバイナリが小さい",
+    "Qt：ネイティブ寄りの GUI フレームワーク"
+  ],
+  "tech": "C++（本体）と JavaScript/TypeScript。MIT。macOS は Ventura 以降、Windows は 10 以降、Linux は x64 と arm64。最新リリースは v45.8.2（2026-12-18）。",
+  "caveats": "Chromium ごと同梱するため、アプリのサイズとメモリ使用が大きくなりやすいと思われる。Chromium の更新に合わせた追従が必要。manifest の package.json は開発用の root で、利用者がこれを入れるわけではない。",
+  "tags": [
+    "デスクトップアプリ",
+    "開発ツール"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:package.json",
+    "release"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}

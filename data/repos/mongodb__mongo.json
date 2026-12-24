@@ -1,0 +1,41 @@
+{
+  "repo": "mongodb/mongo",
+  "summarized_at": "2026-12-24",
+  "short": "mongo は、MongoDB の本体（database server の `mongod` と sharding router の `mongos`）のソース。C++ 製の document database で、ライセンスは SSPL。",
+  "what": "document database の MongoDB 本体",
+  "can_do": [
+    "`mongod`（database server）と `mongos`（sharding router）を提供する",
+    "`mongosh`（shell）、Compass（GUI）と組み合わせて使う",
+    "公式ドライバが多くの言語向けにある",
+    "RPM と Debian パッケージを作る script を含む"
+  ],
+  "install": [
+    "`docker pull mongodb/mongodb-community-server`",
+    "`brew tap mongodb/brew`（homebrew）",
+    "`brew install mongosh`（shell）"
+  ],
+  "how_to_use": "`sudo mkdir -p /data/db` のあと `./mongod` で単一サーバーを起動し、`./mongosh` で localhost に接続する。オプションは `./mongod --help` で見る。",
+  "use_cases": [
+    "アプリのデータ保存先の MongoDB を、検証環境で立てる用途に使えそう",
+    "データベース内部の実装を読む資料になる"
+  ],
+  "for_whom": "MongoDB を運用・開発する人",
+  "similar": [
+    "PostgreSQL（JSONB）：リレーショナルで JSON も扱える。こちらは document 指向",
+    "FerretDB：MongoDB 互換の別実装"
+  ],
+  "tech": "C++ 本体。ビルドの補助に Python と Node.js の定義がある。Docker でも入手できる。",
+  "caveats": "ライセンスは SSPL v1（2018年10月16日以降のリリース）で、OSI の定義するオープンソースではないと思われる。クラウドで提供する場合などの制約は、ライセンスを自分で確認する必要がある。ビルド方法は `docs/building.md` で、手元では読んでいない。",
+  "tags": [
+    "データベース"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:package.json",
+    "manifest:pyproject.toml"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}

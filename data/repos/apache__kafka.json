@@ -1,0 +1,39 @@
+{
+  "repo": "apache/kafka",
+  "summarized_at": "2026-12-24",
+  "short": "kafka は、イベントを永続的なログとして流す分散ストリーミング基盤。Java/Scala 製で、データパイプラインやストリーム処理、システム間のデータ連携に使われる。このリポジトリは本体のソースで、README の中身はビルド・テストの手順が中心。",
+  "what": "分散イベントストリーミング基盤",
+  "can_do": [
+    "broker（`kafka-server-start.sh`）でイベントを保存・配信する",
+    "clients（producer、consumer）、Kafka Streams、Connect などのモジュールを持つ（ファイル構成より）",
+    "Docker image `apache/kafka` で起動できる",
+    "`./gradlew jar` などでソースからビルドできる（Java 17 と 25 でビルド・テスト）"
+  ],
+  "install": [
+    "`docker run -p 9092:9092 apache/kafka:latest`"
+  ],
+  "how_to_use": "Docker で起動するなら `docker run -p 9092:9092 apache/kafka:latest`。ソースから動かす場合は `./bin/kafka-storage.sh random-uuid` で cluster ID を作り、`kafka-storage.sh format --standalone` のあと `./bin/kafka-server-start.sh config/server.properties` を実行する。",
+  "use_cases": [
+    "サービス間の非同期連携やログ・メトリクス集約の基盤として使えそう",
+    "Kafka の内部（RPC のメッセージ定義など）を読んで挙動を理解する資料になる"
+  ],
+  "for_whom": "データ基盤・インフラを運用する人、Kafka の内部を読みたい人",
+  "similar": [
+    "RabbitMQ：メッセージキューが中心。こちらは永続ログと再読み込みが特徴",
+    "Redpanda：Kafka 互換の別実装"
+  ],
+  "tech": "Java と Scala（Scala 2.13 のみ対応）。Gradle でビルド。Java 17 と 25 でビルド・テスト。Apache-2.0。",
+  "caveats": "README はビルドとテストの手順が大半で、使い方の入口は公式の quickstart を見る必要がある。運用では broker のクラスタ構成の理解が要る。",
+  "tags": [
+    "データ処理",
+    "インフラ・運用"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:build.gradle"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README は開発者向けのビルド手順が中心で、使い方は公式の quickstart への案内だけ。quickstart や各モジュールのコードは読んでおらず、機能の一覧は一般的な知識とファイル構成からの推測を含む。"
+}

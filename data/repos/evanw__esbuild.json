@@ -1,0 +1,39 @@
+{
+  "repo": "evanw/esbuild",
+  "summarized_at": "2026-12-24",
+  "short": "esbuild は、Go 製の JavaScript/CSS bundler。TypeScript と JSX を標準で扱い、キャッシュなしで速いことを売りにしている。CLI、JS、Go の API を持つ。",
+  "what": "Go 製の高速な JavaScript bundler",
+  "can_do": [
+    "JavaScript、CSS、TypeScript、JSX の bundle と変換",
+    "ESM と CommonJS の bundle、CSS modules",
+    "tree shaking、minify、source map",
+    "local server、watch mode、plugin"
+  ],
+  "install": [],
+  "how_to_use": "README に install のコマンドはない。https://esbuild.github.io/getting-started/ の手順を見る。",
+  "use_cases": [
+    "フロントエンドのビルドを短くする用途に使えそう",
+    "他のツール（Vite など）が内部で使っているため、挙動の理解に役立つと思われる"
+  ],
+  "for_whom": "JavaScript・TypeScript のビルドを速くしたい人",
+  "similar": [
+    "webpack、Rollup：機能が多い bundler。こちらは速さと単純さが特徴",
+    "swc：同じく高速なコンパイラ（Rust 製）"
+  ],
+  "tech": "Go（go.mod）。MIT。最新リリースは v0.28.2（2026-08-08）。",
+  "caveats": "最終 push は 2026-08-09 で、約4か月更新がない。README の速度比較は作者のグラフで未確認。バージョンが 0.x のままで、版により挙動が変わり得る。",
+  "tags": [
+    "開発ツール",
+    "CLI",
+    "Web"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:go.mod",
+    "release"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README に install の手順や例がなく、公式の docs は読んでいない。機能は README の箇条書きに基づく。"
+}

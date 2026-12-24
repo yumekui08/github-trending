@@ -1,0 +1,42 @@
+{
+  "repo": "pydantic/pydantic",
+  "summarized_at": "2026-12-24",
+  "short": "pydantic は、Python の型ヒントでデータの検証と変換を行うライブラリ。型付きクラスを定義しておけば、辞書などの入力を型に合わせて変換し、合わない場合はエラーにする。",
+  "what": "型ヒントでデータを検証する Python ライブラリ",
+  "can_do": [
+    "`BaseModel` を継承したクラスの型に従って、入力（`'123'` → `123` など）を変換・検証する",
+    "日時、リスト、Optional などの型を扱う",
+    "V1 の API も `pydantic.v1` で同梱し、段階的に移行できる",
+    "conda-forge からも入れられる"
+  ],
+  "install": [
+    "`pip install -U pydantic`",
+    "`conda install pydantic -c conda-forge`"
+  ],
+  "how_to_use": "`BaseModel` を継承したクラスにフィールドを型付きで定義し、`User(**data)` のように辞書を渡してインスタンス化する。型に合わない値は例外になる。",
+  "use_cases": [
+    "API やジョブの入力、設定ファイルのスキーマ検証に使えそう",
+    "YAML・JSON で書いた運用ツールの設定を型付きで読む用途に使えそう",
+    "FastAPI など、すでに pydantic を使うツールの挙動を理解する手がかりになる"
+  ],
+  "for_whom": "Python で外部入力や設定を扱う人。V1 から V2 へ移行する人",
+  "similar": [
+    "marshmallow、attrs + cattrs：用途は近い。こちらは型ヒントを直接使うのが特徴",
+    "dataclasses：標準だが検証・変換は行わない"
+  ],
+  "tech": "Python（pyproject.toml は hatchling でビルド）。MIT。最新リリースは v2.14.4（2026-11-19）。",
+  "caveats": "V1 と V2 は破壊的変更があり、V1 を使っている場合は移行が要る（README の説明）。README には同じ作者の有料の可能性がある観測サービス Logfire の宣伝がある。",
+  "tags": [
+    "ライブラリ・SDK",
+    "開発ツール"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:pyproject.toml",
+    "release"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}

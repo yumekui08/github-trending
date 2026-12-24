@@ -1,0 +1,41 @@
+{
+  "repo": "mrdoob/three.js",
+  "summarized_at": "2026-12-24",
+  "short": "three.js は、ブラウザで 3D 描画を行う JavaScript ライブラリ。WebGL と WebGPU の renderer を持ち、SVG と CSS3D の renderer は addon にある。簡単で軽く、ブラウザを問わないことを目標にしている。",
+  "what": "ブラウザ向けの JavaScript 3D ライブラリ",
+  "can_do": [
+    "scene、camera、mesh を組み立てて 3D を描画する",
+    "WebGL と WebGPU の renderer を持つ",
+    "SVG、CSS3D の renderer が addon にある",
+    "examples、docs、manual が公式サイトにある"
+  ],
+  "install": [
+    "`git clone --depth=1 https://github.com/mrdoob/three.js.git`（履歴を含めると約 2 GB のため）",
+    "npm でも配布されている（badge より）"
+  ],
+  "how_to_use": "`import * as THREE from 'three'` で読み込み、`PerspectiveCamera`、`Scene`、`BoxGeometry`、`WebGLRenderer` で立方体を回す README の例から始める。",
+  "use_cases": [
+    "ネットワークやインフラ構成を 3D で可視化するダッシュボードを作る用途に使えそう",
+    "Web 上の 3D 表現の仕組みを学ぶ"
+  ],
+  "for_whom": "Web で 3D 表現・可視化を作る人",
+  "similar": [
+    "Babylon.js：同じ用途の 3D エンジン。こちらは軽量なライブラリ寄り",
+    "Unity（WebGL 出力）：ゲームエンジン"
+  ],
+  "tech": "JavaScript。MIT。リリースは r188（2026-12-21）という番号体系。",
+  "caveats": "リリースは連番で、版ごとに破壊的変更があり得る（移行は Migration Guide にある）。履歴込みの clone は約 2 GB。",
+  "tags": [
+    "Web",
+    "ライブラリ・SDK"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:package.json",
+    "release"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}

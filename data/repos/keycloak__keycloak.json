@@ -1,0 +1,43 @@
+{
+  "repo": "keycloak/keycloak",
+  "summarized_at": "2026-12-24",
+  "short": "keycloak は、認証・認可を担う Identity and Access Management の OSS。アプリ側でユーザー管理や認証を実装せずに済む。user federation、強い認証、細かい認可などを持つ。Java 製。",
+  "what": "OSS の ID・アクセス管理（IAM）サーバー",
+  "can_do": [
+    "アプリに認証を追加する（ユーザーの保存や認証を Keycloak に任せる）",
+    "user federation（既存のユーザー情報源との連携）",
+    "強い認証（多要素認証など）とユーザー管理",
+    "fine-grained な認可",
+    "Docker image `quay.io/keycloak/keycloak` で起動できる"
+  ],
+  "install": [
+    "`docker run quay.io/keycloak/keycloak start-dev`",
+    "配布物を展開して `bin/kc.sh start-dev`（Windows は `kc.bat`）"
+  ],
+  "how_to_use": "開発用に `start-dev` で起動する。本番向けの設定は https://www.keycloak.org/documentation.html を見る。",
+  "use_cases": [
+    "社内の複数システムの SSO（OIDC、SAML）の基盤として使えそう",
+    "Kubernetes 上のサービスの認証を集約する用途に使えそう"
+  ],
+  "for_whom": "SSO や認証基盤を自前で持ちたいインフラ・アプリのエンジニア",
+  "similar": [
+    "Authentik、Authelia：セルフホストの認証基盤。こちらは機能が広く、実績が多いと思われる",
+    "Auth0、Okta：マネージドの IDaaS。こちらは self-host"
+  ],
+  "tech": "Java（Maven の pom.xml）。Apache-2.0。Docker と Kubernetes Operator に対応していると思われる（README の badge より）。最新リリースは 26.8.4（2026-12-21）。",
+  "caveats": "`start-dev` は開発用で、本番には別の設定が要る。認証基盤は障害やセキュリティ事故の影響が大きく、運用と更新の体制が要ると思われる。",
+  "tags": [
+    "セキュリティ",
+    "セルフホスト",
+    "インフラ・運用"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:pom.xml",
+    "release"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README は概要と起動方法のみで、機能の詳細は documentation で未確認。OIDC や SAML への対応は一般的な知識による推測。"
+}

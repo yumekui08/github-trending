@@ -1,0 +1,33 @@
+{
+  "repo": "golang/go",
+  "summarized_at": "2026-12-24",
+  "short": "go は、Go プログラミング言語の本体のリポジトリ。コンパイラ、標準ライブラリ、ツールを含む。GitHub 上のものは go.googlesource.com の mirror。",
+  "what": "Go 言語のコンパイラと標準ライブラリ",
+  "can_do": [
+    "Go のコンパイラ・ツール・標準ライブラリのソースを含む",
+    "バイナリ配布（go.dev/dl）を提供する",
+    "配布のない OS・アーキテクチャ向けに、ソースからインストールできる"
+  ],
+  "install": [],
+  "how_to_use": "通常はこのリポジトリではなく、https://go.dev/dl/ のバイナリを入れる。手順は https://go.dev/doc/install にある。ソースからは https://go.dev/doc/install/source を参照。",
+  "use_cases": [
+    "標準ライブラリの実装を読んで挙動を確認する用途に使える",
+    "Go 製ツールのビルド環境を整える際の公式の入手元の確認に使える"
+  ],
+  "for_whom": "Go を使う人、言語処理系や標準ライブラリの実装を読みたい人",
+  "similar": [
+    "Rust、Zig：同じくシステム寄りの言語。こちらは GC あり・シンプルさが特徴"
+  ],
+  "tech": "Go（言語自体も Go で書かれていると思われる）。BSD-3-Clause。",
+  "caveats": "canonical の repository は go.googlesource.com で、GitHub は mirror。issue tracker はバグ報告と proposal 専用で、質問は別の場所（wiki に案内）。README に具体的なインストールのコマンドはない。",
+  "tags": [
+    "言語・ランタイム"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README が短く、インストールは外部のページへの案内のみ。コマンドは書かれていないので install は空にした。言語の特徴は一般的な知識による。"
+}

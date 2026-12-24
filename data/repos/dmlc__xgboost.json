@@ -1,0 +1,38 @@
+{
+  "repo": "dmlc/xgboost",
+  "summarized_at": "2026-12-24",
+  "short": "xgboost は、勾配ブースティング木（GBDT）を実装した ML ライブラリ。C++ で書かれ、Python、R、Java、Scala などから使える。単一マシンから Kubernetes、Spark、Dask などの分散環境まで同じコードで動かせるとしている。",
+  "what": "勾配ブースティング木の ML ライブラリ",
+  "can_do": [
+    "勾配ブースティング（GBDT/GBM）で分類・回帰の学習と推論を行う",
+    "Python、R、Java、Scala、C など複数言語から使える",
+    "Kubernetes、Hadoop、SGE、Dask、Spark、PySpark などの分散環境で動く（README の説明）",
+    "PyPI、conda、CRAN で配布される"
+  ],
+  "install": [],
+  "how_to_use": "README にインストールのコマンドはない（badge で PyPI、conda-forge、CRAN の配布が示されている）。使い方は https://xgboost.readthedocs.io/ の documentation と、`demo/` を見る。",
+  "use_cases": [
+    "表形式データの分類・回帰（障害予測、需要予測など）のベースラインとして使えそう",
+    "運用ログやメトリクスの特徴量から異常を分類する実験に使えそう"
+  ],
+  "for_whom": "表形式データの機械学習をする人、データサイエンティスト、MLOps のエンジニア",
+  "similar": [
+    "LightGBM、CatBoost：同じ勾配ブースティングのライブラリ。用途は近い",
+    "scikit-learn の GradientBoosting：小規模向け。こちらは分散と速度が特徴"
+  ],
+  "tech": "C++（CMake でビルド）。Python、R、Java、Scala 向けの binding。GPU と分散環境に対応するとされる。Apache-2.0。最新リリースは 3.5.0（2026-12-21）。",
+  "caveats": "README は概要・参照文献・スポンサー情報が中心で、使い方の例がない。GPU や分散の対応状況は documentation で確認が要る。",
+  "tags": [
+    "機械学習",
+    "ライブラリ・SDK"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:CMakeLists.txt",
+    "release"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README にインストール手順と使い方の例がなく、documentation や demo は読んでいない。API の使い方と GPU の対応は未確認。"
+}

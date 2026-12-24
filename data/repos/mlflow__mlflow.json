@@ -1,0 +1,44 @@
+{
+  "repo": "mlflow/mlflow",
+  "summarized_at": "2026-12-24",
+  "short": "mlflow は、LLM アプリや agent の trace 記録・評価・prompt 管理と、従来の ML モデルの実験管理をまとめて扱う Python 製のプラットフォーム。self-host でき、OpenTelemetry に対応する。",
+  "what": "LLM・agent・ML モデルの観測と実験管理のプラットフォーム",
+  "can_do": [
+    "LLM アプリや agent の実行を trace として記録し、UI で確認する（OpenAI などの `autolog` あり）",
+    "評価（evaluation）の実行と、本番での品質・コストの監視",
+    "prompt の管理と最適化、AI Gateway によるモデルへのアクセス管理",
+    "ML モデルの実験・モデルのバージョン管理（MLOps）",
+    "Docker、Kubernetes、各クラウドへの self-host"
+  ],
+  "install": [
+    "`uvx mlflow server`",
+    "最短の導入として `curl -LsSf https://mlflow.org/wizard/setup.sh | sh`（coding agent を使って tracing を組み込む wizard）"
+  ],
+  "how_to_use": "`uvx mlflow server` で起動し、アプリ側で `mlflow.set_tracking_uri(\"http://localhost:5000\")` と `mlflow.openai.autolog()` を呼ぶ。LLM を呼ぶと `http://localhost:5000` の UI に trace が出る。",
+  "use_cases": [
+    "社内の LLM アプリの呼び出し履歴・コスト・遅延を集める observability 基盤として使えそう",
+    "ML の実験とモデルの管理を self-host で一本化する用途に使えそう",
+    "AI Gateway で社内の LLM への接続先と利用量を一元管理する検討に使えそう"
+  ],
+  "for_whom": "LLM アプリや ML モデルを本番運用する人、MLOps・プラットフォームを担当するエンジニア",
+  "similar": [
+    "Langfuse、LangSmith：LLM の trace と評価が中心。こちらは従来の ML 実験管理も同じ製品に入っている",
+    "Weights & Biases：実験管理の定番。こちらは OSS で self-host できる"
+  ],
+  "tech": "Python（TypeScript/JavaScript、Java 向けも README に記載）。Apache-2.0。Docker、Kubernetes、各クラウドで self-host できる。",
+  "caveats": "機能が広く（tracing、評価、prompt、Gateway、モデル管理）、全体を導入すると運用の面倒が増えると思われる。最近の release の機能（issue detection など）には experimental のものがあり、self-host では SQL、background job、モデルの設定が要る。README の「月間 60M ダウンロード」は作者の記述で未確認。",
+  "tags": [
+    "監視・可観測性",
+    "LLM",
+    "機械学習"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:pyproject.toml",
+    "release"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}
