@@ -1,0 +1,46 @@
+{
+  "repo": "pydantic/monty",
+  "summarized_at": "2026-12-25",
+  "short": "Monty は、AI が書いた Python コードを安全に実行するための、Rust 製の Python sandbox。コンテナを使わず、ファイル、環境変数、ネットワークをそもそも存在させない作りで、pool からの起動は 1ms 未満と README は書いている。",
+  "what": "AI 生成コード向けの Rust 製 Python sandbox",
+  "can_do": [
+    "LLM が書いた Python のコードを、sandbox の中で実行する",
+    "sandbox の中からホストに届くのは、渡した関数（external_lookup）と mount だけ。ファイル、環境変数、ネットワークは見えない",
+    "リソース制限や snapshot などの機能がある（ドキュメントの項目名による）",
+    "Python、JavaScript / TypeScript、Rust から使える。コミュニティによる Go、Dart の binding もある",
+    "Pydantic AI の Code Mode の実行基盤として使われる"
+  ],
+  "install": [
+    "`uv add pydantic-monty`",
+    "`npm install @pydantic/monty`",
+    "`cargo add monty`"
+  ],
+  "how_to_use": "README の例のように、`Monty()` の pool から session を借りて、`session.feed_run(code, inputs=..., external_lookup=...)` でコードを実行する。sandbox が使える関数は `external_lookup` で渡したものだけ。",
+  "use_cases": [
+    "LLM にデータ加工や計算のコードを書かせて、コンテナを立てずに実行する用途に使えそう",
+    "agent に渡すツールを、Python の関数としてまとめて安全に呼ばせる設計の参考になりそう",
+    "社内の agent 基盤で、コード実行の遅延と運用コストを下げる検討の材料になりそう"
+  ],
+  "for_whom": "LLM が生成したコードを自前で実行する agent を作る人",
+  "similar": [
+    "Docker などのコンテナ sandbox：隔離は強いが、起動に時間がかかる。こちらは軽いが、動かせる Python の範囲が限られる",
+    "Pyodide、WASI：Wasm 系の sandbox。比較表が公式ドキュメントにある"
+  ],
+  "tech": "Rust 製で、Python（pydantic-monty）と npm、crates.io のパッケージがある。README によると、対応する Python は 3.15 の一部（subset）。実行環境は特別な依存なし（pip などで入る）と思われる。",
+  "caveats": "Python の一部しか動かない（limitations のページがある）。「1ms 未満」「約 20ms」などの数値は作者の主張で、確認していない。同じ sandbox を Pydantic Logfire のホスト型サービス（Agent Sandboxes）でも提供しており、README に宣伝がある。サンドボックスの安全性は README の記述による。ライセンスは MIT。",
+  "tags": [
+    "セキュリティ",
+    "言語・ランタイム",
+    "AI エージェント"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:pyproject.toml",
+    "manifest:Cargo.toml",
+    "release"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README、meta、manifests、release を読んだ。公式ドキュメントとソースは読んでおらず、動作する Python の範囲や安全性は README の記述による。"
+}

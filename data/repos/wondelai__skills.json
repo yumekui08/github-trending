@@ -1,0 +1,42 @@
+{
+  "repo": "wondelai/skills",
+  "summarized_at": "2026-12-25",
+  "short": "skills は、有名なビジネス書や技術書（Clean Code、DDIA、Refactoring UI など）の手法を agent skill にした67個の集まり。Claude Code、Codex、Gemini CLI、Cursor などで使える。複数の skill を順に回す guided project（metaskill）も含む。",
+  "what": "ビジネス書・技術書の手法をまとめた agent skill 集",
+  "can_do": [
+    "書籍や style guide に基づく52個の framework skill（Clean Code、DDIA、Clean Architecture、Refactoring UI、Lean Startup など）",
+    "複数の skill を段階的に回す15個の metaskill。うち14個は、事業やサイト、アプリの作成・改善、技術的負債の解消、アーキテクチャ設計などを、質問しながら進める guided project",
+    "hillclimb：agent が作った文書や成果物を関連する framework で0〜10点に採点し、改善を繰り返す",
+    "guided project の状態はプロジェクトの `docs/` に保存され、セッションをまたいで続けられる"
+  ],
+  "install": [
+    "`/plugin marketplace add wondelai/skills`",
+    "`/plugin install code-craftsmanship@wondelai-skills`",
+    "`npx skills add wondelai/skills --all --global`"
+  ],
+  "how_to_use": "Claude Code では marketplace を追加し、コレクション（code-craftsmanship、systems-architecture など）を選んで install する。`npx skills add wondelai/skills/clean-code --global` のように、skill を個別に入れることもできる。Codex、Gemini CLI（`gemini extensions install https://github.com/wondelai/skills`）などの手順は README にある。",
+  "use_cases": [
+    "コードレビューや設計相談で、agent に Clean Architecture や DDIA の観点を使わせる用途に使えそう",
+    "技術的負債の整理やアーキテクチャの見直しを、guided project の形で進める用途に使えそう",
+    "システム設計系の skill（DDIA、System Design、Release It!）を、設計レビューの観点出しに使えそう"
+  ],
+  "for_whom": "coding agent に、特定の書籍の考え方に沿った設計・レビュー・企画をさせたい人",
+  "similar": [
+    "anthropics/skills：公式の skill サンプル集。こちらは書籍の手法に特化している"
+  ],
+  "tech": "中身は Markdown の SKILL.md と references が中心で、実行コードは少ないと思われる。Claude Code、Codex、Gemini CLI、Cursor、Grok Build などの plugin 形式に対応。",
+  "caveats": "書籍の内容を skill にまとめたもので、原著そのものではない。内容の正確さは未確認。マーケティングや営業の skill が多く、インフラ運用向けは少ない。README が長く、多数の AI ツールの宣伝文句が並ぶ。公開直後に頻繁にリリースされている（v1.11.0 が今日付）。ライセンスは MIT。",
+  "tags": [
+    "AI エージェント",
+    "開発ツール",
+    "ドキュメント・知識管理"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "release"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README、meta、リリースノート、ファイル構成を読んだ。個々の SKILL.md の中身は読んでおらず、各 skill の質は未確認。"
+}

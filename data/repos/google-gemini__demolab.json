@@ -1,0 +1,41 @@
+{
+  "repo": "google-gemini/demolab",
+  "summarized_at": "2026-12-25",
+  "short": "demolab は、Gemini チームが作った agent skill 4種（deep-research、フロントエンドデザイン、parallax サイト、研究用の図表）を集めたリポジトリ。Claude Code、Cursor、Codex などのプラグインとして入れられる。",
+  "what": "Gemini チーム製の agent skill 集",
+  "can_do": [
+    "deep-research：parallel な subagent で調査し、一次情報を確認して引用付きの報告書にまとめる",
+    "gemini-frontend-design：Web サイトや Web アプリの配色、タイポグラフィ、レイアウト、モーションなどの方針を agent に与える",
+    "nano-banana-parallax：Nano Banana 3 の透過画像と Node.js + sharp で、スクロール連動の 2.5D parallax サイトを作る",
+    "research-visuals：検証済みの内容から HTML/SVG でグラフや図解を作る（deep-research の補助）"
+  ],
+  "install": [
+    "`npx skills add google-gemini/demolab --skill deep-research`",
+    "`/plugin marketplace add google-gemini/demolab`",
+    "`/plugin install demolab@demolab`"
+  ],
+  "how_to_use": "上のコマンドで skill を入れ、coding agent に調査や Web デザインの作業を頼むと、必要な場面で skill が読まれる。Cursor、Codex、Antigravity 向けの入れ方も README にある。",
+  "use_cases": [
+    "調査系の作業を subagent に分けて回す設計の参考になりそう",
+    "社内ツールや社内向けページの見た目を agent に整えさせるときの指示の下敷きになりそう",
+    "自分の skill を作るときの構成例として読めそう"
+  ],
+  "for_whom": "Claude Code や Cursor などの coding agent を使い、調査やフロントエンドの作業を任せたい人",
+  "similar": [
+    "anthropics/skills：同じ Agent Skills の形式の公式サンプル集。こちらは Gemini 向けに調整されている"
+  ],
+  "tech": "skill は Markdown が中心で、リポジトリの言語は JavaScript。nano-banana-parallax は Node.js と sharp、Playwright を使うと README にある。Gemini 4 / Nano Banana 3 のモデルを前提にしていると思われる。",
+  "caveats": "README に「公式にサポートされた Google 製品ではない」とある。評価結果（90%、67% など）は作者による自己評価で、確認していない。skill の中身（skills/ 以下）は読んでおらず、README の説明に基づく。作られて約2か月。ライセンスは Apache-2.0。",
+  "tags": [
+    "AI エージェント",
+    "開発ツール",
+    "自動化・ワークフロー"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README とファイル構成を読んだ。skills/ 以下の中身は読んでおらず、各 skill の実際の動きは README の説明による。"
+}

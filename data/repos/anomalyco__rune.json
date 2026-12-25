@@ -1,0 +1,42 @@
+{
+  "repo": "anomalyco/rune",
+  "summarized_at": "2026-12-25",
+  "short": "rune は、macOS、Windows、Linux、iOS、Android、Web で動く、GPU 描画の Rust 製 UI framework。独自の renderer、text、layout を持つ。headless で動かして PNG 出力や要素ツリーの取得ができ、coding agent が自分で確認しながら作る使い方を想定している。",
+  "what": "GPU 描画の Rust 製クロスプラットフォーム UI framework",
+  "can_do": [
+    "Rust のコードで UI を書き、デスクトップ、モバイル、Web に出す（独自の renderer、text、layout、アニメーション付き）",
+    "アプリを headless で動かし、PNG への描画、要素ツリーのダンプ、スクリプトによる入力操作ができる",
+    "CLI（`rune new` / `rune dev` / `rune bundle` / `rune check` / `rune doctor`）で、雛形の作成、hot reload の開発、署名付きデスクトップパッケージの作成をする",
+    "UI コンポーネント集（rune-kit）と、React や Electron からの移行ガイドがある"
+  ],
+  "install": [
+    "`cargo install --git https://github.com/anomalyco/rune --rev <dev rev> rune-cli`",
+    "`rune new my-app`",
+    "`rune dev`"
+  ],
+  "how_to_use": "`rune new my-app` で雛形を作り、`rune dev` で開発する。ライブラリとして使うときは Cargo.toml に git 依存を書き、`dev` ブランチの rev を固定する（`dev` は書き換えないとある）。最初の例は `examples/hello`。",
+  "use_cases": [
+    "Rust で、Electron を使わない軽いデスクトップのツールを作る選択肢として検討できそう",
+    "agent に UI を作らせ、headless の PNG とツリーで結果を確認させる開発の流れの参考になりそう"
+  ],
+  "for_whom": "Rust でネイティブ UI のアプリを作りたい人、agent に UI の実装を任せたい人",
+  "similar": [
+    "egui、iced、Slint：Rust の UI framework。こちらは agent の headless 検証を前面に出している",
+    "Flutter：独自 renderer で複数 OS に出す点が近い"
+  ],
+  "tech": "Rust（edition 2024 相当の resolver 3 の workspace）。多数の自前 crate（画像、フォント、HTTP、JSON など）を持ち、vendored crate はないと README にある。Windows の GNU toolchain では MinGW-w64 の binutils が別に要る。",
+  "caveats": "README に pre-release とある。作られて約2か月で、リポジトリは大きい（約 320MB）。pull request は受け付けず、issue だけ（agent に開かせる運用）。安定版のリリースはなく、`dev` の rev を固定して使う。crates.io には開発スナップショットだけ。README の機能と対応 OS は作者の記述で、動作は確認していない。ライセンスは MIT。",
+  "tags": [
+    "ライブラリ・SDK",
+    "デスクトップアプリ",
+    "モバイル"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:Cargo.toml"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README、meta、ルートの Cargo.toml を読んだ。examples や crates の中身は読んでおらず、API の使い勝手や完成度は未確認。"
+}

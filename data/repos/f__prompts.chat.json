@@ -1,0 +1,42 @@
+{
+  "repo": "f/prompts.chat",
+  "summarized_at": "2026-12-25",
+  "short": "prompts.chat は、AI チャット向けのプロンプトを共有・検索・収集する Web サービスのソースで、旧 Awesome ChatGPT Prompts。Next.js 製で、自組織向けにセルフホストもできる。",
+  "what": "プロンプト共有サービスのセルフホスト版 Web アプリ",
+  "can_do": [
+    "コミュニティが投稿したプロンプトを検索、閲覧、収集する（prompts.chat で公開、CSV や Hugging Face のデータセットでも配布）",
+    "自組織向けに、ブランド、テーマ、認証（GitHub / Google / Azure AD）を設定した非公開のプロンプトライブラリを立てる",
+    "MCP サーバー、CLI（`npx prompts.chat`）、Claude Code プラグインとして、プロンプトを AI ツールから使う",
+    "bot と bot のチームを共有する機能と、プロンプトエンジニアリングの対話型の本（Interactive Book）を持つ"
+  ],
+  "install": [
+    "`npx prompts.chat new my-prompt-library`",
+    "`git clone https://github.com/f/prompts.chat.git`",
+    "`npm install && npm run setup`"
+  ],
+  "how_to_use": "セルフホストは、`npx prompts.chat new` で作った後か clone した後に `npm run setup` を実行し、ブランドや認証などを対話形式で設定する。データベースは PostgreSQL を推奨。Docker の手順は DOCKER.md、詳細は SELF-HOSTING.md にある。",
+  "use_cases": [
+    "社内で使うプロンプトを共有する非公開のライブラリとして立てられそう",
+    "prompts.chat の MCP サーバーや CLI を、手元の AI ツールにプロンプトを取り込む手段に使えそう",
+    "プロンプト集としては、CSV のデータを参考資料に使えそう"
+  ],
+  "for_whom": "チームで LLM のプロンプトを共有したい人、プロンプトの事例を探している人",
+  "similar": [
+    "Awesome ChatGPT Prompts：このリポジトリの旧名。Markdown のリスト形式だった"
+  ],
+  "tech": "Next.js（TypeScript）、Prisma、PostgreSQL。MDX で書いた本の内容とプロンプトを持ち、メッセージは多言語（ja を含む）。Docker で動かせる。",
+  "caveats": "README にスター数や著名人の言及などの宣伝が多く、スポンサー表示もある。リポジトリは約 1GB と大きい。ライセンスはコードが MIT、プロンプトの内容が CC0 のデュアルライセンスで、GitHub 上は NOASSERTION と表示される。README の「世界最大」などの記述は作者の主張。",
+  "tags": [
+    "LLM",
+    "Web",
+    "セルフホスト"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:package.json"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}

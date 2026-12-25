@@ -1,0 +1,34 @@
+{
+  "repo": "x119/OpenIHU",
+  "summarized_at": "2026-12-25",
+  "short": "OpenIHU は、Volvo の SPA / CMA プラットフォーム車のインフォテインメント（Sensus）向けに、アプリや改造の手順を作るコミュニティのリポジトリ。SDK と、CarPlay を全画面にするためのガイドとパッチスクリプトがある。",
+  "what": "Volvo の Sensus 向けアプリ開発 SDK と改造ガイド",
+  "can_do": [
+    "sdk/：Sensus 向けアプリを作る toolchain、ライブラリ、サンプルアプリ（v0.1。エミュレーターでは動くが、実車では未確認）",
+    "docs/carplay-fullscreen/：縦型の中央ディスプレイ（748×840）で CarPlay を全画面にする手順と、手元のファイルに当てるパッチスクリプト",
+    "コミュニティの実績として、全画面の CarPlay / Android Auto と、運転席前のディスプレイ（DIM）への地図表示が挙がっている"
+  ],
+  "install": [],
+  "how_to_use": "README に実行コマンドはなく、`sdk/README.md` と `docs/carplay-fullscreen/` の手順に従う作りと思われる。パッチは、自分の車から取り出したファイルに対して実行する。",
+  "use_cases": [
+    "Volvo（SPA / CMA 世代）に乗っていれば、CarPlay の全画面化を試す手順の参考になりそう",
+    "車載機器の組み込み開発やリバースエンジニアリングの事例として読めそう"
+  ],
+  "for_whom": "対象の Volvo に乗っていて、車載システムの改造に自己責任で取り組める人。車載の開発やリバースエンジニアリングに興味がある人",
+  "similar": [
+    "sensus-sdk（sls13n）：この SDK の土台になっているプロジェクトと README にある"
+  ],
+  "tech": "言語は Python と README に出る C 系の toolchain（sdk/ に Makefile、crt、runtime、emu がある）。対象は Volvo の SPA / CMA 車の Sensus。詳細な依存は未確認。",
+  "caveats": "車載システムの改造で、README も「自己責任」「状態によってはディーラーでの復旧が要る」と警告している。元のファイルを必ず残しておく必要がある。sdk のサンプルは実車未確認。CarPlay のパッチは、標準の Android Auto と組み合わせた場合が未確認。ライセンスはリポジトリ直下になく（sdk/ には LICENSE がある）、GitHub 上は不明。Volvo とは無関係の非公式プロジェクト。",
+  "tags": [
+    "開発ツール",
+    "その他"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README とファイル構成だけを読んだ。sdk/ と docs/ の中身は読んでおらず、使い方と toolchain の詳細は推測を含む。"
+}

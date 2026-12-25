@@ -1,0 +1,43 @@
+{
+  "repo": "anthropics/sandbox-runtime",
+  "summarized_at": "2026-12-25",
+  "short": "sandbox-runtime（srt）は、任意のプロセスにファイルシステムとネットワークの制限をかける CLI / ライブラリ。コンテナなしで OS の機能（macOS の sandbox-exec、Linux の bubblewrap）を使う。Claude Code 向けに作られた research preview。",
+  "what": "コンテナなしでプロセスを制限する sandbox の CLI",
+  "can_do": [
+    "ネットワークを domain の allowlist / denylist で制限する（HTTP/HTTPS と他の TCP は、ホスト側の proxy 経由に集約）",
+    "ファイルの読み書きを制限する（読みは既定で許可して deny、書きは既定で拒否して allow）",
+    "Unix socket へのアクセスを制限する",
+    "macOS では sandbox の違反ログを監視できる",
+    "CLI（`srt`）としても、ライブラリとしても使える。MCP サーバーや bash コマンドを包む使い方が README にある"
+  ],
+  "install": [
+    "`npm install -g @anthropic-ai/sandbox-runtime`"
+  ],
+  "how_to_use": "`srt \"curl example.com\"` のように、コマンドを `srt` に渡して動かす。制限は `~/.srt-settings.json` に、`filesystem`（denyRead / allowWrite / denyWrite）と `network`（allowedDomains / deniedDomains）で書く。MCP サーバーは `.mcp.json` の command を `srt` にして、元のコマンドを args に移す。",
+  "use_cases": [
+    "信頼できない MCP サーバーや agent が実行するコマンドに、書き込み先と通信先の制限をかける用途に使えそう",
+    "CI やビルドスクリプトで、外に出られる通信先を絞る実験に使えそう",
+    "コンテナを使わずに通信先を制限する仕組み（bubblewrap と proxy の組み合わせ）の参考になりそう"
+  ],
+  "for_whom": "AI agent や MCP サーバーを安全に動かしたい人、プロセス単位の軽い sandbox を探している人",
+  "similar": [
+    "bubblewrap（bwrap）：Linux 側の土台。こちらは設定ファイルと proxy による通信先の制限までまとめて扱う",
+    "Docker / コンテナ：隔離の手段としては重いが強い。こちらはコンテナ不要で、OS の機能に頼る"
+  ],
+  "tech": "TypeScript（Node.js）、Rust のツールチェーン設定あり。macOS は sandbox-exec、Linux は bubblewrap と network namespace の除去、Windows は専用ユーザーと Windows Filtering Platform を使う。Linux では bubblewrap が別に要ると思われる。",
+  "caveats": "README に「Beta Research Preview」とあり、API や設定形式が変わりうる。バージョンは 0.0.84。Windows 版には、WFP の制限が及ばない場合がある旨の Known limitations がある（README が参照）。macOS の sandbox-exec は Apple が非推奨にしているものと思われる。ライセンスは Apache-2.0。",
+  "tags": [
+    "セキュリティ",
+    "AI エージェント",
+    "CLI"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:package.json",
+    "release"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}
