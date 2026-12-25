@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-25",
+  "period": "weekly",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "stars": 12319,
+      "stars_period": 9476
+    },
+    {
+      "rank": 2,
+      "repo": "deepseek-ai/3FS",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "language": "C++",
+      "stars": 12696,
+      "stars_period": 2094
+    },
+    {
+      "rank": 3,
+      "repo": "fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "stars": 14172,
+      "stars_period": 3757
+    },
+    {
+      "rank": 4,
+      "repo": "shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "stars": 75676,
+      "stars_period": 3798
+    },
+    {
+      "rank": 5,
+      "repo": "kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars": 9993,
+      "stars_period": 3416
+    },
+    {
+      "rank": 6,
+      "repo": "google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "language": "Python",
+      "stars": 8055,
+      "stars_period": 2406
+    },
+    {
+      "rank": 7,
+      "repo": "openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stars": 13074,
+      "stars_period": 2416
+    },
+    {
+      "rank": 8,
+      "repo": "Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "language": "Rust",
+      "stars": 36123,
+      "stars_period": 11887
+    },
+    {
+      "rank": 9,
+      "repo": "HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "language": "Python",
+      "stars": 43425,
+      "stars_period": 3183
+    },
+    {
+      "rank": 10,
+      "repo": "sickn33/agentic-awesome-skills",
+      "description": "3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "language": "Python",
+      "stars": 54916,
+      "stars_period": 3231
+    },
+    {
+      "rank": 11,
+      "repo": "0x4m4/hexstrike-ai",
+      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "language": "Python",
+      "stars": 16720,
+      "stars_period": 2115
+    },
+    {
+      "rank": 12,
+      "repo": "anomalyco/rune",
+      "description": "Rune: Native UI framework",
+      "language": "Rust",
+      "stars": 14469,
+      "stars_period": 3444
+    },
+    {
+      "rank": 13,
+      "repo": "commaai/openpilot",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "language": "Python",
+      "stars": 66751,
+      "stars_period": 1845
+    },
+    {
+      "rank": 14,
+      "repo": "immich-app/immich",
+      "description": "High performance self-hosted photo and video management solution.",
+      "language": "TypeScript",
+      "stars": 123890,
+      "stars_period": 2210
+    },
+    {
+      "rank": 15,
+      "repo": "NVIDIA/garak",
+      "description": "the LLM vulnerability scanner",
+      "language": "Python",
+      "stars": 13017,
+      "stars_period": 2487
+    }
+  ]
+}
