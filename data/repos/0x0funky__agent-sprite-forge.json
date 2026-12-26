@@ -1,0 +1,42 @@
+{
+  "repo": "0x0funky/agent-sprite-forge",
+  "summarized_at": "2026-12-26",
+  "short": "agent-sprite-forge は、Claude Code や Codex などの agent に 2D ゲーム素材を作らせる skill 集。1 枚のキャラ画像から動作ごとのスプライトシートを作り、Godot などに出力する。マップや、ブラウザで遊べるゲームも作れる。",
+  "what": "agent に 2D ゲーム素材を作らせる skill 集",
+  "can_do": [
+    "承認した 1 枚の画像から、idle・walk・attack などの動作ごとに image-to-video で作り、キー抜き・位置合わせ・ループ化してスプライトシートにする",
+    "Python の決定的なツールで品質検査・背景除去・タイミング調整・Godot、Aseprite、Web ゲーム向けの出力",
+    "ピクセルアート風の仕上げ（Hibit スタイルなど）と、参照画像に合わせた 1x スプライト",
+    "2D マップと、1 つの HTML で動くボス戦・横スクロール・俯瞰マップのゲーム生成",
+    "画像生成には Codex CLI の image_gen や Grok の image-to-video など、手元の経路を使う"
+  ],
+  "install": [
+    "`claude plugin marketplace add 0x0funky/agent-sprite-forge --sparse .claude-plugin skills`",
+    "`claude plugin install agent-sprite-forge@agent-sprite-forge`",
+    "`python -m pip install \"numpy>=1.26\" \"Pillow>=10.1\" \"scipy>=1.11\"`"
+  ],
+  "how_to_use": "Claude Code にプラグインとして入れたあと、agent に「こういうキャラのスプライトを作って」と頼む。Codex は repo を clone して使う。画像・動画の生成には、対応する画像生成の経路（Codex や Grok の CLI など）が別に要る。",
+  "use_cases": [
+    "個人のゲーム試作で、キャラの動作セットを短時間で作る用途に使えそう",
+    "ゲームジャム前のプロトタイプ素材の生成に使えそう"
+  ],
+  "for_whom": "2D ゲームを作っていて、素材づくりを agent に任せたい個人開発者",
+  "similar": [
+    "Aseprite：手で描くピクセルアートの定番。こちらは agent が生成し、出力を Aseprite 形式にもできる"
+  ],
+  "tech": "Python（numpy、Pillow、scipy）。Claude Code プラグインと Codex・Grok・Antigravity 用の skill。出力は Godot、Aseprite、Web ゲーム向け。",
+  "caveats": "画像・動画の生成は外部のモデルや CLI に依存し、その利用料や制限は材料からは分からない。README の品質の数値は作者自身の測定。README に、ブラウザ版の需要調査やカスタム対応の案内がある。MIT。",
+  "tags": [
+    "AI エージェント",
+    "ゲーム",
+    "音声・画像・動画"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "release"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README（冒頭と Quickstart）とリリースノートを読んだが、skills/ 内の手順と shared/ のコードは読んでいない。"
+}

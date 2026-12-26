@@ -1,0 +1,40 @@
+{
+  "repo": "Gamer92000/echo-dot-assist",
+  "summarized_at": "2026-12-26",
+  "short": "echo-dot-assist は、古い Amazon Echo を Alexa なしの Home Assistant 用 voice satellite にする C 製のデーモン（hassmic）一式。Amazon のマイク処理とウェイクワード検出は残し、Amazon のクラウドとは通信させない。",
+  "what": "Echo を Home Assistant の音声端末に変えるファームウェア",
+  "can_do": [
+    "Echo Dot 2/3、Echo 2、Echo Show 各種などを ESPHome または Wyoming の端末として Home Assistant に見せる",
+    "Home Assistant Assist で音声操作する（ウェイクワードは Alexa 等のままか、microWakeWord/openWakeWord のモデル）",
+    "Music Assistant（Sendspin）でのマルチルーム再生、Bluetooth スピーカー・プロキシ",
+    "複数 Echo のうち最も近い 1 台だけが応答する調停（クラウド不要）",
+    "設定ページ（ポート 28931）や Home Assistant のエンティティから設定・ライトリングの設計"
+  ],
+  "install": [
+    "`scripts/setup.sh`"
+  ],
+  "how_to_use": "Linux PC に Echo を USB 接続して `scripts/setup.sh` を実行し、案内に従う。ブートローダーのアンロックだけは XDA スレッドの手順で手動。完了すると Home Assistant が Echo を自動検出するので、追加して Assist pipeline を選ぶ。",
+  "use_cases": [
+    "使っていない Echo を、クラウドに出さない家庭内の音声操作端末として再利用できそう",
+    "Home Assistant の Assist を部屋ごとに置く際の安価なハードウェアになりそう"
+  ],
+  "for_whom": "Home Assistant を運用していて、手元の Echo をローカル音声端末にしたい人",
+  "similar": [
+    "ESP32 系の Home Assistant voice satellite（Voice PE など）：用途は同じ。こちらは既存の Echo を流用する"
+  ],
+  "tech": "C（デーモン）、シェルスクリプト。Linux PC（実機、WSL や VM は不可）で adb、fastboot、python3 など。Home Assistant 2026.8 以上が必要。",
+  "caveats": "README 冒頭に、AI が書いたコードで未監査、自己責任、との警告がある。インストールはブートローダーのアンロックとシステム領域の書き込みを伴い、Echo が文鎮化するおそれがある。機種ごとに特定のファームウェアが必要。一部の機種は手動インストールのみ・未検証。アンロックの手法は別の作者（R0rt1z2）の成果に依存。MIT。",
+  "tags": [
+    "セルフホスト",
+    "音声・画像・動画",
+    "ネットワーク"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "release"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}

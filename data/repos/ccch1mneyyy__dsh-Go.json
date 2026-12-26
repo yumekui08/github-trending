@@ -1,0 +1,41 @@
+{
+  "repo": "ccch1mneyyy/dsh-Go",
+  "summarized_at": "2026-12-26",
+  "short": "dsh-Go は、DeepSeek Harness（コーディング agent）を Android・iOS・HarmonyOS のスマホから使うための非公式モバイルクライアント。端末内で agent を動かすことも、SSH 等で PC やサーバーを遠隔操作することもできる。",
+  "what": "DeepSeek Harness のモバイルクライアント（Flutter 製）",
+  "can_do": [
+    "スマホ内のローカルエンジン（Android は Ubuntu 環境）で agent を動かす",
+    "SSH や DSHarness Remote 経由で PC・サーバー上の DSH に切り替えて操作する",
+    "モデルやカスタム provider の切り替え、音声入力、チャットのタイムライン操作",
+    "プラグイン市場と MCP サーバー・コネクタ（Feishu、Notion など）の管理",
+    "Accessibility や Shizuku を使った端末操作（機密操作は既定でユーザーに戻す）"
+  ],
+  "install": [
+    "Android（8.0 以上）：GitHub Releases の arm64 APK を入れる（Google Play ではなく sideload）",
+    "iOS（15 以上）：Releases の `*-ios-unsigned.ipa` を自分の証明書で署名して入れる"
+  ],
+  "how_to_use": "初回起動で「This phone」「Remote host」「Tavern only」のどれかを選び、モデルと認証情報を設定してチャットを始める。リモートだけなら端末内エンジンは不要。",
+  "use_cases": [
+    "外出先のスマホから、手元の開発サーバー上の coding agent に指示を出す用途に使えそう",
+    "SSH で入れる検証機への作業を、スマホの agent に任せる実験に使えそう"
+  ],
+  "for_whom": "DeepSeek Harness を使っていて、スマホからも agent を操作したい人",
+  "similar": [
+    "Termux + SSH クライアント：スマホから PC を操作する点は近い。こちらは agent のチャット UI とローカルエンジンが付く"
+  ],
+  "tech": "Dart（Flutter）が中心。Android は Kotlin、iOS は Swift、HarmonyOS は ArkTS のホスト。DSH 0.3.0-rc.2 を同梱。端末内ランタイムに約 1GB の空きが要る。",
+  "caveats": "DeepSeek 非公式のコミュニティ製。AGPL-3.0（名前・ロゴ・マスコットは対象外）。モデルへのリクエストと端末操作時の画面内容は設定した provider に送られる。端末操作やコマンド実行はデータ消失のおそれがあると README 自身が警告している。匿名の利用統計が Android/iOS で既定オン。README は中国語が中心で、スター数の伸びが非常に速い。外部 PR は受け付けていない。",
+  "tags": [
+    "AI エージェント",
+    "モバイル",
+    "開発ツール"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "release"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}

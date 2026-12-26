@@ -1,0 +1,42 @@
+{
+  "repo": "ccch1mneyyy/dsh-TUI",
+  "summarized_at": "2026-12-26",
+  "short": "dsh-TUI は、DeepSeek Harness 向けのターミナル UI（Ink/React 製、npm で入る）。Claude や Codex、ACP 対応 agent など複数の backend を同じ画面で切り替えられる。ピクセルの鯨のキャラが付く。",
+  "what": "DeepSeek Harness 用のターミナル UI プラグイン",
+  "can_do": [
+    "分割 diff、思考のストリーミング表示、Ctrl+B のサイドパネルなどの TUI",
+    "`/kernel` で DSH、Claude、Codex、ACP 経由の Antigravity・OpenCode・Gemini CLI・Qwen Code・Pi を切り替える",
+    "`dsh-tui migrate` で Claude Code や Codex の履歴を読み取り専用で取り込む",
+    "テーマ切り替え（`/theme`）と、`/plugin install` によるプラグイン管理",
+    "Windows 向けのオフラインインストーラー"
+  ],
+  "install": [
+    "`npm install -g @deepseek-ai/dsh @deepseek-harness-tui/dsh-tui`",
+    "`dsh-tui`"
+  ],
+  "how_to_use": "`dsh-tui`（短縮名 `dst`）を起動し、`/auth` か `/provider` でサインインする（または `DEEPSEEK_API_KEY` を設定）。`/update` で更新できる。Node は ^24.22.3 か 26.13.1 以上、pnpm 10 以上が要る。",
+  "use_cases": [
+    "複数の coding agent を 1 つの TUI で切り替えて試す用途に使えそう",
+    "SSH 先のターミナルから agent を操作する用途に使えそう"
+  ],
+  "for_whom": "DeepSeek Harness を使っていて、ターミナルで操作したい人",
+  "similar": [
+    "Claude Code や Codex の標準 CLI：同じく対話型 CLI。こちらは複数 backend を 1 つの UI にまとめる"
+  ],
+  "tech": "TypeScript（Ink/React）。Node 24 以上が必要。macOS・Linux・Windows。",
+  "caveats": "DeepSeek Harness 本体が前提で、別途インストールが要る。README によると Windows の既定 profile は `danger-full-access` かつ承認なしで動くので、機密情報の近くでは事前に権限を絞る必要がある。ACP backend は対応する CLI を別に入れる必要がある。MIT。",
+  "tags": [
+    "AI エージェント",
+    "CLI",
+    "開発ツール"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:package.json",
+    "release"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}

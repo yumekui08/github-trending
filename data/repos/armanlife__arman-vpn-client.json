@@ -1,0 +1,42 @@
+{
+  "repo": "armanlife/arman-vpn-client",
+  "summarized_at": "2026-12-26",
+  "short": "arman-vpn-client は、Firefox Account を使って Mozilla の VPN サーバーにつなぐ非公式クライアント。Android、Windows、macOS、Linux 向けで、Linux には Web パネル付きの headless 版もある。",
+  "what": "Firefox VPN の非公式クライアント",
+  "can_do": [
+    "Firefox Account でログインし、Mozilla の VPN サーバー（Fastly 上）へ HTTP/1.1・2・3 のトンネルで接続する",
+    "国ごとのサーバーを ping テストで選ぶか自動選択",
+    "split tunneling（VPN を通さないサイトやアプリの指定）",
+    "接続がブロックされる環境向けの TLS fragmentation、上流 SOCKS5、relay server",
+    "Linux サーバーでは SOCKS5/HTTP プロキシ（10810）と Web パネル（10820）、Docker イメージ、OpenWrt 対応"
+  ],
+  "install": [
+    "`curl -fsSL https://raw.githubusercontent.com/armanlife/arman-vpn-client/main/install.sh | bash`",
+    "Android・Windows・macOS は GitHub Releases の配布ファイルを入れる"
+  ],
+  "how_to_use": "Linux サーバーでは install.sh のあとに `sudo arman-vpn` で管理メニューを開き、`arman-vpn add-account` で Firefox Account を追加する。Web パネルは `http://SERVER-IP:10820/app/`。デスクトップ・Android は配布アプリを入れてアカウントでログインする。",
+  "use_cases": [
+    "自宅の Linux サーバーにプロキシとして置き、SOCKS5 で使う構成が考えられる",
+    "OpenWrt ルーター上で動かす用途に使えそう"
+  ],
+  "for_whom": "Mozilla のアカウントで使える VPN を、複数 OS や自前サーバーから使いたい人",
+  "similar": [
+    "Mozilla VPN（公式）：同じサーバーを使う。こちらは非公式で、プロキシや Web パネルなどが付く"
+  ],
+  "tech": "コアは Go、アプリは Flutter（Dart）。Docker イメージあり（Go 1.27 でビルド）。Android、Windows、macOS、Linux、OpenWrt。",
+  "caveats": "Mozilla と無関係の非公式プロジェクトだと README が明記している。Firefox の TLS fingerprint を模倣する作りで、Mozilla のサービス規約との関係は材料からは分からない。無料枠は README によると 1 アカウントあたり月 50GB。作られて約 2 か月で、スター数の伸びが速い。`curl | bash` でのインストールは内容を確認してから使う。GPL-3.0。",
+  "tags": [
+    "ネットワーク",
+    "セキュリティ",
+    "セルフホスト"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:Dockerfile",
+    "release"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README と Dockerfile は読んだが、コアのソース（core/）は読んでいない。接続の仕組みと Mozilla 側の規約上の扱いは README の記述に頼っている。"
+}
