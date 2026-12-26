@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-26",
+  "period": "weekly",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "stars": 12921,
+      "stars_period": 9306
+    },
+    {
+      "rank": 2,
+      "repo": "deepseek-ai/3FS",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "language": "C++",
+      "stars": 12807,
+      "stars_period": 2137
+    },
+    {
+      "rank": 3,
+      "repo": "kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars": 11524,
+      "stars_period": 4978
+    },
+    {
+      "rank": 4,
+      "repo": "fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "stars": 14460,
+      "stars_period": 4169
+    },
+    {
+      "rank": 5,
+      "repo": "shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "stars": 75900,
+      "stars_period": 2788
+    },
+    {
+      "rank": 6,
+      "repo": "NVIDIA/garak",
+      "description": "the LLM vulnerability scanner",
+      "language": "Python",
+      "stars": 13238,
+      "stars_period": 2675
+    },
+    {
+      "rank": 7,
+      "repo": "HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "language": "Python",
+      "stars": 43730,
+      "stars_period": 3482
+    },
+    {
+      "rank": 8,
+      "repo": "Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "language": "Rust",
+      "stars": 37332,
+      "stars_period": 11506
+    },
+    {
+      "rank": 9,
+      "repo": "immich-app/immich",
+      "description": "High performance self-hosted photo and video management solution.",
+      "language": "TypeScript",
+      "stars": 124111,
+      "stars_period": 2295
+    },
+    {
+      "rank": 10,
+      "repo": "anomalyco/rune",
+      "description": "Rune: Native UI framework",
+      "language": "Rust",
+      "stars": 14677,
+      "stars_period": 2885
+    },
+    {
+      "rank": 11,
+      "repo": "google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "language": "Python",
+      "stars": 8207,
+      "stars_period": 1810
+    },
+    {
+      "rank": 12,
+      "repo": "1jehuang/jcode",
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "language": "Rust",
+      "stars": 24095,
+      "stars_period": 1435
+    },
+    {
+      "rank": 13,
+      "repo": "0x4m4/hexstrike-ai",
+      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "language": "Python",
+      "stars": 16865,
+      "stars_period": 1690
+    },
+    {
+      "rank": 14,
+      "repo": "Jakubantalik/transitions.dev",
+      "description": "UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow.",
+      "language": "HTML",
+      "stars": 8045,
+      "stars_period": 1047
+    }
+  ]
+}
