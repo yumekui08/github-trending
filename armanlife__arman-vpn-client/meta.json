@@ -1,0 +1,25 @@
+{
+  "full_name": "armanlife/arman-vpn-client",
+  "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+  "homepage": "https://t.me/ArmanVPNClient",
+  "topics": [
+    "android-vpn",
+    "fastly",
+    "firefox-vpn",
+    "free-to-use",
+    "masque",
+    "unofficial",
+    "vpn",
+    "vpn-client"
+  ],
+  "language": "Go",
+  "stargazers_count": 2478,
+  "forks_count": 156,
+  "size": 6246,
+  "created_at": "2026-10-18T11:20:02Z",
+  "pushed_at": "2026-12-22T19:14:34Z",
+  "default_branch": "main",
+  "archived": false,
+  "fork": false,
+  "license": "GPL-3.0"
+}

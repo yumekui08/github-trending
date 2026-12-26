@@ -1,0 +1,26 @@
+{
+  "full_name": "0x0funky/agent-sprite-forge",
+  "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+  "homepage": "",
+  "topics": [
+    "agent-skills",
+    "antigravity",
+    "claude-code",
+    "codex",
+    "gemini",
+    "grok",
+    "grok-build",
+    "pixel-art",
+    "sprite-generator"
+  ],
+  "language": "Python",
+  "stargazers_count": 7405,
+  "forks_count": 729,
+  "size": 138236,
+  "created_at": "2026-04-23T20:52:52Z",
+  "pushed_at": "2026-12-25T23:31:06Z",
+  "default_branch": "main",
+  "archived": false,
+  "fork": false,
+  "license": "MIT"
+}

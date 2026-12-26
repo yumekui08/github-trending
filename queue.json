@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-26",
+  "items": [
+    {
+      "repo": "ccch1mneyyy/dsh-Go",
+      "rank": 2,
+      "status": "new",
+      "work_dir": ".work/ccch1mneyyy__dsh-Go",
+      "output": "data/repos/ccch1mneyyy__dsh-Go.json",
+      "refresh": false,
+      "materials": [
+        "meta",
+        "tree",
+        "release"
+      ],
+      "errors": [
+        "readme: 見つからない"
+      ]
+    },
+    {
+      "repo": "Gamer92000/echo-dot-assist",
+      "rank": 8,
+      "status": "new",
+      "work_dir": ".work/Gamer92000__echo-dot-assist",
+      "output": "data/repos/Gamer92000__echo-dot-assist.json",
+      "refresh": false,
+      "materials": [
+        "meta",
+        "tree",
+        "release"
+      ],
+      "errors": [
+        "readme: 見つからない",
+        "manifest:pyproject.toml: 取得できない"
+      ]
+    },
+    {
+      "repo": "ccch1mneyyy/dsh-TUI",
+      "rank": 9,
+      "status": "new",
+      "work_dir": ".work/ccch1mneyyy__dsh-TUI",
+      "output": "data/repos/ccch1mneyyy__dsh-TUI.json",
+      "refresh": false,
+      "materials": [
+        "meta",
+        "tree",
+        "manifest:package.json",
+        "release"
+      ],
+      "errors": [
+        "readme: 見つからない"
+      ]
+    },
+    {
+      "repo": "armanlife/arman-vpn-client",
+      "rank": 11,
+      "status": "new",
+      "work_dir": ".work/armanlife__arman-vpn-client",
+      "output": "data/repos/armanlife__arman-vpn-client.json",
+      "refresh": false,
+      "materials": [
+        "meta",
+        "tree",
+        "manifest:Dockerfile",
+        "release"
+      ],
+      "errors": [
+        "readme: 見つからない"
+      ]
+    },
+    {
+      "repo": "0x0funky/agent-sprite-forge",
+      "rank": 14,
+      "status": "new",
+      "work_dir": ".work/0x0funky__agent-sprite-forge",
+      "output": "data/repos/0x0funky__agent-sprite-forge.json",
+      "refresh": false,
+      "materials": [
+        "meta",
+        "tree",
+        "readme",
+        "release"
+      ],
+      "errors": [
+        "manifest:requirements.txt: 取得できない"
+      ]
+    }
+  ],
+  "deferred": []
+}
