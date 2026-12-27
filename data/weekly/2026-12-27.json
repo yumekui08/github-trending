@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-27",
+  "period": "weekly",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "language": "Python",
+      "stars": 10173,
+      "stars_period": 7764
+    },
+    {
+      "rank": 2,
+      "repo": "Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "stars": 13706,
+      "stars_period": 8807
+    },
+    {
+      "rank": 3,
+      "repo": "kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars": 12856,
+      "stars_period": 6164
+    },
+    {
+      "rank": 4,
+      "repo": "deepseek-ai/3FS",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "language": "C++",
+      "stars": 12886,
+      "stars_period": 2021
+    },
+    {
+      "rank": 5,
+      "repo": "fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "stars": 14664,
+      "stars_period": 3827
+    },
+    {
+      "rank": 6,
+      "repo": "NVIDIA/garak",
+      "description": "the LLM vulnerability scanner",
+      "language": "Python",
+      "stars": 13362,
+      "stars_period": 2811
+    },
+    {
+      "rank": 7,
+      "repo": "HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "language": "Python",
+      "stars": 43957,
+      "stars_period": 3586
+    },
+    {
+      "rank": 8,
+      "repo": "sickn33/agentic-awesome-skills",
+      "description": "3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "language": "Python",
+      "stars": 55215,
+      "stars_period": 3392
+    },
+    {
+      "rank": 9,
+      "repo": "Thysrael/Horizon",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "stars": 19569,
+      "stars_period": 2691
+    },
+    {
+      "rank": 10,
+      "repo": "immich-app/immich",
+      "description": "High performance self-hosted photo and video management solution.",
+      "language": "TypeScript",
+      "stars": 124302,
+      "stars_period": 2331
+    },
+    {
+      "rank": 11,
+      "repo": "shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "stars": 76152,
+      "stars_period": 2180
+    },
+    {
+      "rank": 12,
+      "repo": "Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "language": "Rust",
+      "stars": 38656,
+      "stars_period": 11333
+    },
+    {
+      "rank": 13,
+      "repo": "hacksider/Deep-Live-Cam",
+      "description": "real time face swap and one-click video deepfake with only a single image",
+      "language": "Python",
+      "stars": 102451,
+      "stars_period": 2782
+    },
+    {
+      "rank": 14,
+      "repo": "mlflow/mlflow",
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "language": "Python",
+      "stars": 30530,
+      "stars_period": 1207
+    },
+    {
+      "rank": 15,
+      "repo": "Jakubantalik/transitions.dev",
+      "description": "UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow.",
+      "language": "HTML",
+      "stars": 8177,
+      "stars_period": 1165
+    }
+  ]
+}
