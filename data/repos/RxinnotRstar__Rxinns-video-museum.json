@@ -1,0 +1,32 @@
+{
+  "repo": "RxinnotRstar/Rxinns-video-museum",
+  "short": "Rxinns-video-museum は、中国のネットミームになった「失伝した」動画を集めたアーカイブ。ソフトウェアではなく動画ファイルの保管庫で、GitHub Pages の目録から再生できる。",
+  "what": "中国のネットミーム動画の保管庫（ソフトウェアではない）",
+  "can_do": [
+    "目録サイト（GitHub Pages）から動画を選んで再生する",
+    "動画を `main` に push すると、GitHub Actions が目録を自動更新する",
+    "大きなファイルは分割圧縮（.001、.002、part1.rar など）で置かれている",
+    "issue や pull request で、ファイル名の修正や動画の追加を提案できる"
+  ],
+  "install": [],
+  "how_to_use": "ソフトウェアではないので、インストールは要らない。README のリンクから目録サイトを開いて動画を選ぶ。GitHub は中国大陸で一部ブロックされており、README にミラーの案内がある（ただし不安定で、ログインしないよう警告あり）。",
+  "use_cases": [
+    "中国のネット文化を調べる資料として見られそう",
+    "リポジトリに動画を置き、静的サイトで目録を作る構成の参考になりそう"
+  ],
+  "for_whom": "中国語圏のネットミームに興味がある人。インフラの仕事には関係が薄い",
+  "similar": [],
+  "tech": "動画ファイル（mp4、mkv）が中心。目録サイトは site/ の build.py と JavaScript で生成し、GitHub Actions で更新する。",
+  "caveats": "README が冒頭で、光過敏性てんかんや心臓疾患のある人は動画を見ないよう警告している。ライセンスの記載がなく、動画の著作権の扱いは不明。収録の基準は作者の裁量。リポジトリが約 7GB と大きい。README は中国語のみ。",
+  "tags": [
+    "その他"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree"
+  ],
+  "confidence": "high",
+  "confidence_note": "",
+  "summarized_at": "2026-12-27"
+}

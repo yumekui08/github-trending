@@ -1,0 +1,41 @@
+{
+  "repo": "google/or-tools",
+  "short": "or-tools は、制約プログラミングや線形計画、配送経路（VRP）などの組合せ最適化問題を解くソルバー集。C++ 製で、Python・C#・Java から使える。スケジューリングや割当の自動化に向く。",
+  "what": "組合せ最適化問題を解く Google のソルバー集",
+  "can_do": [
+    "制約プログラミング（CP、CP-SAT）で、シフト割当やスケジューリングのような制約付きの問題を解く",
+    "線形計画（Glop、PDLP）と混合整数計画（MPSolver、MathOpt。商用ソルバーも呼べる）",
+    "巡回セールスマン問題と配送経路問題（TSP、VRP）",
+    "ナップサック、bin packing、set covering",
+    "グラフアルゴリズム（最短経路、最小費用流、最大流、割当）"
+  ],
+  "install": [],
+  "how_to_use": "README にインストール手順はなく、公式ドキュメント（developers.google.com/optimization）へのリンクのみ。PyPI に ortools の名前で公開されている（バッジより）。ソースからは CMake か Bazel でビルドする。例は ortools/sat/samples/ や examples/python/ にあり、CP-SAT は `cp_model.CpModel()` でモデルを作り `CpSolver().solve(model)` で解く形。",
+  "use_cases": [
+    "ジョブ・メンテナンス作業・オンコールのシフト割当を制約付きで最適化するのに使えそう",
+    "サーバーやコンテナの配置（bin packing）の検討に使えそう",
+    "拠点間の配送・巡回ルートの計算に使えそう"
+  ],
+  "for_whom": "最適化問題（割当、スケジューリング、経路）を自前のコードで解きたいエンジニア",
+  "similar": [
+    "PuLP：Python の線形計画モデリング用。こちらは CP-SAT や経路問題のソルバーも持つ",
+    "Gurobi / CPLEX：商用ソルバー。こちらは Apache-2.0 で、商用ソルバーを呼ぶラッパーも含む"
+  ],
+  "tech": "C++（Python、C#、Java のラッパーあり）。ビルドは CMake / Bazel。Ubuntu、macOS、Windows で検証と README にある。",
+  "caveats": "README だけではインストール手順が分からず、公式ドキュメントを見る必要がある。Makefile ビルドは旧式（legacy）扱い。ライセンスは Apache-2.0。リポジトリが大きい（約 1.3GB）。",
+  "tags": [
+    "ライブラリ・SDK"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:go.mod",
+    "manifest:CMakeLists.txt",
+    "release",
+    "ortools/sat/samples/simple_sat_program.py"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README、リリースノート、CP-SAT のサンプル1つを読んだ。インストール手順は README になく、公式ドキュメントは読んでいない。各ソルバーの使い分けは推測を含む。",
+  "summarized_at": "2026-12-27"
+}

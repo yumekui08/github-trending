@@ -1,0 +1,48 @@
+{
+  "repo": "future-agi/future-agi",
+  "short": "future-agi は、LLM や AI agent アプリの trace・評価・シミュレーション・gateway・guardrails を1つにまとめたセルフホスト可能なプラットフォーム。agent の実行を記録して評価し、改善に回す流れを作る。",
+  "what": "LLM・AI agent の評価と観測のプラットフォーム",
+  "can_do": [
+    "agent の実行を step ごとに記録（tracing、OpenTelemetry ベース）し、dashboard と alert で見る",
+    "LLM・agent・コードによる eval で、各実行の合否と理由を出す。データセットと experiment、CI での eval",
+    "模擬ユーザー（テキストと音声）で agent をテストする simulation",
+    "複数モデルを1つの API で扱う gateway（routing、fallback、キャッシュ、キーと予算管理）と guardrails",
+    "prompt の最適化、knowledge base、MCP server"
+  ],
+  "install": [
+    "`git clone https://github.com/future-agi/future-agi.git`",
+    "`./bin/install`",
+    "`pip install -U \"fi-instrumentation-otel>=1.5.0\" traceai-openai openai`"
+  ],
+  "how_to_use": "Cloud の無料アカウントか、Docker でのセルフホスト（./bin/install）で動かす。UI の Keys で API key と secret key を作り、FI_API_KEY、FI_SECRET_KEY、FI_PROJECT_NAME を環境変数に設定。アプリを `fi-instrument python app.py` で起動すると、コードを変えずに呼び出しが Tracing に出る。セルフホストでは FI_BASE_URL と FI_TRACES_URL も指定する。",
+  "use_cases": [
+    "社内の LLM アプリの呼び出しを記録し、品質低下や費用の増加を見る用途に使えそう",
+    "複数の LLM プロバイダーを gateway にまとめて、キーと予算を管理する用途に使えそう",
+    "prompt を変えたときの回帰を eval で CI に組み込む用途に使えそう"
+  ],
+  "for_whom": "LLM アプリや agent を本番で動かし、観測と評価の仕組みが要るエンジニア",
+  "similar": [
+    "Langfuse：LLM の tracing と eval の OSS。こちらは simulation と gateway、guardrails まで含む",
+    "LiteLLM：LLM gateway。こちらは観測と評価も同じ基盤にある"
+  ],
+  "tech": "Python が主（meta より）、フロントエンドは JavaScript 系。Docker Compose でセルフホスト（2 vCPU、4GB 以上、イメージ約 800MB）。SDK は Python、TypeScript、Java、Go、C#。",
+  "caveats": "作られて8か月ほどだが更新が非常に速い（v1.68）。初回の DB migration に10〜20分かかる。README の機能一覧は広く、実際の完成度は材料からは分からない。Cloud 版への誘導がある。Apache-2.0。",
+  "tags": [
+    "LLM",
+    "監視・可観測性",
+    "AI エージェント",
+    "セルフホスト"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:package.json",
+    "manifest:Dockerfile",
+    "manifest:docker-compose.yml",
+    "release"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README の概要と Get started、リリースノートを読んだ。各機能の実装や docs は読んでいないため、機能の深さは推測を含む。",
+  "summarized_at": "2026-12-27"
+}

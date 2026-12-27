@@ -1,0 +1,43 @@
+{
+  "repo": "agegr/pi-web",
+  "short": "pi-web は、pi coding agent をブラウザから使うローカルの Web UI。pi と同じ設定とセッションファイルを使い、会話の再開、分岐、ファイルの閲覧と Git diff の確認ができる。",
+  "what": "pi coding agent 用のブラウザ UI",
+  "can_do": [
+    "会話（セッション）をプロジェクトごとに一覧し、再開、名前変更、エクスポート、削除する",
+    "過去のメッセージから別セッションに分岐する、または同じセッション内で分岐する",
+    "`#` で別の会話を参照して、文脈として取り込む",
+    "プロジェクトのファイルの閲覧、アップロード、Git diff、各種ファイルのプレビュー",
+    "Git worktree の切り替えと、プロバイダーのログイン、API key、モデルの設定"
+  ],
+  "install": [
+    "`npx @agegr/pi-web@latest`",
+    "`npm install -g @agegr/pi-web@latest`"
+  ],
+  "how_to_use": "Node.js 22.19.0 以上で `npx @agegr/pi-web@latest` を実行すると、ブラウザが開く（開かなければ http://127.0.0.1:30141）。Mac と Windows にはデスクトップアプリ（zip）もあり、Docker イメージ（ghcr.io/agegr/pi-web）も出ている。",
+  "use_cases": [
+    "手元や検証機で動かしている coding agent を、ブラウザから見て操作するのに使えそう",
+    "複数プロジェクトの agent の会話履歴をまとめて見直すのに使えそう"
+  ],
+  "for_whom": "pi coding agent を使っていて、ターミナルよりブラウザ UI を好む人",
+  "similar": [
+    "opencode の Web UI や Claude Code の IDE 拡張：agent を GUI で使う点は近い。こちらは pi 専用"
+  ],
+  "tech": "TypeScript（Next.js と思われる）。Node.js 22.19.0 以上。pi の設定ディレクトリ ~/.pi/agent を共有する。Docker、Mac と Windows のデスクトップアプリあり。",
+  "caveats": "pi 本体が前提。バージョンは 0.25 で、まだ 1.0 前。ネットワークに公開すると、agent 経由で手元の PC でコマンドを実行されるため、長いパスワードと HTTPS か VPN が要ると README が警告している。デスクトップアプリは署名の警告が出る。作られて9か月ほど。MIT。",
+  "tags": [
+    "AI エージェント",
+    "開発ツール",
+    "Web"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:package.json",
+    "manifest:Dockerfile",
+    "release"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README と package.json を読んだ。pi 本体と Web UI の実装は読んでおらず、Next.js の利用は構成からの推測。",
+  "summarized_at": "2026-12-27"
+}

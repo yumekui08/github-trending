@@ -1,0 +1,43 @@
+{
+  "repo": "sergebulaev/linkedin-skills",
+  "short": "linkedin-skills は、LinkedIn の投稿・コメント・返信を、本人の文体で下書きさせる Claude Code と Codex 用の skill 12個。AI っぽい言い回しを取り除き、公開は承認を待つ。",
+  "what": "LinkedIn の投稿作成を支援する agent skill 集",
+  "can_do": [
+    "LinkedIn の投稿、コメント、返信を本人の文体で下書きする",
+    "AI らしい言い回しを取り除く（linkedin-humanizer）。「そのままで」と言えば元の文を変えない",
+    "フィードの分析と、投稿の頻度（cadence）の組み立て",
+    "公開の前に本人の承認を待つ（lib/approval.py）",
+    "読み取りは Apify、公開は Publora の client を経由する（lib/ のコードより）"
+  ],
+  "install": [
+    "`/plugin marketplace add sergebulaev/linkedin-skills`",
+    "`/plugin install linkedin-skills@linkedin-skills`",
+    "`codex plugin marketplace add sergebulaev/linkedin-skills`",
+    "`codex plugin add linkedin-skills@linkedin-skills`"
+  ],
+  "how_to_use": "Claude Code に plugin として入れたあと、LinkedIn の投稿やコメントを頼む。skill が自動で動く。repo を clone して作業ディレクトリにしても、.claude/skills/ のシンボリックリンクで skill が読まれる（Windows ではシンボリックリンクの設定が要る）。",
+  "use_cases": [
+    "技術ブログや登壇の告知を LinkedIn 向けに書き起こす用途に使えそう",
+    "自分の投稿の文体を保ったまま、下書きを量産する用途に使えそう"
+  ],
+  "for_whom": "LinkedIn で発信していて、下書きを agent に任せたい人。インフラ運用の仕事とは直接関係が薄い",
+  "similar": [
+    "同じ作者の x-skills、instagram-skills：別 SNS 向けの同様の skill 集"
+  ],
+  "tech": "Markdown の SKILL.md と Python（requests、python-dotenv）の補助コード。Claude Code、Codex、OpenClaw 向け。",
+  "caveats": "作者の会社（Creative Content Crafts）の宣伝を兼ねている。読み取りと公開に外部サービス（Apify、Publora）を使い、その料金と制限は材料から分からない。claude.ai 経由は有料プランが必要。MIT。作られて8か月ほど。",
+  "tags": [
+    "AI エージェント",
+    "自動化・ワークフロー"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:requirements.txt",
+    "release"
+  ],
+  "confidence": "high",
+  "confidence_note": "",
+  "summarized_at": "2026-12-27"
+}

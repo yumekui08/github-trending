@@ -1,0 +1,47 @@
+{
+  "repo": "opendatalab/MinerU",
+  "short": "MinerU は、PDF や Office 文書などを、LLM に渡しやすい Markdown と JSON に変換する Python 製のツール。OCR で表や数式も取り出し、CPU だけでも動く。agent 用の skill も付く。",
+  "what": "PDF や Office 文書を Markdown・JSON に変換する CLI",
+  "can_do": [
+    "PDF、画像、Office 文書（docx、pptx、xlsx）などを Markdown や構造化 JSON に変換する（pyproject の説明では OFD、EPUB、HTML、CSV、RTF も対象）",
+    "スキャン文書の OCR と、表・数式・図の抽出",
+    "変換した文書を保管して検索し、ページ単位で読む（`mineru parse`、`read`、`search`）",
+    "精度と速度の段階（flash、basic、standard、advanced）を選ぶ",
+    "agent 向けの skill と、レビュー用の WebUI、Python SDK（DoclibClient）"
+  ],
+  "install": [
+    "`pip install uv`",
+    "`uv venv .mineru --python 3.12`",
+    "`uv pip install -U \"mineru>=4.0,<5\"`",
+    "`mineru-kit parse document.pdf -o document.md --tier standard`"
+  ],
+  "how_to_use": "Python 3.11 以上 3.15 未満の仮想環境に入れて、`mineru-kit parse 入力.pdf -o 出力.md` で変換する。初回はモデルのダウンロードが走る。CPU だけで動き、NVIDIA、AMD、Intel の GPU や Apple Silicon で高速になる。WebUI は `mineru[webui]` を入れて `mineru-kit webui`。",
+  "use_cases": [
+    "社内の PDF や仕様書を Markdown にして、RAG や LLM への入力に使えそう",
+    "スキャンした障害報告書や契約書から表を取り出すのに使えそう",
+    "フォルダ単位で文書を JSON に一括変換する用途に使えそう"
+  ],
+  "for_whom": "PDF や Office 文書を LLM やデータ処理に回したいエンジニア",
+  "similar": [
+    "Docling（IBM）：同じ用途の文書変換ライブラリ",
+    "Unstructured：文書を構造化データにする OSS。こちらは OCR と版面解析のモデルを同梱して使う"
+  ],
+  "tech": "Python 3.11〜3.14。ONNX Runtime、llama.cpp、FastAPI など。GPU は任意（vLLM や LMDeploy は mineru[full]）。Docker 用の定義あり。",
+  "caveats": "ライセンスは独自の MinerU Open Source License（Apache 2.0 に追加条件）で、GitHub 上は NOASSERTION。商用利用の前に LICENSE.md の確認が要る。初回にモデルをダウンロードする。4.x で作り直されており、古い 2.x・3.x の情報とは使い方が違うと思われる。",
+  "tags": [
+    "データ処理",
+    "LLM",
+    "CLI",
+    "音声・画像・動画"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:pyproject.toml",
+    "release"
+  ],
+  "confidence": "high",
+  "confidence_note": "",
+  "summarized_at": "2026-12-27"
+}
