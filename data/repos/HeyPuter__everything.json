@@ -1,0 +1,41 @@
+{
+  "repo": "HeyPuter/everything",
+  "summarized_at": "2026-12-28",
+  "short": "everything は、Office や Slack、Photoshop など既存の商用ソフトの代替を、1 つのモノレポで作る MIT のプロジェクト。表計算、ドキュメント、ホワイトボード、CAD、ゲームなど 50 ほどのアプリのソースが `src/` 下に並ぶ。",
+  "what": "商用ソフトの OSS 代替アプリを集めたモノレポ",
+  "can_do": [
+    "Spreadsheet、Documents、Presentation、PDF、Notes など Office 系の Web アプリ",
+    "Whiteboard、CAD、3D など作図・設計系のアプリ",
+    "CRM、会計、経費、Help Desk など業務系のアプリ",
+    "チェス、ソリティア、数独などのゲーム",
+    "アプリごとに `src/{app}` へ入って `npm run dev` で開発サーバーを起動する"
+  ],
+  "install": [
+    "`git clone https://github.com/HeyPuter/everything.git`",
+    "`cd everything/src/[app-name]`",
+    "`npm install`"
+  ],
+  "how_to_use": "Node.js 22.12 以上が要る。使いたいアプリのディレクトリ（`src/spreadsheet` など）で `npm run dev`。README の表に各アプリの公開デモ（puter.com のサブドメイン）がある。",
+  "use_cases": [
+    "社内向けに、Office 系の Web アプリを自前でホストする際の叩き台に使えそう",
+    "個別のアプリ（ホワイトボードや PDF ビューア）のソースを読んで、実装の参考にできそう"
+  ],
+  "for_whom": "商用ソフトの OSS 代替を探している人。アプリのソースを読んで流用したい Web 開発者。",
+  "similar": [
+    "LibreOffice：Office 系の定番 OSS。こちらは Web アプリで、アプリごとに別々のディレクトリ"
+  ],
+  "tech": "JavaScript。アプリごとに npm でビルドする構成と思われる。Node.js 22.12 以上。リポジトリは約 490MB で、ファイル数は 4 万を超える。",
+  "caveats": "作られて約 2 か月（2026-10 作成）。アプリごとの完成度は材料からは分からず、README の表のリンクには存在しない行き先もある（コメントに「欠けた行き先は注記に向ける」とある）。「世界のソフトを作り直す」という目標は大きく、実際の品質は各アプリで確認が必要。セルフホストの手順は共通のものがなく、アプリごとに調べる必要がある。MIT。",
+  "tags": [
+    "Web",
+    "セルフホスト",
+    "その他"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README と tree.txt は読んだが、個別のアプリのコードは読んでいない。各アプリの完成度とデモの動作は未確認。"
+}

@@ -1,0 +1,42 @@
+{
+  "repo": "lusor-ai/lusor",
+  "summarized_at": "2026-12-28",
+  "short": "lusor は、AI エージェントやスクリプトから実機の iPhone・Android のアプリを操作する CLI・SDK・MCP。手元の端末でも、有料のクラウド端末でも動かせる。",
+  "what": "実機のスマホアプリを AI から操作する CLI・SDK",
+  "can_do": [
+    "`npx lusor-ai` で、手元の Android（adb の Wi-Fi・USB・エミュレータ）を操作する",
+    "`phone.snapshot()`、`phone.tap()`、`phone.type()` などの `phone.*` スクリプトで、決まった操作を再現する",
+    "画面が変わったときは AI エージェントに任せる。Claude・ChatGPT・Cursor・Codex などから使える",
+    "リモート MCP（`https://mcp.lusor.ai/mcp`）や `@lusor/sdk` からの操作",
+    "Android 上の Chrome に Playwright を CDP で接続する"
+  ],
+  "install": [
+    "`npx lusor-ai`",
+    "`npx skills add lusor-ai/lusor`"
+  ],
+  "how_to_use": "Android は adb でつないで `npx lusor-ai` を実行する。iPhone は Mac と Xcode が要る（WebDriverAgent を使う）。README に AI エージェントへ貼る 1 つのプロンプトがあり、接続の設定と確認を任せられる。",
+  "use_cases": [
+    "モバイルアプリの動作確認や、ログインが要るアプリの定型操作の自動化に使えそう",
+    "AI エージェントにスマホ操作をさせる実験に使えそう"
+  ],
+  "for_whom": "スマホアプリの操作を自動化したい人や、AI エージェントにスマホを使わせたい人。",
+  "similar": [
+    "Appium：モバイル自動化の定番。こちらは AI エージェントでの操作が中心",
+    "mobile-mcp：スマホ操作用の MCP サーバー。README に比較表がある"
+  ],
+  "tech": "TypeScript が中心。Rust（iOS の runner）、Android アプリとエンジン、iOS の WebDriverAgent を含む。npm パッケージは `lusor-ai` と `@lusor/sdk`。",
+  "caveats": "クラウドの Android 端末は月 $40（1 台あたり）で、アカウントとプランが要る。iPhone をローカルで使うには Mac と Xcode が要る。README の AndroidWorld の結果は、公開版ではなく運営の本番ビルドの数値で、OSS 版は未計測と README に書かれている。比較表は作者自身が書いたもの。作られて約 3 か月で、最新リリース v0.7.10 に破壊的変更（`page.*` から `phone.*`）がある。MIT。",
+  "tags": [
+    "AI エージェント",
+    "モバイル",
+    "自動化・ワークフロー"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "release"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README と release を読んだが、コードと docs は読んでいない。クラウド版との機能差は README の範囲でしか分からない。"
+}

@@ -1,0 +1,41 @@
+{
+  "repo": "Wan-Video/Wan2.2",
+  "summarized_at": "2026-12-28",
+  "short": "Wan2.2 は、テキストや画像から動画を生成するオープンな動画生成モデルと、その推論コード。MoE 構成の 14B モデルと、4090 でも動く 5B モデルがある。音声や動画から動画を作るモデルも含む。",
+  "what": "テキストや画像から動画を作る動画生成モデル",
+  "can_do": [
+    "テキストから動画を生成する（T2V-A14B、480P と 720P）",
+    "画像から動画を生成する（I2V-A14B）",
+    "テキストと画像の両方に対応する 5B モデル（TI2V-5B）で 720P・24fps の動画を作る",
+    "音声に合わせた動画の生成（S2V-14B）",
+    "キャラクターの動きと表情を写して、人物を置き換える（Animate-14B）"
+  ],
+  "install": [
+    "`git clone https://github.com/Wan-Video/Wan2.2.git`",
+    "`pip install -r requirements.txt`"
+  ],
+  "how_to_use": "torch 2.4.0 以上を用意し、Hugging Face か ModelScope からモデルをダウンロードして、`python generate.py --task t2v-A14B --size 1280*720 --ckpt_dir ./Wan2.2-T2V-A14B --prompt \"…\"` を実行する。ComfyUI と Diffusers にも対応している。",
+  "use_cases": [
+    "手元の GPU で動画生成を試し、プロンプトによる出力の違いを見るのに使えそう",
+    "ComfyUI 経由で、画像から短い動画を作る用途に使えそう"
+  ],
+  "for_whom": "動画生成モデルを自分の GPU で動かしたい人。80GB VRAM の GPU か、5B モデルなら 24GB の GPU（4090 など）が要る。",
+  "similar": [
+    "HunyuanVideo：同じ種類のオープンな動画生成モデル（材料には書かれておらず、一般的な知識による）"
+  ],
+  "tech": "Python（PyTorch 2.4 以上、flash_attn など）。単一 GPU または `torchrun` による複数 GPU の分散推論（FSDP）。Apache-2.0。",
+  "caveats": "14B モデルの実行は 80GB VRAM の GPU が目安。5B モデルでも 24GB が要る。README の「トップの性能」は作者自身の主張。モデルの重みは別にダウンロードする。最終 push は 2026-09。",
+  "tags": [
+    "音声・画像・動画",
+    "機械学習"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:pyproject.toml",
+    "manifest:requirements.txt"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}

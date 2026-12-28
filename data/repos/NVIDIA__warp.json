@@ -1,0 +1,42 @@
+{
+  "repo": "NVIDIA/warp",
+  "summarized_at": "2026-12-28",
+  "short": "warp は、Python の関数を JIT コンパイルして CPU や GPU（CUDA）で動かす NVIDIA のフレームワーク。物理シミュレーションやロボティクス向けで、カーネルは微分でき、PyTorch や JAX と組める。",
+  "what": "Python で書く GPU 向けシミュレーション用フレームワーク",
+  "can_do": [
+    "`@wp.kernel` を付けた Python 関数を、CPU または CUDA 向けのカーネルにコンパイルして実行する",
+    "物理シミュレーションや形状処理のための primitive が使える",
+    "カーネルの微分ができ、PyTorch・JAX・Paddle の学習パイプラインに組み込める",
+    "Windows・Linux・macOS（Apple Silicon、CPU のみ）の wheel が PyPI にある"
+  ],
+  "install": [
+    "`pip install warp-lang`",
+    "`pip install \"warp-lang[examples]\"`"
+  ],
+  "how_to_use": "README の Quick Start のとおり、`@wp.kernel` で関数を書き、`wp.launch(kernel, dim=N, inputs=[...])` で起動する。GPU を使うには R580 系以降の NVIDIA ドライバと Turing（sm_75）以降の GPU が要る。",
+  "use_cases": [
+    "GPU 上で粒子や流体のシミュレーションを Python だけで書くのに使えそう",
+    "微分可能なシミュレーションを機械学習の学習に組み込む用途に使えそう"
+  ],
+  "for_whom": "CUDA の C++ を書かずに GPU で数値計算やシミュレーションをしたい Python 利用者。",
+  "similar": [
+    "Numba：Python の関数を JIT で CPU・CUDA 向けにする。こちらはシミュレーションの primitive と微分が特徴",
+    "Taichi：同じく Python で書く GPU 並列計算の言語"
+  ],
+  "tech": "Python 3.11 以上。C++/CUDA のランタイムを同梱。CUDA Toolkit 13.4 向けの wheel が標準で、CUDA 12 向けは `+cu12` の wheel。Apache-2.0。",
+  "caveats": "macOS の wheel は CPU のみで Metal には未対応。Windows on Arm の wheel は experimental。GPU の高速化は NVIDIA の GPU が前提。",
+  "tags": [
+    "ライブラリ・SDK",
+    "機械学習",
+    "言語・ランタイム"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:pyproject.toml",
+    "release"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}

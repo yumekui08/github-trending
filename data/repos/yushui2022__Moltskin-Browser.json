@@ -1,0 +1,47 @@
+{
+  "repo": "yushui2022/Moltskin-Browser",
+  "summarized_at": "2026-12-28",
+  "short": "Moltskin-Browser は、Chromium にパッチを当てた anti-detect（フィンガープリント偽装）ブラウザ。ウィンドウごとに独立したプロファイルとプロキシを持ち、AI エージェントから MCP や CLI で操作できる。",
+  "what": "プロファイルごとに指紋を分ける anti-detect ブラウザ",
+  "can_do": [
+    "ウィンドウごとに OS・GPU・画面・フォント・Canvas などの指紋とプロキシを分けたプロファイルで起動する",
+    "SOCKS5・HTTP プロキシや Clash/Mihomo の設定を取り込み、プロキシプールとして管理する",
+    "Claude Code・Codex・Cursor などから `moltskin-browser` CLI や MCP サーバーで操作する",
+    "Python・Node の SDK で起動し、Playwright や browser-use に CDP で接続する",
+    "認証情報の暗号化保管、複数ウィンドウの同期操作、AdsPower・BitBrowser 形式の取り込み"
+  ],
+  "install": [
+    "`git clone https://github.com/yushui2022/Moltskin-Browser.git && cd Moltskin-Browser`",
+    "`uv venv .venv --python 3.12`",
+    "`uv pip install --python .venv/bin/python -r requirements.txt`",
+    "`uv pip install --python .venv/bin/python -e . --no-deps`",
+    "`.venv/bin/moltskin install`"
+  ],
+  "how_to_use": "`.venv/bin/moltskin serve` でローカルの daemon（FastAPI、127.0.0.1）を起動するか、`chromium/open_panel.py` で管理画面を開く。エージェント連携は `moltskin-browser install-skills --with-mcp`。macOS・Windows は配布パッケージもある。",
+  "use_cases": [
+    "ブラウザ自動化のテストで、環境ごとにプロファイルを分けて動かすのに使えそう",
+    "AI エージェントに、他と分離したブラウザを持たせる用途に使えそう",
+    "指紋検出の挙動を調べるセキュリティ検証に使えそう"
+  ],
+  "for_whom": "プロファイル分離したブラウザを AI エージェントや Playwright から使いたい人。",
+  "similar": [
+    "AdsPower・BitBrowser：同じ種類の商用 anti-detect ブラウザ。こちらは MIT の OSS で、両者の形式を取り込める",
+    "Playwright：ブラウザ自動化の定番。こちらは指紋とプロキシを分けたプロファイル管理が中心"
+  ],
+  "tech": "Python 3.12（FastAPI、uvicorn、httpx、cryptography、SQLite）。Chromium 159 にパッチを当てた独自カーネル。macOS（arm64）、Windows（x64）、Linux（x86_64）向け。",
+  "caveats": "anti-detect ブラウザは、複数アカウント運用や bot 検出の回避にも使える。利用先サービスの規約に反する使い方に注意。作られて約2か月（2026-10 作成）で更新が非常に速く、README の検証結果の数値は作者自身のもの。Windows の最新版は未提供でリリースノートは中国語中心。Linux の .deb は版が古い。MIT。",
+  "tags": [
+    "セキュリティ",
+    "Web",
+    "AI エージェント"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:requirements.txt",
+    "release"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README とリリースノートを読んだが、実際のコードと docs/ 配下は読んでいない。検出回避の性能は検証していない。"
+}

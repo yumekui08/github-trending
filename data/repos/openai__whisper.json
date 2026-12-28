@@ -1,0 +1,44 @@
+{
+  "repo": "openai/whisper",
+  "summarized_at": "2026-12-28",
+  "short": "whisper は、音声ファイルを文字起こしする OpenAI の音声認識モデルと、その Python パッケージ・CLI。多言語の認識と、英語への翻訳ができる。手元の PyTorch で動かせる。",
+  "what": "音声を文字起こしする音声認識モデルと CLI",
+  "can_do": [
+    "音声ファイル（flac、mp3、wav など）を `whisper` コマンドで文字起こしする",
+    "多言語の音声認識と、言語の自動判定",
+    "非英語の音声を英語に翻訳する（turbo 以外のモデルで）",
+    "Python から `model.transcribe()` を呼んで結果のテキストを取得する",
+    "tiny から large までの 6 つのモデルサイズから、速度と精度で選ぶ"
+  ],
+  "install": [
+    "`pip install -U openai-whisper`",
+    "`sudo apt update && sudo apt install ffmpeg`"
+  ],
+  "how_to_use": "`whisper audio.mp3 --model turbo` で文字起こし。日本語なら `--language Japanese` を付ける。翻訳は `--task translate` と medium か large を使う。オプション一覧は `whisper --help`。",
+  "use_cases": [
+    "会議録音や障害対応の通話録音の文字起こしに使えそう",
+    "英語の技術講演の音声を英語に翻訳して読むのに使えそう",
+    "字幕づくりの下書きに使えそう"
+  ],
+  "for_whom": "音声を手元で文字にしたい人。GPU のある Linux 環境が使えるとよい。",
+  "similar": [
+    "faster-whisper：同じモデルを別実装で高速化したもの（材料には書かれておらず、一般的な知識による）"
+  ],
+  "tech": "Python（PyTorch、numba、numpy、tiktoken、triton）。ffmpeg が必要。Python 3.8〜3.11 向けとされ、モデルの必要 VRAM は tiny の約 1GB から large の約 10GB。",
+  "caveats": "ffmpeg が別に要る。tiktoken の事前ビルド済み wheel がない環境では Rust も要る。turbo モデルは翻訳に向かない。速度や VRAM の数値は A100 での目安。最新のリリースは 2025-06 で、最終 push は 2026-08。MIT。",
+  "tags": [
+    "音声・画像・動画",
+    "機械学習",
+    "CLI"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:pyproject.toml",
+    "manifest:requirements.txt",
+    "release"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}
