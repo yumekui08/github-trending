@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-28",
+  "period": "weekly",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "language": "Python",
+      "stars": 10583,
+      "stars_period": 6797
+    },
+    {
+      "rank": 2,
+      "repo": "openhackai/OpenHack",
+      "description": "The #1 Open Source Pentest Harness",
+      "language": "TypeScript",
+      "stars": 6217,
+      "stars_period": 3707
+    },
+    {
+      "rank": 3,
+      "repo": "Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "stars": 14365,
+      "stars_period": 8024
+    },
+    {
+      "rank": 4,
+      "repo": "Thysrael/Horizon",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "stars": 21004,
+      "stars_period": 4365
+    },
+    {
+      "rank": 5,
+      "repo": "deepseek-ai/3FS",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "language": "C++",
+      "stars": 12962,
+      "stars_period": 2004
+    },
+    {
+      "rank": 6,
+      "repo": "kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars": 13895,
+      "stars_period": 7331
+    },
+    {
+      "rank": 7,
+      "repo": "fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "stars": 14898,
+      "stars_period": 3474
+    },
+    {
+      "rank": 8,
+      "repo": "sickn33/agentic-awesome-skills",
+      "description": "4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "language": "Python",
+      "stars": 55445,
+      "stars_period": 2930
+    },
+    {
+      "rank": 9,
+      "repo": "HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "language": "Python",
+      "stars": 44293,
+      "stars_period": 3217
+    },
+    {
+      "rank": 10,
+      "repo": "mlflow/mlflow",
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "language": "Python",
+      "stars": 30629,
+      "stars_period": 1320
+    },
+    {
+      "rank": 11,
+      "repo": "hacksider/Deep-Live-Cam",
+      "description": "real time face swap and one-click video deepfake with only a single image",
+      "language": "Python",
+      "stars": 102650,
+      "stars_period": 2940
+    },
+    {
+      "rank": 12,
+      "repo": "NVIDIA/garak",
+      "description": "the LLM vulnerability scanner",
+      "language": "Python",
+      "stars": 13492,
+      "stars_period": 2921
+    },
+    {
+      "rank": 13,
+      "repo": "immich-app/immich",
+      "description": "High performance self-hosted photo and video management solution.",
+      "language": "TypeScript",
+      "stars": 124481,
+      "stars_period": 1863
+    },
+    {
+      "rank": 14,
+      "repo": "Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "language": "Rust",
+      "stars": 39925,
+      "stars_period": 11111
+    },
+    {
+      "rank": 15,
+      "repo": "Jakubantalik/transitions.dev",
+      "description": "UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow.",
+      "language": "HTML",
+      "stars": 8369,
+      "stars_period": 1326
+    }
+  ]
+}

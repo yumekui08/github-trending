@@ -3,7 +3,8 @@
     "first_seen": "2026-12-26",
     "seen": [
       "2026-12-26",
-      "2026-12-27"
+      "2026-12-27",
+      "2026-12-28"
     ]
   },
   "0x4m4/hexstrike-ai": {
@@ -269,6 +270,12 @@
       "2026-12-23"
     ]
   },
+  "HeyPuter/everything": {
+    "first_seen": "2026-12-28",
+    "seen": [
+      "2026-12-28"
+    ]
+  },
   "HiveForensics-AI/knolo-core": {
     "first_seen": "2026-12-20",
     "seen": [
@@ -487,6 +494,12 @@
       "2026-12-20"
     ]
   },
+  "NVIDIA/warp": {
+    "first_seen": "2026-12-28",
+    "seen": [
+      "2026-12-28"
+    ]
+  },
   "NationalSecurityAgency/ghidra": {
     "first_seen": "2026-10-15",
     "seen": [
@@ -553,7 +566,8 @@
       "2026-10-04",
       "2026-10-05",
       "2026-10-06",
-      "2026-10-27"
+      "2026-10-27",
+      "2026-12-28"
     ]
   },
   "PathOfBuildingCommunity/PathOfBuilding-PoE2": {
@@ -660,7 +674,8 @@
       "2026-11-05",
       "2026-12-25",
       "2026-12-26",
-      "2026-12-27"
+      "2026-12-27",
+      "2026-12-28"
     ]
   },
   "Tracer-Cloud/opensre": {
@@ -802,7 +817,8 @@
   "agegr/pi-web": {
     "first_seen": "2026-12-27",
     "seen": [
-      "2026-12-27"
+      "2026-12-27",
+      "2026-12-28"
     ]
   },
   "akitaonrails/ai-memory": {
@@ -1574,7 +1590,8 @@
     "seen": [
       "2026-12-25",
       "2026-12-26",
-      "2026-12-27"
+      "2026-12-27",
+      "2026-12-28"
     ]
   },
   "google-gemini/gemini-cli": {
@@ -1641,7 +1658,8 @@
   "google/or-tools": {
     "first_seen": "2026-12-27",
     "seen": [
-      "2026-12-27"
+      "2026-12-27",
+      "2026-12-28"
     ]
   },
   "google/skills": {
@@ -1914,6 +1932,12 @@
     "seen": [
       "2026-10-23",
       "2026-10-25"
+    ]
+  },
+  "lusor-ai/lusor": {
+    "first_seen": "2026-12-28",
+    "seen": [
+      "2026-12-28"
     ]
   },
   "lyogavin/airllm": {
@@ -2335,6 +2359,12 @@
       "2026-12-19"
     ]
   },
+  "openai/whisper": {
+    "first_seen": "2026-12-28",
+    "seen": [
+      "2026-12-28"
+    ]
+  },
   "openclaw/openclaw": {
     "first_seen": "2026-10-01",
     "seen": [
@@ -2344,7 +2374,8 @@
   "opendatalab/MinerU": {
     "first_seen": "2026-12-27",
     "seen": [
-      "2026-12-27"
+      "2026-12-27",
+      "2026-12-28"
     ]
   },
   "openhackai/OpenHack": {
@@ -2599,7 +2630,8 @@
   "sergebulaev/linkedin-skills": {
     "first_seen": "2026-12-27",
     "seen": [
-      "2026-12-27"
+      "2026-12-27",
+      "2026-12-28"
     ]
   },
   "shadcn/improve": {
@@ -2991,6 +3023,12 @@
       "2026-10-14",
       "2026-10-15",
       "2026-12-12"
+    ]
+  },
+  "yushui2022/Moltskin-Browser": {
+    "first_seen": "2026-12-28",
+    "seen": [
+      "2026-12-28"
     ]
   },
   "zed-industries/gpui": {
