@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-29",
+  "period": "weekly",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "Thysrael/Horizon",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "stars": 22812,
+      "stars_period": 6163
+    },
+    {
+      "rank": 2,
+      "repo": "google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "language": "Python",
+      "stars": 11099,
+      "stars_period": 5340
+    },
+    {
+      "rank": 3,
+      "repo": "kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars": 14777,
+      "stars_period": 7825
+    },
+    {
+      "rank": 4,
+      "repo": "Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "stars": 15273,
+      "stars_period": 6968
+    },
+    {
+      "rank": 5,
+      "repo": "deepseek-ai/3FS",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "language": "C++",
+      "stars": 13056,
+      "stars_period": 1672
+    },
+    {
+      "rank": 6,
+      "repo": "openhackai/OpenHack",
+      "description": "The #1 Open Source Pentest Harness",
+      "language": "TypeScript",
+      "stars": 6499,
+      "stars_period": 2828
+    },
+    {
+      "rank": 7,
+      "repo": "fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "stars": 15181,
+      "stars_period": 2923
+    },
+    {
+      "rank": 8,
+      "repo": "HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "language": "Python",
+      "stars": 44643,
+      "stars_period": 3228
+    },
+    {
+      "rank": 9,
+      "repo": "hacksider/Deep-Live-Cam",
+      "description": "real time face swap and one-click video deepfake with only a single image",
+      "language": "Python",
+      "stars": 103001,
+      "stars_period": 2978
+    },
+    {
+      "rank": 10,
+      "repo": "mlflow/mlflow",
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "language": "Python",
+      "stars": 30777,
+      "stars_period": 1426
+    },
+    {
+      "rank": 11,
+      "repo": "0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "language": "Python",
+      "stars": 11083,
+      "stars_period": 3153
+    },
+    {
+      "rank": 12,
+      "repo": "Jakubantalik/transitions.dev",
+      "description": "UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow.",
+      "language": "HTML",
+      "stars": 8590,
+      "stars_period": 1405
+    },
+    {
+      "rank": 13,
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "language": "Python",
+      "stars": 174932,
+      "stars_period": 8272
+    },
+    {
+      "rank": 14,
+      "repo": "sickn33/agentic-awesome-skills",
+      "description": "4,028+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "language": "Python",
+      "stars": 55781,
+      "stars_period": 2473
+    },
+    {
+      "rank": 15,
+      "repo": "NVIDIA/garak",
+      "description": "the LLM vulnerability scanner",
+      "language": "Python",
+      "stars": 13659,
+      "stars_period": 2314
+    },
+    {
+      "rank": 16,
+      "repo": "Gamer92000/echo-dot-assist",
+      "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+      "language": "C",
+      "stars": 4406,
+      "stars_period": 1556
+    },
+    {
+      "rank": 17,
+      "repo": "Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "language": "Rust",
+      "stars": 42090,
+      "stars_period": 10904
+    }
+  ]
+}
