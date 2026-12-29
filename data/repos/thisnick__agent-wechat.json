@@ -1,0 +1,41 @@
+{
+  "repo": "thisnick/agent-wechat",
+  "summarized_at": "2026-12-29",
+  "short": "agent-wechat は、公式の WeChat アプリを動かさずに WeChat を使うための非公式クライアント。desktop アプリ、CLI（wx）、HTTP API、OpenClaw 用プラグインが同じ Rust 製 backend を共有する。",
+  "what": "WeChat を CLI・API・AI エージェントから使う非公式クライアント",
+  "can_do": [
+    "wx CLI でチャット一覧、メッセージ送信、イベントの監視（wx events --watch）をする",
+    "HTTP / WebSocket API 経由でスクリプトから WeChat のアカウントを操作する",
+    "desktop アプリとして WeChat のチャット、通話、Moments、Favorites を使う",
+    "OpenClaw のプラグインとして、AI エージェントに WeChat のメッセージを読み書きさせる",
+    "Rust 製のプロトコル実装 wechat-protocol を、デーモンなしで Node.js / WebAssembly や自作アプリに組み込む"
+  ],
+  "install": [
+    "`npm install -g --allow-scripts=@agent-wechat/cli @agent-wechat/cli`",
+    "`openclaw plugins install @agent-wechat/agent-wechat`"
+  ],
+  "how_to_use": "wx serve でデーモンを起動し、別の端末で wx auth login を実行して、スマホで承認する。そのあと wx chats list や wx messages send CHAT_ID --text \"...\" が使える。desktop アプリは GitHub Releases のインストーラーを使う。",
+  "use_cases": [
+    "WeChat の通知やメッセージを自分のスクリプトや監視の仕組みに流す用途に使えそう",
+    "WeChat 経由の問い合わせに AI エージェントを応答させる用途に使えそう",
+    "公式アプリを入れられないサーバーや Linux 環境で WeChat を使うのに使えそう"
+  ],
+  "for_whom": "WeChat のメッセージを自動化したい人、WeChat を CLI や API から扱いたい人",
+  "similar": [],
+  "tech": "Rust（daemon とプロトコル実装）と TypeScript（CLI、UI、OpenClaw 拡張）の monorepo。Node.js 24 以上、pnpm、turbo。Docker イメージあり。音声・動画には daemon を動かすホストに FFmpeg が必要。",
+  "caveats": "非公式のクライアントで、WeChat の規約上の扱いや、アカウントが制限される可能性は README からは分からない。作られて1年弱だがリリースが非常に速い（v4.18.0）。有料のスタンプパックは非対応で、OpenClaw の通話は音声のみ。README には「公式 WeChat for Linux の実装に基づく」とある。",
+  "tags": [
+    "自動化・ワークフロー",
+    "CLI",
+    "AI エージェント"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:package.json",
+    "release"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README とリリースノートは読んだが、clone して実装やプロトコルの中身は調べていない。非公式クライアントとしての安定性やアカウントへのリスクは分からない。"
+}

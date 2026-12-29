@@ -1,29 +1,32 @@
 {
   "repo": "stablyai/orca",
-  "summarized_at": "2026-09-30",
-  "short": "複数のコーディングエージェントを、git worktree ごとに並べて同時に動かす desktop アプリ。モバイルから状況を見て指示も出せる。",
-  "what": "複数のコーディングエージェントを並列で動かすデスクトップ環境",
+  "summarized_at": "2026-12-29",
+  "short": "orca は、Claude Code や Codex などの CLI エージェントを、git worktree ごとに並べて動かす desktop アプリ。Slack や Linear から頼める「Bots」、モバイルアプリでの通知と返信にも対応する。",
+  "what": "複数のコーディングエージェントを並列で動かすデスクトップアプリ",
   "can_do": [
-    "1つのプロンプトを複数のエージェントに振り、それぞれ別の worktree で作業させて結果を比べる",
-    "Ghostty 風の terminal（分割、再起動しても残る scrollback）",
-    "モバイルアプリから、エージェントの完了通知を受けて追加の指示を送る",
-    "自分の契約（subscription）でエージェントを動かす",
-    "macOS、Windows、Linux 対応"
+    "worktree ごとに別のエージェントを動かし、split pane で terminal、browser、diff を並べる",
+    "Bots：Slack、Linear、GitHub からの依頼でエージェントが作業し、pull request を出す。自分の Claude Code や Codex の契約で動く",
+    "エージェントが作った diff の行にメモを付けて、エージェントに返す",
+    "モバイルアプリで、エージェントが入力待ちになったときの通知を受け、返信する",
+    "orca CLI で、worktree の作成や worker の起動、定期実行（automations）をエージェント自身にやらせる",
+    "SSH 先のホストやリモートの Orca Server でも動かす"
   ],
-  "how_to_use": "https://onorca.dev/download からダウンロードする。macOS は Homebrew の Cask もある（Casks/orca.rb）。",
+  "install": [],
+  "how_to_use": "https://orca.dev/download からインストーラーを入れて起動し、リポジトリを開いて worktree を作り、エージェントを選んで動かす。モバイルは App Store か Google Play から入れ、desktop とペアリングする。",
   "use_cases": [
-    "同じ課題を複数のエージェントに解かせて比較する作業に使えそう",
-    "長く動くエージェントの進捗を、離席中にスマホで見るのに使えそう"
+    "同じ課題を複数のエージェントに別 worktree で解かせて比べるのに使えそう",
+    "長く動くエージェントの進捗を、離席中にスマホで見て返信するのに使えそう",
+    "障害対応や定型の運用作業を、Bots の schedule や trigger で回すのに使えそう"
   ],
   "for_whom": "コーディングエージェントを複数同時に使う人",
   "similar": [
     "tmux + git worktree の手運用：同じことを手でやる方法。こちらは GUI で一覧できる"
   ],
-  "tech": "Electron（と思われる）の desktop アプリ、TypeScript。モバイルは iOS / Android。",
-  "caveats": "作られて約半年で、リリースの更新がとても速い（v1.4.217）。エージェント側の仕様変更で動かなくなることがある（リリースノートに Codex 対応の修正がある）。",
+  "tech": "TypeScript の Electron アプリ（electron-vite、electron-builder の設定がある）。モバイルは Expo / React Native と思われる。native/ に Rust などの補助コードがある。macOS、Windows、Linux 対応。",
+  "caveats": "ほぼ毎日リリースされる（v1.4.326）。release の notes には Experimental の機能が多い。Bots の一部（Slack、Linear 連携など）は外部サービスや自分の Claude Code / Codex の契約が前提。README にインストールのコマンドはなく、インストーラーのダウンロードが前提。",
   "tags": [
     "AI エージェント",
-    "エディタ・IDE",
+    "開発ツール",
     "デスクトップアプリ"
   ],
   "sources": [
@@ -34,5 +37,5 @@
     "release"
   ],
   "confidence": "medium",
-  "confidence_note": "Electron かどうかなど技術構成の一部は推測"
+  "confidence_note": "README とリリースノートは読んだが、Bots の実際の動き方は clone して確かめていない。"
 }
