@@ -1,0 +1,46 @@
+{
+  "repo": "shinyobjectz/raea",
+  "summarized_at": "2026-12-30",
+  "short": "raea は、React / TypeScript で書いた動画・モーショングラフィックス・3D・ゲームを、手元の GPU で描画する Rust 製のエンジン。AI エージェントにコードを書かせて render する使い方を前提にしている。",
+  "what": "React で動画や3D、ゲームを作る描画エンジン",
+  "can_do": [
+    "React コンポーネントで書いた動画を `raea render hello.tsx -o hello.mp4` で mp4 に書き出す",
+    "同じコードをゲームとして `raea play` で動かし、`raea export-game` で単体プログラムにする",
+    "Bevy 0.20 による3D シーン（カメラ、ライト、glTF、Gaussian splat）と three.js / React Three Fiber の実行",
+    "`raea check` で文字の見切れ、コントラスト不足、フリーズ、音量の問題を検査",
+    "`raea cut` で、話している内容に基づいて素材を切る",
+    "1フレームだけ PNG に出して、エージェントが確認できる"
+  ],
+  "install": [
+    "`curl -fsSL https://raea.io/install | sh`",
+    "`irm https://raea.io/install.ps1 | iex`（Windows の PowerShell）"
+  ],
+  "how_to_use": "`raea init` でプロジェクトを作り、`raea render hello.tsx -o hello.mp4` で描画する。`raea --help` で全コマンドが見られる。インストーラは Claude Code 用の skill を `~/.claude/skills` にも入れる。",
+  "use_cases": [
+    "社内の説明動画や障害報告のアニメーションを、エージェントに React で書かせて作れそう",
+    "コードで動画を生成するので、テンプレートから定期的に動画を量産する用途に使えそう",
+    "`raea check` を CI に入れて、生成動画の品質確認に使えそう"
+  ],
+  "for_whom": "AI エージェントに動画や3D を作らせたい人。Rust / TypeScript でエンジンを触りたい人",
+  "similar": [
+    "Remotion：React で動画を作る点が近い。こちらは Rust + Bevy の GPU 描画で、3D やゲームも扱う",
+    "Bevy：3D 描画の土台として使っている"
+  ],
+  "tech": "Rust（Bevy 0.20、wgpu）と TypeScript（bun）。macOS（Apple Silicon）、Linux x86_64、Windows x86_64。DirectX 12 か Vulkan の GPU ドライバが要る。ソースからのビルドには Rust、bun、CMake が要る。",
+  "caveats": "README に、アプリは不安定で、特に Linux と Windows は粗い部分があると書かれている。ライセンスは FSL-1.1-ALv2 で、raea と競合する製品には使えない（各版は2年後に Apache-2.0 になる）。アプリとエンジンは無料だが、クラウド保存や公開は有料の Pro / Team。2026年10月に作られた新しいリポジトリで、リリースは頻繁。ワークスペースは非常に大きい（clone で約160MB）。",
+  "tags": [
+    "音声・画像・動画",
+    "AI エージェント",
+    "ライブラリ・SDK",
+    "ゲーム"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:Cargo.toml",
+    "release"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}

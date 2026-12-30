@@ -1,27 +1,33 @@
 {
   "repo": "mattpocock/skills",
-  "summarized_at": "2026-10-01",
-  "short": "個人開発者が日常で使う、コーディングエージェント向け skill 集。実装前にエージェントに質問させる `/grill-me`、TDD、バグ調査、ticket 分割など。プロセスを丸ごと縛らず、小さく差し替えやすい作りにしている。",
+  "summarized_at": "2026-12-30",
+  "short": "skills は、個人開発者が日常で使っているコーディングエージェント向けの skill 集。設計の聞き取り、TDD、バグ調査、spec と ticket の分割、実装、レビューまでを、小さく差し替えやすい skill に分けている。",
   "what": "コーディングエージェント向けの skill 集",
   "can_do": [
-    "`/grill-me`、`/grill-with-docs`：計画や設計についてエージェントに詳しく質問させ、認識のずれを減らす",
-    "`/tdd`：red-green-refactor の流れで、テストを先に書かせる",
-    "`/diagnosing-bugs`：フィードバックループを作ってから原因を絞るバグ調査。秘密情報を伏せる手順も入る",
-    "`/to-spec`、`/to-tickets`、`/implement`、`/implement-spec`：会話を spec や ticket にして実装まで進める",
-    "`/triage`、`/code-review`、`/handoff`（別エージェントへの引き継ぎ文書）など",
-    "プロジェクト用語集 `GLOSSARY.md` を育てて、エージェントの冗長な説明を減らす"
+    "`/grill-me`、`/grill-with-docs`：計画や設計についてエージェントに詳しく質問させ、認識のずれを減らす。後者は `GLOSSARY.md` と ADR も更新する",
+    "`/tdd`：red-green-refactor で、テストを先に書かせる",
+    "`/diagnosing-bugs`：失敗を再現するフィードバックループを作ってから原因を絞るバグ調査",
+    "`/to-spec`、`/to-tickets`、`/implement`、`/implement-spec`：会話を spec や ticket にし、subagent を並べて実装、`/code-review` まで進める",
+    "`/triage`、`/handoff`（別エージェントへの引き継ぎ文書）、`/improve-codebase-architecture` など",
+    "`/setup-matt-pocock-skills` で issue tracker、triage 用ラベル、docs の置き場所を設定する"
   ],
-  "how_to_use": "Claude Code なら `claude plugins install mattpocock-skills`（セッション内は `/plugin install mattpocock-skills`）。ほかのエージェントや、ファイルを自分で編集したい場合は `npx skills@latest add mattpocock/skills`。そのあと各 repo で一度 `/setup-matt-pocock-skills` を実行し、issue tracker（GitHub、Linear、ローカルファイル）、ラベル、docs の置き場所を設定する。",
+  "install": [
+    "`claude plugin install mattpocock-skills@claude-plugins-official`（Claude Code。自動更新される）",
+    "`npx skills@latest add mattpocock/skills -a <agent>`（ほかのエージェントや、ファイルを自分で編集したいとき）"
+  ],
+  "how_to_use": "install したら、リポジトリごとに一度 `/setup-matt-pocock-skills` を実行する。そのあと、変更の前に `/grill-me` や `/grill-with-docs` で認識合わせをし、`/tdd` などを使う。plugin 版と skills.sh 版は、両方入れると skill が二重になるので、どちらか一方にする。",
   "use_cases": [
-    "実装を任せる前に、要件のすり合わせを `/grill-me` で済ませる運用に使えそう",
-    "エージェント向けの SKILL.md や運用ルールの書き方の実例として読めそう"
+    "実装をエージェントに任せる前の、要件のすり合わせに `/grill-me` を使えそう",
+    "大きな変更を ticket に分けて、エージェントに並列で実装させる運用の参考になりそう",
+    "エージェント用の SKILL.md や CLAUDE.md の書き方の実例として読めそう"
   ],
-  "for_whom": "Claude Code や Codex などで、きちんと設計・テストを回しながら開発したい人",
+  "for_whom": "Claude Code や Codex などで、設計とテストを回しながら開発したい人",
   "similar": [
-    "ComposioHQ/awesome-claude-skills：skill の大量リスト。こちらは1人の作者が使い込んだ少数の skill"
+    "ComposioHQ/awesome-claude-skills：skill の大量リスト。こちらは1人が使い込んだ少数の skill",
+    "GitHub の spec-kit や BMAD：開発プロセス全体を決める枠組み。こちらは小さく組み合わせる方針と README は言う"
   ],
-  "tech": "Markdown の SKILL.md が中心（GitHub 上の主言語表示は Shell）。リリース管理に changesets を使用。MIT ライセンス。",
-  "caveats": "作者個人のワークフローに合わせた skill で、そのまま合うとは限らない。plugin 版と skills.sh 版を両方入れると skill が二重になる。README は作者のニュースレターや有料コースへの誘導を含む。issue tracker は GitHub、Linear、ローカルファイルが前提（主流以外は対象外と明記）。",
+  "tech": "Markdown の SKILL.md が中心で、リリース管理に changesets（Node.js）を使う。Claude Code、Codex、GitHub Copilot、Gemini CLI などに対応。MIT。",
+  "caveats": "作者個人のワークフローに合わせた skill で、そのまま合うとは限らない。README は作者のニュースレターへの誘導を含む。issue tracker は GitHub、GitLab、ローカルファイルなどを想定している。更新が非常に頻繁なので、skill の名前や構成は変わりやすそう。",
   "tags": [
     "AI エージェント",
     "開発ツール"

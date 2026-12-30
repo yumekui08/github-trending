@@ -1,26 +1,30 @@
 {
   "repo": "pbakaus/impeccable",
-  "summarized_at": "2026-09-30",
-  "short": "AI コーディングエージェントにフロントエンドのデザイン指針を与える skill。24個のコマンドと、AI 生成っぽいデザインの癖を検出する61のルールを持つ。",
+  "summarized_at": "2026-12-30",
+  "short": "impeccable は、AI コーディングエージェントにフロントエンドのデザイン用の語彙と検査を足す skill 集。`critique` や `polish` などの24コマンドと、LLM を使わず AI 生成っぽい UI の癖を検出する63のルールを持つ。",
   "what": "エージェントが作る UI の質を上げる design skill",
   "can_do": [
-    "`/impeccable init` で PRODUCT.md に製品の前提を書き出す",
-    "craft、audit、critique、polish など24コマンド",
-    "LLM を使わない61の detector ルールで、Inter 一辺倒・紫のグラデーションといった定番の癖を検出",
-    "ブラウザで見ながら反復する live mode",
-    "Anthropic の frontend-design skill を出発点にしている"
+    "`/impeccable init` で製品の前提を PRODUCT.md に書き出し、以後のコマンドが参照する",
+    "`bolder`、`quieter`、`polish`、`harden` など24コマンドで、対象の画面や部品に決まった観点の修正をかける",
+    "`critique`（UX の採点レビュー）と `audit`（アクセシビリティ、性能、レスポンシブの点検。P0〜P3 で優先度付け）",
+    "LLM も API key も使わない63ルールの detector（Inter 一辺倒、紫から青のグラデーションなど）。`npx impeccable detect src/` で単体実行でき、GitHub Actions 用の注釈、SARIF、GitLab Code Quality の出力に対応",
+    "`/impeccable live` で動いている dev server の要素を選び、変更案を切り替えて見て、採用するとソースに書き戻す"
   ],
-  "how_to_use": "プロジェクトの root で `npx impeccable install` し、エージェント内で `/impeccable init`。",
+  "install": [
+    "`npx impeccable install`"
+  ],
+  "how_to_use": "プロジェクトの root で install し、エージェントを再読み込みして `/impeccable init`。そのあと `/impeccable critique the pricing cards` のように、コマンドと対象を指定する。Codex では `$impeccable`。detector だけなら `npx impeccable detect src/`。",
   "use_cases": [
-    "社内ツールの UI を、エージェントに作らせるときの品質管理に使えそう",
-    "detector だけなら LLM なしで使える"
+    "社内ツールや管理画面の UI をエージェントに作らせるときの品質確認に使えそう",
+    "detector を CI に入れて、UI の変更に対する自動チェックにできそう（SARIF で code scanning に載せられる）",
+    "エージェントが編集した UI ファイルを hook で自動検査させる用途に使えそう"
   ],
-  "for_whom": "エージェントで UI を作る人",
+  "for_whom": "エージェントで UI を作る人。デザインの専門家がいない現場で、見た目の質を機械的に底上げしたい人",
   "similar": [
-    "Anthropic の frontend-design skill：出発点。こちらはコマンドと検出ルールが追加されている"
+    "Anthropic の frontend-design skill：近い用途。こちらはコマンド群、レビュー、検出ルールが加わっている"
   ],
-  "tech": "Node.js（npm、bun）。検出エンジンは Rust 製のバイナリ（engine-v0.1.8）を初回に取得する。",
-  "caveats": "デザインの好みを含むルールなので、合わないと感じる場合もありそう。",
+  "tech": "Node.js（npx、npm）。検出エンジンは Rust 製のバイナリで、初回実行時に release（engine-v0.1.58）から取得する。Claude Code、Codex CLI、GitHub Copilot、Gemini CLI など多数のエージェントに対応。Apache-2.0。",
+  "caveats": "デザインの好みを含むルールなので、合わないと感じることもありそう。live mode は package.json の `impeccable:manual-edit-validate` script を実行する場合があるので、見知らぬリポジトリでは中身を確認する。初回に外部からバイナリを取得する。",
   "tags": [
     "開発ツール",
     "AI エージェント",

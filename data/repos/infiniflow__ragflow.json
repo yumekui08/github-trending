@@ -1,0 +1,51 @@
+{
+  "repo": "infiniflow/ragflow",
+  "summarized_at": "2026-12-30",
+  "short": "RAGFlow は、文書（PDF、Word、画像など）を取り込んで chunk に分け、LLM に渡す根拠つきの文脈を作る RAG エンジン。Docker Compose で立てるセルフホストの Web アプリで、Agent のワークフローも組める。",
+  "what": "文書を取り込んで RAG と Agent を組むセルフホスト基盤",
+  "can_do": [
+    "PDF、Word、Excel、PowerPoint、画像、スキャン文書、Web ページを解析して chunk に分ける（テンプレートを選べ、分割結果を画面で確認・修正できる）",
+    "検索結果に引用元を付け、回答の根拠をたどれる",
+    "複数回の検索と検証を繰り返す Agentic RAG（Low〜Ultra の4段階の thinking mode）",
+    "文書やデータセットから Wiki、Graph、Mind Map などを生成する Knowledge Compilation",
+    "LLM、embedding、reranker のモデルを画面から設定し、API で業務システムに組み込む",
+    "Agent のテンプレートを使ったワークフローの構築"
+  ],
+  "install": [
+    "`git clone https://github.com/infiniflow/ragflow.git`",
+    "`cd ragflow/docker`",
+    "`git checkout v1.1.0`",
+    "`docker compose -f docker-compose.yml up -d`",
+    "Docker 24.0.0 以上、Docker Compose v2.26.1 以上が必要。目安は 4 CPU コア、16GB RAM、空き 50GB。Elasticsearch を使うときは `vm.max_map_count` を 262144 以上にする"
+  ],
+  "how_to_use": "起動後に `curl -f http://localhost/api/v1/system/healthz` で 200 が返るのを確認し、ブラウザで `http://サーバーの IP` を開いてログインする。モデル提供元の画面で LLM、embedding、reranker の名前、アドレス、API key を登録してから、dataset を作って文書を入れる。",
+  "use_cases": [
+    "社内の運用手順書や障害報告書を入れて、根拠つきで質問できる検索窓口にできそう",
+    "ベンダーの PDF マニュアルを解析して、問い合わせ対応の下調べに使えそう",
+    "Agent のワークフローで、チケットの内容に合う過去の対応を引く用途に使えそう"
+  ],
+  "for_whom": "社内文書に対する RAG を自前で運用したい人。文書解析や retrieval の仕組みを調べたい人",
+  "similar": [
+    "Dify：LLM アプリの構築基盤。RAG と workflow が近い。こちらは文書解析（DeepDoc）と chunk の確認画面が特徴",
+    "LlamaIndex：RAG のライブラリ。こちらは画面つきの完成したサービス"
+  ],
+  "tech": "Go（go.mod あり）と Python 3.13（pyproject.toml）、Web UI はフロントエンド。Docker Compose で動かし、document engine は Elasticsearch か Infinity、DB は MySQL が既定。macOS は Docker 構成の対象外と README にある。DeepDoc の推論は 1.0 では CPU。",
+  "caveats": "構成要素が多く、最低でも 16GB RAM 程度の環境が要る。LLM や embedding のモデルは別に用意する必要があり、外部 API を使えば費用がかかる。README に Cloud 版への誘導がある。v1.0 系で大きく作り替えられている（Go への移行や resource ID の移行手順がリリースノートにある）ので、古い情報と食い違うことがありそう。",
+  "tags": [
+    "LLM",
+    "AI エージェント",
+    "セルフホスト",
+    "データ処理"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:pyproject.toml",
+    "manifest:go.mod",
+    "manifest:Dockerfile",
+    "release"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}
