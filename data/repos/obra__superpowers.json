@@ -1,27 +1,33 @@
 {
   "repo": "obra/superpowers",
-  "summarized_at": "2026-10-02",
-  "short": "coding agent に開発手順を守らせる skill 集。設計の聞き取り、計画、TDD、レビューまでを skill が自動で起動して進める。Claude Code、Codex、Cursor、Gemini CLI など多くの agent に入れられる。",
+  "summarized_at": "2026-12-31",
+  "short": "superpowers は、coding agent に開発手順を守らせる skill 集。設計の聞き取り、計画、TDD、レビューまでを skill が自動で起動して進める。Claude Code、Codex、Cursor、Gemini CLI など多くの agent に入れられる。",
   "what": "coding agent に開発手順を守らせる skill フレームワーク",
   "can_do": [
-    "`brainstorming` で作る前に目的を聞き出し、設計を短く区切って確認する",
-    "`writing-plans` で、ファイルパスと検証手順つきの小さなタスクに分けた実装計画を作る",
-    "`subagent-driven-development` で、タスクごとに subagent を立てて実装とレビューを回す。`executing-plans` なら1セッションで実行する",
-    "`test-driven-development`（RED-GREEN-REFACTOR）、`systematic-debugging`、`verification-before-completion` などの手順を強制する",
-    "`using-git-worktrees` で作業用ブランチと workspace を切り、`finishing-a-development-branch` で merge / PR を選ぶ",
+    "`brainstorming` で作る前に目的を聞き出し、設計を短く区切って確認する。v7.1.0 で、目的が明らかなときは質問を減らし、小さな修正は設計文書を省けるようになった",
+    "`writing-plans` で、タスクに分けた実装計画を作る",
+    "`subagent-driven-development` でタスクごとに subagent を立てて実装とレビューを回す。`executing-plans` なら1つの context で実行する",
+    "`test-driven-development`（RED-GREEN-REFACTOR）、`systematic-debugging`、`verification-before-completion` などの手順を適用する",
+    "`using-git-worktrees` で作業用 worktree を切り、`finishing-a-development-branch` で merge / PR を選ぶ（未コミットのファイルは確認なしに消さない）",
     "skill は作業内容に応じて自動で起動する"
   ],
-  "how_to_use": "Claude Code では `/plugin install superpowers@claude-plugins-official`。Gemini CLI は `gemini extensions install https://github.com/obra/superpowers`、Cursor は `/add-plugin superpowers`。agent ごとに導入方法が違い、複数使うならそれぞれ入れる。",
+  "install": [
+    "Claude Code: `/plugin install superpowers@claude-plugins-official`",
+    "Gemini CLI: `gemini extensions install https://github.com/obra/superpowers`",
+    "Cursor: `/add-plugin superpowers`"
+  ],
+  "how_to_use": "入れたあとは特別な操作は要らず、何か作ろうとすると skill が自動で起動して、まず目的を聞かれる。agent ごとに導入方法が違うので、複数使うならそれぞれに入れる（Codex、Copilot CLI、OpenCode、Pi など、README に16種の導入手順がある）。",
   "use_cases": [
     "agent に任せる開発の進め方（設計 → 計画 → TDD → レビュー）を揃えたいときに使えそう",
-    "長めの作業を agent に自走させるときの、skill の書き方の実例として読めそう"
+    "長めの作業を agent に自走させるときの、skill の書き方の実例として読めそう",
+    "チームで agent の作業手順を共通化する出発点に使えそう"
   ],
   "for_whom": "coding agent に長めの実装を任せていて、進め方を型にはめたい人",
   "similar": [
     "ComposioHQ/awesome-claude-skills：skill の寄せ集め。こちらは開発手順を一式にした方法論"
   ],
-  "tech": "skill は Markdown が中心で、主言語は Shell。Node の package.json（pi 用）も含む。MIT。Claude Code、Codex、Cursor、Gemini CLI、Copilot CLI、OpenCode などに対応。最新は v6.4.2。",
-  "caveats": "skill は「必ず守る手順」として agent を縛るため、小さな作業でも手順が重くなりうる。README によると brainstorming の visual companion はロゴを作者のサイトから読み込み、バージョン情報が送られる（`SUPERPOWERS_DISABLE_TELEMETRY` で止められる）。企業向けの商用サポートの案内がある。各 skill の中身は読んでいないので効果は未確認。",
+  "tech": "skill は Markdown が中心で、主言語は Shell。Node の package.json も含む。MIT。Claude Code、Codex、Cursor、Gemini CLI、Copilot CLI、OpenCode、Pi など多数に対応。最新リリースは v7.1.0（2026-12-12）。",
+  "caveats": "skill は手順を強く縛るため、小さな作業でも重くなりうる（v7.1.0 で小さな修正向けの短い経路が入った）。README によると、brainstorming の visual companion は作者のサイトからロゴを読み込み、使用中のバージョンが送られる。プロジェクトやプロンプトの内容は送られないとのこと。`SUPERPOWERS_DISABLE_TELEMETRY` で止められる。企業向けの商用サポートの案内がある。各 skill の本文は読んでいないので、効果は README とリリースノートの説明に依拠する。",
   "tags": [
     "AI エージェント",
     "開発ツール"

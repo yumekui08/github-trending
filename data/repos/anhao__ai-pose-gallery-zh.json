@@ -1,0 +1,40 @@
+{
+  "repo": "anhao/ai-pose-gallery-zh",
+  "summarized_at": "2026-12-31",
+  "short": "ai-pose-gallery-zh は、AI 画像生成用の参考画像（ポーズ・衣装・人物・キャラクターシート）を集めたギャラリーと合成 Web アプリ、ComfyUI プラグイン。元は日本語の外部ギャラリーを中国語化・統合したもの。",
+  "what": "AI 画像生成の参考画像ギャラリーと ComfyUI プラグイン",
+  "can_do": [
+    "ポーズ（素体モデルと depth 画像）、衣装、人物、オリジナルのキャラクターシート約1,000枚を、分類・検索して閲覧する",
+    "人物・衣装・ポーズ、またはキャラクターシートとポーズを組み合わせて、生成用プロンプトと参考画像を作る",
+    "Gemini、OpenAI GPT Image、Qwen、Doubao、ローカル ComfyUI の API に直接つないで画像を生成する",
+    "ComfyUI の custom_nodes に入れて、キャンバス上で参考画像を選び IMAGE テンソルとプロンプトを出力する",
+    "Remote MCP エンドポイント（/mcp）経由で、外部の AI エージェントからギャラリーのデータを引く",
+    "UI は中国語・英語・タイ語・韓国語"
+  ],
+  "install": [
+    "ComfyUI プラグインとして使う場合: `cd /path/to/ComfyUI/custom_nodes && git clone --depth 1 https://github.com/anhao/ai-pose-gallery-zh.git`（そのあと ComfyUI を再起動）",
+    "Web 版をローカルで動かす場合: Node.js 20 以上と pnpm が要る。`pnpm install` のあと `pnpm dev`（http://localhost:5173）"
+  ],
+  "how_to_use": "ComfyUI では再起動後、キャンバスで右クリックして新規ノードから「AI角色三合一参考图集」系のノードを選び、ノード上のボタンで選択画面を開いて画像を選ぶ。Web 版は公開されているデモサイトをそのまま使うか、`pnpm dev` で起動し、画面の設定で使う画像生成 API のキーを入れる。",
+  "use_cases": [
+    "ローカルの ComfyUI ワークフローで、ポーズやキャラクターの一貫性を保つための参考画像の供給元に使えそう",
+    "AI 画像生成のプロンプトと参考画像を、素材から組み立てる作業の補助に使えそう",
+    "Cloudflare Workers / Pages に静的サイトと MCP を載せる構成の参考例になりそう"
+  ],
+  "for_whom": "AI 画像・イラスト生成（特に ComfyUI）で人物やポーズの参考画像を探している人。UI と README は中国語が中心で、韓国語の README もある。",
+  "similar": [],
+  "tech": "TypeScript。React 19、Tailwind CSS 4、Vite、TanStack Router、shadcn/ui。Cloudflare Workers / Pages（wrangler.jsonc）にデプロイでき、Remote MCP も同じ構成で動く。ComfyUI 側は Python のカスタムノード。ローカルの画像が約14,000枚あり、リポジトリは大きい（size 約1.5GB）。",
+  "caveats": "リポジトリが非常に大きい（画像約14,000枚、GitHub 上の size は約1.5GB）ので、clone は `--depth 1` を前提にするのがよい。18歳以上向けの素体ポーズや下着・セクシー系の衣装参考を含む。デフォルトは安全モードで隠れているが、職場や共有環境で開く場合は注意。画像の一部は他の作者（ギア氏、たき AI 氏の CharaDB）の公開サイト由来で、README は再配布・販売を禁じている。権利関係は各作者に帰属するので、自分の用途での利用条件を確認すること。作られて約2か月。ライセンスは MIT だが、収録画像の権利はコードのライセンスとは別。外部の画像生成 API（Gemini、OpenAI など）を使う場合は、各社のキーと料金が要る。UI は多言語だが、ドキュメントは中国語と韓国語が中心で日本語はない。",
+  "tags": [
+    "音声・画像・動画",
+    "ライブラリ・SDK"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:package.json"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README と package.json と構成のみ確認。comfyui_plugin/ の実コードと Web アプリの動作は読んでいないため、機能の記述は README の説明に依拠する。"
+}

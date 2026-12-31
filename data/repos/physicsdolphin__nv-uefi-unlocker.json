@@ -1,0 +1,40 @@
+{
+  "repo": "physicsdolphin/nv-uefi-unlocker",
+  "summarized_at": "2026-12-31",
+  "short": "nv-uefi-unlocker は、OS 起動前の UEFI 段階で NVIDIA GeForce（GTX 16 / RTX 20・30・40）の Tensor 計算の半速制限を外す Rust 製ツール。VBIOS 書き換え不要で、電源を完全に切ると元に戻る。",
+  "what": "NVIDIA GPU の制限を UEFI で解除するツール",
+  "can_do": [
+    "RTX 20/30/40 で FP16・BF16・TF32 などの半速だった Tensor 演算を解除（README の実測で最大約2倍）",
+    "GTX 16 / RTX 20 / 一部 RTX 40 で無効化された TPC・SM の再有効化（機種ごとに条件あり）",
+    "ReBAR（大きな BAR1）の設定",
+    "USB メモリから一度だけ起動して適用し、そのまま Windows / Linux などへ引き継ぐ",
+    "ssdiag（Windows）と diag-unlock.py（Linux）による適用状態の検査"
+  ],
+  "install": [
+    "リリースページから発行パッケージを展開し、`.\\make-usbroot.ps1`（Linux / WSL は `bash make-usbroot.sh`）で USB 用ファイルを生成",
+    "生成された `usbroot/` の中身を FAT32 の USB メモリのルートへコピー",
+    "ソースから作る場合は、Rust と `rustup target add x86_64-unknown-uefi` のあと `cargo build --release` と `cargo efi-tx`"
+  ],
+  "how_to_use": "UEFI 起動で Secure Boot を切る（または自署名して信頼する）。ノート PC は dGPU 直結が推奨。ファームウェアの一回限りの起動メニューで USB を選び、バージョン画面でスペースか Enter を押す。完了後に OS へ自動で戻り、ログは USB 上の loader.log に出る。Windows では別配布の ssdiag で結果を確認する。",
+  "use_cases": [
+    "手元の GeForce で ML 推論・学習を回す際のスループット改善に使えそう",
+    "ホームラボの GPU 機で、起動のたびに USB から適用する運用",
+    "UEFI 段階で PCI / GPU レジスタを操作する手法の調査資料（docs が大量にある）"
+  ],
+  "for_whom": "GeForce でローカル AI 実行をしていて、ハードウェア・ファームウェア寄りのリスクを理解して試せる人。中国語の README が主で、英語版もある。",
+  "similar": [],
+  "tech": "Rust 製の UEFI アプリ（x86_64-unknown-uefi）。補助ツールとして ssdiag と falcgen がある。対象は x86_64 の UEFI 機で、Windows / Linux / Hackintosh。制作用スクリプトは PowerShell 5+ か Linux（glibc 2.34 以上）で動く。NVIDIA のファームウェアは制作スクリプトが取得して検証する。",
+  "caveats": "GPU のレジスタとファームウェアを直接操作するため、失敗時は黒屏やフリーズが起きうる。README 自身も異常時は同じ起動で再試行しないよう求めている。解除は揮発性。電源を完全に切ると戻り、S3 / S5 や RTD3 で解除が消える機種があるとされる。Pascal 以前、GA100、Hopper、RTX 50 は対象外。Secure Boot が有効だと動かない。性能向上は機種・電力制限・精度経路で変わり、数値は README の自己申告と報告者の実測。作られて約2か月で、README は version 2.3.0-rc7 の開発中。README に AI コーディング支援を使ったと明記。最新リリースは v2.2.1。ライセンスは GPL-2.0。",
+  "tags": [
+    "機械学習"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:Cargo.toml",
+    "release"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}

@@ -1,26 +1,27 @@
 {
   "repo": "cursor/plugins",
-  "summarized_at": "2026-10-02",
-  "short": "Cursor の公式プラグイン集と、プラグイン仕様のサンプルを兼ねるマーケットプレイス用リポジトリ。skill、rule、MCP 定義などを束ねた約80個のプラグインを収録する。",
+  "summarized_at": "2026-12-31",
+  "short": "plugins は、Cursor の公式プラグインを集めたマーケットプレイス用リポジトリで、プラグイン仕様の実例も兼ねる。開発向けの数個と、外部 SaaS 連携の約290個（third_party/）が並ぶ。",
   "what": "Cursor 公式プラグインのマーケットプレイスリポジトリ",
   "can_do": [
-    "ルートの `.cursor-plugin/marketplace.json` に全プラグインを列挙し、各プラグインは `.cursor-plugin/plugin.json` を持つ",
-    "開発向け：`create-plugin`（プラグインの雛形と検証）、`cursor-sdk`、`orchestrate`（大きな作業を並列の cloud agent に分担）、`pr-review-canvas`（PR の diff を重要度別に表示）など",
-    "`continual-learning` は会話ログから AGENTS.md を少しずつ更新する",
-    "`third_party/` に Gmail、Google Drive、GitHub、Playwright、Salesforce など外部サービス連携のプラグインを多数収録",
-    "各プラグインは `skills/`（SKILL.md）、`rules/`（.mdc）、`mcp.json`、`agents/`、`hooks/` を持てる"
+    "ルートの `.cursor-plugin/marketplace.json`（と `.claude-plugin/marketplace.json`）にプラグインを列挙し、各プラグインは `.cursor-plugin/plugin.json` を持つ",
+    "開発向け：`create-plugin`（雛形と検証）、`cursor-sdk`、`orchestrate`（大きな作業を並列の cloud agent に分担）、`pr-review-canvas`、`advisor`、`continual-learning`（会話ログから AGENTS.md を更新）、`cli-for-agent`（agent が使いやすい CLI の設計指針）など",
+    "`third_party/` に Gmail、Google Drive、GitHub、Playwright、Salesforce、HubSpot など外部サービス連携を収録（README の一覧は約300行で、大半が Integrations）",
+    "各プラグインは `skills/`、`rules/`、`agents/`、`hooks/` などを持てる"
   ],
-  "how_to_use": "Cursor のマーケットプレイス経由で入れる想定と思われる（README に導入手順はない）。書き方の参考にするなら、`create-plugin` や各プラグインのディレクトリ構成を読む。",
+  "install": [],
+  "how_to_use": "README に導入手順はない。Cursor のマーケットプレイス経由で入れる想定と思われる。自作の参考にするなら、`create-plugin` と各プラグインのディレクトリ構成を読む。",
   "use_cases": [
     "Cursor 用の自作プラグインや skill を書くときの実例集として使えそう",
-    "agent 向けの CLI 設計（`cli-for-agent`）やレビュー運用の考え方を参考にできそう"
+    "agent 向けの CLI 設計（`cli-for-agent`）やレビュー運用の考え方を参考にできそう",
+    "社内で使う SaaS 連携の MCP / skill の書き方の見本として使えそう"
   ],
-  "for_whom": "Cursor を使っていて、プラグインを探したり自作したい人",
+  "for_whom": "Cursor を使っていて、プラグインを探したい人、自作したい人。",
   "similar": [
-    "ComposioHQ/awesome-claude-skills：skill 集という点は近い。こちらは Cursor 専用の公式マーケットプレイス形式"
+    "ComposioHQ/awesome-claude-skills：skill 集という点は近い。こちらは Cursor 公式のマーケットプレイス形式"
   ],
-  "tech": "TypeScript が主言語とされるが、中身は Markdown（SKILL.md）、JSON の manifest が中心。MIT。Cursor が前提。",
-  "caveats": "README は一覧表が中心で、導入手順は書かれていない。`third_party/` のプラグインは外部 SaaS のアカウントが前提と思われる。Cursor 以外では動かない。meta 上のライセンス欄は空だが README には MIT とある。",
+  "tech": "言語は TypeScript とされるが、中身は Markdown（SKILL.md）と JSON の manifest が中心。Cursor が前提。manifests は読んでいない（ルートに依存定義なし）。",
+  "caveats": "README は一覧表が中心で、導入手順は書かれていない。`third_party/` のプラグインは外部 SaaS のアカウントが前提と思われる。個別の利用条件は各プラグインの LICENSE を見る必要がある。meta 上のライセンスは空。プラグインごとに LICENSE がある構成で、全体のライセンスは材料から分からない。Cursor 以外では動かない。",
   "tags": [
     "AI エージェント",
     "開発ツール",
@@ -32,5 +33,5 @@
     "tree"
   ],
   "confidence": "medium",
-  "confidence_note": "README の一覧と構成は読んだが、個々のプラグインの中身と導入手順は読んでいない。"
+  "confidence_note": "README の一覧（先頭60KB）と構成は読んだが、個々のプラグインの中身と導入手順は読んでいない。一覧の件数は先頭部分の集計から。"
 }
