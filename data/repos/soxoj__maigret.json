@@ -1,0 +1,34 @@
+{
+  "repo": "soxoj/maigret",
+  "summarized_at": "2027-01-01",
+  "short": "maigret は、ユーザー名だけから、3万以上のサイトでアカウントを探して情報を集める OSINT 用の Python 製 CLI。見つけたプロフィールから他のアカウントへのリンクも抜き出し、HTML などのレポートにまとめる。",
+  "what": "ユーザー名からアカウントを探す OSINT の CLI",
+  "can_do": [
+    "ユーザー名を1つ渡すと、対応する3万以上のサイトでアカウントの有無を調べる（デフォルトはトラフィック上位500サイト。`-a` で全サイト）",
+    "プロフィールページやサイトの API から、アカウント所有者の情報や他アカウントへのリンクを抽出する",
+    "見つかった別のユーザー名や ID を使った再帰検索",
+    "タグ（カテゴリ、国）でのサイト絞り込み、Tor・I2P サイトの確認",
+    "HTML、PDF、XMind、CSV、JSON、グラフ（D3）、Neo4j 向け Cypher など多様な形式のレポート出力",
+    "Web UI（結果をグラフで見る）と、Python ライブラリとしての利用"
+  ],
+  "install": [
+    "`pip install maigret`",
+    "`docker pull soxoj/maigret`"
+  ],
+  "how_to_use": "`maigret ユーザー名` を実行する。レポートが要るときは `--html` や `--pdf` を付ける。PDF は `pip install 'maigret[pdf]'` の追加インストールが要る。Web UI は Docker の `soxoj/maigret:web` を起動して http://localhost:5000 を開く。Python 3.10 以上が必要。",
+  "use_cases": [
+    "セキュリティ調査や red team で、対象のユーザー名が使われているサービスの洗い出しに使えそう",
+    "自社名・社員名を騙るアカウントの有無の確認に使えそう",
+    "他の OSINT ツールの部品として、ライブラリ呼び出しで組み込めそう"
+  ],
+  "for_whom": "OSINT、脆弱性診断、調査業務でユーザー名からアカウントを洗い出したいセキュリティ担当者",
+  "similar": [
+    "Sherlock：同じくユーザー名からアカウントを探す定番。こちらは対応サイトが多く、情報抽出・再帰検索・レポート出力まで持つ"
+  ],
+  "tech": "Python 3.10 以上（aiohttp、aiodns、Jinja2、lxml など）。Linux・macOS・Windows で動き、Docker、snap、Windows 用の exe もある。",
+  "caveats": "個人の調査に使えるツールなので、利用は法令や調査先の規約に沿う必要がある。検索結果は誤検知を含みうる（リリースノートでは、ランダムなユーザー名での誤検知率 0.17% とある。作者自身の測定）。README の冒頭にスポンサー広告（プロキシ、調査サービス）が並ぶ。AI 分析（`--ai`）は OpenAI 互換 API が別に要る。MIT。",
+  "tags": ["セキュリティ", "CLI", "データ処理"],
+  "sources": ["meta", "readme", "tree", "manifest:pyproject.toml", "manifest:Dockerfile", "release"],
+  "confidence": "high",
+  "confidence_note": ""
+}

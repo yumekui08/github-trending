@@ -1,38 +1,33 @@
 {
   "repo": "Panniantong/Agent-Reach",
-  "summarized_at": "2026-10-03",
-  "short": "AI エージェントに Web・YouTube・Twitter・Reddit・GitHub などの読み取りと検索をさせる Python 製 CLI。プラットフォームごとに複数のバックエンドを選び、`doctor` で状態を診断する。",
-  "what": "エージェントにネット閲覧・検索をさせる Python CLI",
+  "summarized_at": "2027-01-01",
+  "short": "Agent-Reach は、Claude Code などの agent に、Web、YouTube、GitHub、Reddit、小红书、Bilibili などを読ませて検索させる Python 製 CLI。JSON で結果を返す。無料のローカル版と、作者側が運営する有料のクラウド版がある。",
+  "what": "agent に Web と SNS を読み・検索させる Python 製 CLI",
   "can_do": [
-    "Web ページ、RSS/Atom、YouTube（字幕取得と検索）の読み取り",
-    "GitHub の公開リポジトリの読み取りと検索（認証すると private や Issue/PR も）",
-    "Twitter/X、Reddit、Bilibili、小红书、LinkedIn、V2EX など中国系を含む各サービスの検索・閲覧（多くは Cookie やログイン済みブラウザが必要）",
-    "プラットフォームごとに「首選＋備選」のバックエンドを持ち、`agent-reach doctor` でどれが使えているか診断",
-    "`agent-reach install --dry-run` で、実行内容を事前に確認"
+    "Web ページの読み取りと検索、YouTube の動画情報・検索・字幕取得（音声の文字起こしには Groq か OpenAI の key が要る）",
+    "GitHub のリポジトリ、README、Issue、PR（コメント含む）の検索と読み取り",
+    "Bilibili、V2EX、小红书、雪球、LinkedIn、Reddit、Twitter などの検索・閲覧（多くは登録やログインが要る）",
+    "ローカル版は14チャンネル。既定は Bilibili、V2EX、GitHub、YouTube、Web の5つ。そのほかは必要なときに追加する",
+    "agent に「状態を見て」と頼むと、各チャンネルが使えるかを診断する",
+    "Claude Code のプラグインとしても使える（`.claude-plugin` が同梱）"
   ],
-  "how_to_use": "README はエージェントに `docs/install.md` の URL を渡して「インストールして」と頼む方式を勧めている。手動なら `agent-reach install --env=auto`（既定は環境チェックのみ。システムパッケージの導入は `--system` を付けたときだけ）、そのあと `agent-reach doctor` で状態を見る。",
+  "install": [
+    "`uv tool install https://github.com/Panniantong/Agent-Reach/releases/latest/download/agent-reach.zip`"
+  ],
+  "how_to_use": "README の標準の方法は、agent に「`https://raw.githubusercontent.com/Panniantong/Agent-Reach/main/docs/install.md` を見て Agent Reach をインストールして」と頼むこと。agent が uv の導入から行い、使えるチャンネルを教えてくれる。あとは自然文で「この YouTube の字幕を要約して」のように頼む。PyPI の `agent-reach` は別人の無関係なパッケージなので、pip では入れない（README の注意）。",
   "use_cases": [
-    "Claude Code などに YouTube 動画の字幕要約や、RSS・GitHub の調査をさせるときの入口に使えそう",
-    "ブラウザの Cookie を使う経路が多いので、検証用の個人環境で試すのが無難と思われる"
+    "YouTube や Bilibili の動画の字幕を、agent に要約させる用途に使えそう",
+    "Reddit、V2EX、GitHub の Issue での評判を、agent にまとめて調べさせるのに使えそう",
+    "ログイン済みのブラウザを使う経路が多いので、試すなら専用アカウントや検証用の環境が無難と思われる"
   ],
-  "for_whom": "Claude Code・Cursor など CLI を叩けるエージェントに、Web や SNS を調べさせたい人",
+  "for_whom": "CLI を実行できる agent（Claude Code、Codex、Cursor など）に、Web や SNS の情報を調べさせたい人。中国系サイトを読ませたい人に向く",
   "similar": [
-    "Jina Reader：Web ページを読み取り用に変換するサービス。Agent Reach はこれを LinkedIn などの経路の一つに使っており、複数サービスをまとめる層という位置づけ"
+    "Jina Reader：Web ページを読み取り用に変換するサービス。Agent-Reach は複数のサービスと CLI を束ねる層という位置づけ"
   ],
-  "tech": "Python 3.10 以上。依存は requests、feedparser、yt-dlp、loguru、rich など。MIT。外部ツール（OpenCLI、bili-cli、rdt-cli など）を経路として使う。",
-  "caveats": "SNS の取得は各サイトの規約や仕様変更の影響を受けると思われる（README 自身も、Bilibili で yt-dlp が使えなくなり切り替えた例を挙げている）。Reddit・Facebook・Instagram・小红书などは登録・Cookie・ブラウザのログイン状態が必要で、「zero API fees」は設定不要という意味ではない。README 冒頭は広告枠（スポンサー）が占めている。作成は 2026-02 で比較的新しい。README は中国語が中心。",
-  "tags": [
-    "AI エージェント",
-    "CLI",
-    "データ処理"
-  ],
-  "sources": [
-    "meta",
-    "readme",
-    "tree",
-    "manifest:pyproject.toml",
-    "release"
-  ],
+  "tech": "Python 3.10 以上。依存は requests、loguru、pyyaml、yt-dlp。v1.6.3。MIT。チャンネルごとに外部ツールや認証（ブラウザのログイン、Groq・OpenAI の key）を使う。",
+  "caveats": "README は中国語が主で、日本語版は docs/README_ja.md にある。SNS の取得は各サイトの規約や仕様変更の影響を受けると思われる。Twitter、Facebook、Instagram は実験扱い。「zero API fees」でも、多くのチャンネルは登録やログインが要る。README の冒頭は広告（スポンサー）が占め、クラウド版（従量課金）への案内も強い。作成は 2026-02 で比較的新しい。README のスター数や #1 の表記は、よさの根拠にしない。",
+  "tags": ["AI エージェント", "CLI", "データ処理"],
+  "sources": ["meta", "readme", "tree", "manifest:pyproject.toml", "release"],
   "confidence": "medium",
-  "confidence_note": "README・release・pyproject は読んだが、実装（agent_reach/channels など）は読んでおらず、各バックエンドの動作は README の記述どおりとしている。"
+  "confidence_note": "README、リリースノート、pyproject は読んだが、実装（agent_reach/channels など）と docs/install.md は読んでおらず、各チャンネルの動作は README の記述による。"
 }

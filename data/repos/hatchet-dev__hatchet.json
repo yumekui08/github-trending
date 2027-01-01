@@ -1,0 +1,35 @@
+{
+  "repo": "hatchet-dev/hatchet",
+  "summarized_at": "2027-01-01",
+  "short": "hatchet は、バックグラウンドタスクや durable workflow を動かす orchestration engine。Go 製のサーバーに、Python・TypeScript・Go・Ruby の SDK から task を登録して実行する。セルフホストと有料の Hatchet Cloud の両方がある。",
+  "what": "バックグラウンドタスクと workflow の orchestration engine",
+  "can_do": [
+    "関数として書いた task の実行。fire-and-forget も、結果を待つ呼び出しも可能",
+    "retry（exponential backoff 付き）、cron、予定時刻での実行",
+    "durable task（失敗から復旧できる長時間処理）と DAG の workflow。durable sleep や event 待ちで一時停止・再開",
+    "priority、rate limit、concurrency 制御（動的キーでの公平なスケジューリング）、worker slot",
+    "Web UI でのリアルタイムの監視・ログ・アラート。OpenTelemetry と Prometheus metrics に対応",
+    "マルチテナントとユーザー・ロール管理"
+  ],
+  "install": [
+    "`curl -fsSL https://install.hatchet.run/install.sh | bash`",
+    "`hatchet server start`"
+  ],
+  "how_to_use": "Hatchet CLI を入れ、`hatchet server start` でローカルにサーバーを起動する（Docker が要る）。そのあと、アプリ側に Python・TypeScript・Go・Ruby の SDK を入れて task を定義し、worker を動かす。詳細は docs.hatchet.run。README は、まず Hatchet Cloud を試すことを勧めている。",
+  "use_cases": [
+    "非同期ジョブのキュー基盤として、Celery や自前のキューの置き換えを検討するときに使えそう",
+    "LLM や agent の長い処理を、失敗しても再開できる形で動かすのに使えそう",
+    "cron 的な定期処理や、event 駆動のバッチを1か所で可視化して運用するのに使えそう"
+  ],
+  "for_whom": "非同期処理・ジョブ基盤を運用していて、retry、再開、監視を一式で欲しいバックエンド・インフラのエンジニア",
+  "similar": [
+    "Temporal：durable execution の代表格。用途は近い。こちらは task queue と DAG も1つの基盤に含めている",
+    "Celery：Python の定番 task queue。こちらは言語を選ばず、UI と durable workflow まで持つ"
+  ],
+  "tech": "Go（go.mod は Go 1.26 系）。データストアは PostgreSQL（docker-compose に postgres 15.6）。SDK は Python、TypeScript、Go、Ruby。Docker で動く。",
+  "caveats": "README は Hatchet Cloud（有料、autoscaling・SSO・マルチリージョン）への誘導が強く、Cloud 限定の機能がある。セルフホストの運用手順は今回読んでいない。最新リリースの sandbox 機能は Labs の位置づけ。MIT。",
+  "tags": ["自動化・ワークフロー", "インフラ・運用", "AI エージェント"],
+  "sources": ["meta", "readme", "tree", "manifest:go.mod", "manifest:docker-compose.yml", "release"],
+  "confidence": "high",
+  "confidence_note": ""
+}

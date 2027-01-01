@@ -1,0 +1,36 @@
+{
+  "repo": "bytedance/deer-flow",
+  "summarized_at": "2027-01-01",
+  "short": "deer-flow は、調査・コーディング・資料作成のような数分〜数時間かかる作業を agent に任せるための harness。sub-agent、memory、sandbox、skill を組み合わせて動かす。LangGraph と LangChain ベースで、2.0 は 1.x の作り直し。",
+  "what": "長時間タスクを任せる agent harness（調査・コード・資料作成）",
+  "can_do": [
+    "sub-agent にタスクを分けて委任し、結果をまとめる",
+    "sandbox 内でファイル操作やコマンド実行を行う（Docker、boxd、BytePlus veFaaS などの provider）",
+    "skill と built-in tool での機能拡張。MCP server にも対応",
+    "long-term memory の保持",
+    "Feishu、Slack、Telegram、Discord、DingTalk などの IM channel からの利用",
+    "Web UI（http://localhost:2026）と設定ウィザード（`make setup`）"
+  ],
+  "install": [
+    "`git clone https://github.com/bytedance/deer-flow.git`",
+    "`make setup`",
+    "`make docker-init`",
+    "`make docker-start`"
+  ],
+  "how_to_use": "clone して `make setup` の対話ウィザードで `config.yaml` と `.env` を作る（モデルの API key が別に要る）。Docker なら `make docker-init` → `make docker-start`、ローカル開発なら `make check` → `make install` → `make dev`。起動後に http://localhost:2026 を開く。設定確認は `make doctor`。Python 3.12 以上、Node.js 22 以上が必要。",
+  "use_cases": [
+    "調査レポートや資料作りのような長い作業を、agent にまとめて任せる用途に使えそう",
+    "社内チャット（Slack など）から agent を呼び出す構成の試作に使えそう",
+    "agent の sandbox 実行や sub-agent の仕組みを調べる参考実装として読めそう"
+  ],
+  "for_whom": "LLM agent を自前でホストして、長い作業を任せる仕組みを試したい開発者",
+  "similar": [
+    "OpenHands：コードを書いて実行する agent 基盤。こちらは調査・資料作成まで含む汎用 harness を名乗る"
+  ],
+  "tech": "Python 3.12 以上（backend、LangGraph・LangChain ベース）、Node.js 22 以上（frontend）。uv、pnpm、nginx、Docker を使う。Redis や SQLite・PostgreSQL の永続化に触れる記述がある。",
+  "caveats": "README に、コマンド実行やファイルの読み書きができるため、ローカルの信頼できる環境での利用が前提で、Gateway の admin アカウントはホストでのコード実行と同等とある。サーバーに置く前に Security Notice を読むこと。2.0 は 1.x と共有コードのない作り直しで、旧 Deep Research は `1.x` ブランチ。LLM の API key など外部サービスの契約が別に要る。README に BytePlus のサービスの案内がある。今回は README とリリースノートまでで、コードは読んでいない。MIT。",
+  "tags": ["AI エージェント", "LLM", "セルフホスト"],
+  "sources": ["meta", "readme", "tree", "release"],
+  "confidence": "medium",
+  "confidence_note": "README とリリースノートは読んだが、backend のコードと docs/guide/ は読んでいないため、各機能の実際の動きは README の説明に基づく。"
+}

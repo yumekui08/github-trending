@@ -1,0 +1,31 @@
+{
+  "repo": "OpenBMB/MiniCPM-o",
+  "summarized_at": "2027-01-01",
+  "short": "MiniCPM-o は、映像・音声をリアルタイムに受けながら、話す・考える・tool を呼ぶを同時に行う omni-modal モデル（MiniCPM-o 5.5、35B-A3B の MoE）の公開リポジトリ。重み、推論の手順、評価結果へのリンクがまとまっている。",
+  "what": "映像・音声を扱う full-duplex omni-modal モデル",
+  "can_do": [
+    "ライブの映像と音声を受け取りながら、音声で応答する（full-duplex。途中の割り込みにも対応すると README にある）",
+    "応答しながら tool 呼び出しを行う（OmniAgent-Flow）",
+    "Transformers、vLLM、SGLang-Omni、llama.cpp-omni などでの推論",
+    "GGUF、AWQ、GPTQ の量子化版の利用",
+    "M4 iPad などの端末上でのローカル推論（README では、メモリ使用量 42.4 → 7.58 GiB に減ったとある）",
+    "公式の API とプレイグラウンド、CPM-o Desktop との連携"
+  ],
+  "install": [],
+  "how_to_use": "リポジトリ自体は README と docs が中心で、モデルの重みは Hugging Face（`openbmb/MiniCPM-o-5_5`）にある。`docs/minicpm_o5dot5/transformers.md` や `vllm.md` の手順に沿って推論環境を作る。まず試すだけなら、公式のプレイグラウンドか API を使う。インストールのコマンドは README の本文には見当たらなかった。",
+  "use_cases": [
+    "音声・映像で対話する agent のバックエンド候補として、ローカルで動かして試せそう",
+    "音声対話の遅延や割り込みの扱いを調べる、オープンなモデルとして参考になりそう",
+    "GPU を持つ環境で、量子化版の動作確認に使えそう"
+  ],
+  "for_whom": "音声・映像のマルチモーダルモデルを自分の環境で動かして評価したい ML エンジニア",
+  "similar": [
+    "GPT-4o の realtime 系：同じく音声・映像で対話するが、こちらは重みが公開されていてローカルで動かせる"
+  ],
+  "tech": "Python、PyTorch ベース（同梱の requirements.txt は古い MiniCPM-o 向けで、torch 2.1.2、transformers 4.40.0 など。5.5 の要件は docs 側）。35B-A3B の MoE。推論は GPU が前提と思われる。Huawei Ascend、Intel、AMD などにも対応と README にある。",
+  "caveats": "README の SOTA や他社モデルとの比較の数値は作者自身の測定。5.5 は 2026-12-29 の公開で新しく、README の news に最近の公開の記載が多い。README に、単体ではまだ end-to-end の computer use はできず、CPM-o Desktop で background の model や agent と組むとある。リポジトリの size が約 800MB あり、clone は重い。Apache-2.0（重みのライセンスは別で、今回は確認していない）。",
+  "tags": ["LLM", "音声・画像・動画", "機械学習"],
+  "sources": ["meta", "readme", "tree", "manifest:requirements.txt", "release"],
+  "confidence": "medium",
+  "confidence_note": "README の冒頭と Quick start の表を読んだ。docs/ 内の具体的な推論手順と、5.5 向けの依存は読んでおらず、最新リリース（release.md）は 2025-05 の古いものだった。"
+}
