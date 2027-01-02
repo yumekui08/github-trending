@@ -1,0 +1,26 @@
+{
+  "full_name": "artemnovitckii/claude-animation-skills",
+  "description": "Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Type a skill name and your idea.",
+  "homepage": "https://novitckii.com/resources/animation-skills/",
+  "topics": [
+    "animation",
+    "claude-code",
+    "claude-skills",
+    "hyperframes",
+    "low-poly",
+    "motion-graphics",
+    "reels",
+    "threejs",
+    "voxel"
+  ],
+  "language": "HTML",
+  "stargazers_count": 5038,
+  "forks_count": 777,
+  "size": 11547,
+  "created_at": "2026-11-01T02:53:31Z",
+  "pushed_at": "2026-12-14T01:59:55Z",
+  "default_branch": "main",
+  "archived": false,
+  "fork": false,
+  "license": "MIT"
+}

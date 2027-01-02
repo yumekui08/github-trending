@@ -1,0 +1,26 @@
+{
+  "full_name": "huggingface/speech-to-speech",
+  "description": "Build voice agents with open-source models",
+  "homepage": "",
+  "topics": [
+    "ai",
+    "assistant",
+    "language-model",
+    "machine-learning",
+    "python",
+    "speech",
+    "speech-synthesis",
+    "speech-to-text",
+    "speech-translation"
+  ],
+  "language": "Python",
+  "stargazers_count": 14777,
+  "forks_count": 1813,
+  "size": 9749,
+  "created_at": "2024-08-07T15:32:09Z",
+  "pushed_at": "2026-12-26T22:36:05Z",
+  "default_branch": "main",
+  "archived": false,
+  "fork": false,
+  "license": "Apache-2.0"
+}

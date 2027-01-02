@@ -1,0 +1,85 @@
+{
+  "date": "2027-01-02",
+  "items": [
+    {
+      "repo": "t8y2/motty",
+      "rank": 4,
+      "status": "new",
+      "work_dir": ".work/t8y2__motty",
+      "output": "data/repos/t8y2__motty.json",
+      "refresh": false,
+      "materials": [
+        "meta",
+        "tree",
+        "readme",
+        "manifest:go.mod",
+        "release"
+      ],
+      "errors": []
+    },
+    {
+      "repo": "google/osv-scanner",
+      "rank": 9,
+      "status": "new",
+      "work_dir": ".work/google__osv-scanner",
+      "output": "data/repos/google__osv-scanner.json",
+      "refresh": false,
+      "materials": [
+        "meta",
+        "tree",
+        "readme",
+        "manifest:go.mod",
+        "release"
+      ],
+      "errors": []
+    },
+    {
+      "repo": "huggingface/speech-to-speech",
+      "rank": 12,
+      "status": "new",
+      "work_dir": ".work/huggingface__speech-to-speech",
+      "output": "data/repos/huggingface__speech-to-speech.json",
+      "refresh": false,
+      "materials": [
+        "meta",
+        "tree",
+        "readme",
+        "manifest:pyproject.toml",
+        "manifest:Dockerfile",
+        "manifest:docker-compose.yml",
+        "release"
+      ],
+      "errors": []
+    },
+    {
+      "repo": "DavidHDev/react-bits",
+      "rank": 15,
+      "status": "new",
+      "work_dir": ".work/DavidHDev__react-bits",
+      "output": "data/repos/DavidHDev__react-bits.json",
+      "refresh": false,
+      "materials": [
+        "meta",
+        "tree",
+        "readme",
+        "manifest:package.json"
+      ],
+      "errors": []
+    },
+    {
+      "repo": "artemnovitckii/claude-animation-skills",
+      "rank": 11,
+      "status": "monthly",
+      "work_dir": ".work/artemnovitckii__claude-animation-skills",
+      "output": "data/repos/artemnovitckii__claude-animation-skills.json",
+      "refresh": false,
+      "materials": [
+        "meta",
+        "tree",
+        "readme"
+      ],
+      "errors": []
+    }
+  ],
+  "deferred": []
+}
