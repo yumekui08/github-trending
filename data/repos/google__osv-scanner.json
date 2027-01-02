@@ -1,0 +1,45 @@
+{
+  "repo": "google/osv-scanner",
+  "summarized_at": "2027-01-02",
+  "short": "osv-scanner は、プロジェクトの依存関係を OSV.dev の脆弱性データベースと突き合わせて、既知の脆弱性を見つける Go 製の CLI。Google が公式に出している。ソースのディレクトリやコンテナイメージを対象にできる。",
+  "what": "依存関係の既知の脆弱性を探す OSV 公式の CLI",
+  "can_do": [
+    "`osv-scanner scan source -r <dir>` で、ディレクトリを再帰的に調べて package.json、go.mod、pom.xml などの lockfile から脆弱性を探す",
+    "`osv-scanner scan image <image>` で、コンテナイメージを layer ごとに調べる。OS パッケージ（Alpine、Debian、Ubuntu）と、Go、Java、Node、Python の成果物が対象",
+    "`--licenses` で、依存のライセンスを deps.dev のデータで調べる。SPDX の許可リストとの照合もできる",
+    "`--offline --download-offline-databases` で、ローカルにデータベースを落として、ネットワークなしで調べる",
+    "call analysis で、脆弱な関数が実際に呼ばれているかを見て、誤検知を減らす（対応する言語は限られると思われる）",
+    "Guided remediation（実験的）で、依存のバージョン更新案を出す"
+  ],
+  "install": [
+    "`CGO_ENABLED=0 go install github.com/google/osv-scanner/v2/cmd/osv-scanner@latest`"
+  ],
+  "how_to_use": "README は、releases ページの prebuilt binary を入れるのを勧めている。入れたら `osv-scanner scan source -r /path/to/your/dir` でディレクトリを調べ、見つかった脆弱性の一覧を見る。コンテナは `osv-scanner scan image my-image-name:tag`。CI に組み込む場合の詳細は公式ドキュメント（google.github.io/osv-scanner）にあるが、読んでいない。",
+  "use_cases": [
+    "リポジトリや CI に入れて、lockfile の依存に既知の脆弱性がないかを定期的に確認するのに使えそう",
+    "社内で配っているコンテナイメージの、ベースイメージと入っているパッケージの脆弱性の棚卸しに使えそう",
+    "閉じた環境の監査で、`--offline` でネットワークなしのスキャンに使えそう"
+  ],
+  "for_whom": "依存関係やコンテナイメージの脆弱性を管理する開発者、インフラ・セキュリティ担当者",
+  "similar": [
+    "Trivy：コンテナイメージ、ファイルシステム、IaC を調べる定番のスキャナ。こちらは OSV.dev のデータを使うのが特徴",
+    "Grype：コンテナイメージと SBOM 向けの脆弱性スキャナ。用途は近い",
+    "Dependabot、npm audit：特定のエコシステムや GitHub 上で依存の脆弱性を知らせる。こちらは複数の言語を CLI で横断して調べられる"
+  ],
+  "tech": "Go 製（go.mod は go 1.27.3）。内部で同じ Google の OSV-Scalibr ライブラリを使う。Linux、macOS、Windows 向けの binary が出ているはず（未確認）。データは OSV.dev とネットワークで照会する（オフラインモードを除く）。",
+  "caveats": "README は V2 の beta 版の説明とある。V1 とはコマンドが違うので、古い記事の手順は使えないことがある。Guided remediation は実験的で、信頼できないプロジェクトで動かすとパッケージマネージャのスクリプトが実行されうると README が警告している。通常はデータ照会のためネットワークに接続する。ライセンスは Apache-2.0。最新リリースは v2.8.1（2026年12月）で、活発に更新されている。",
+  "tags": [
+    "セキュリティ",
+    "CLI",
+    "開発ツール"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:go.mod",
+    "release"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}

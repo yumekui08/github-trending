@@ -1,0 +1,50 @@
+{
+  "repo": "t8y2/motty",
+  "summarized_at": "2027-01-02",
+  "short": "motty は、SSH、SFTP、port forwarding、VNC/RDP、AI assistant を1つのウィンドウにまとめた Go 製のデスクトップ SSH クライアント。Docker イメージでブラウザ版としても動かせる。",
+  "what": "SSH と SFTP と遠隔デスクトップを束ねるデスクトップ SSH クライアント",
+  "can_do": [
+    "SSH のターミナルを、タブ分割・縦タブ・Mosh で使う。接続を保ったまま Wi-Fi や VPN の切り替えに耐える Mosh も選べる",
+    "SFTP のファイルパネルをシェルの横に出し、転送の状況を転送センターで見る",
+    "Local、remote、SOCKS5、HTTP CONNECT などの port forward をルールとして保存し、必要なときに起動する",
+    "VNC と RDP に接続する。SSH のホスト経由でも接続できる",
+    "分割したターミナルの横に、ホストの CPU、メモリ、ディスク、ネットワークを表示する",
+    "OpenSSH config、PuTTY、MobaXterm などからホストを import する。パスワードは AES-256-GCM の vault に入る（README の説明）",
+    "AI assistant がターミナルの内容を読んで答える。MCP にも対応するとされる"
+  ],
+  "install": [
+    "`brew install --cask motty`",
+    "`scoop bucket add t8y2 https://github.com/t8y2/scoop-bucket`",
+    "`scoop install t8y2/motty`",
+    "`docker run -d --name motty -p 8090:8090 -e 'MOTTY_PASSWORD=change-me' -v motty-data:/data t8y2/motty-web:latest`"
+  ],
+  "how_to_use": "デスクトップ版は releases ページから OS 別のパッケージ（dmg、exe、deb、rpm、AppImage など）を入れ、Hosts から New host で名前、アドレス、アカウント、認証方法を入力して接続する。初回はホスト鍵の fingerprint を確認する。コマンドパレットは Control+Shift+P（macOS は Command+Shift+P）。Docker 版は `http://localhost:8090` を開いてパスワードでログインする。公開する前に TLS を前段に置き、`MOTTY_SECURE_COOKIES=1` を設定するよう README にある。",
+  "use_cases": [
+    "複数のサーバーや NAS への SSH、ファイル転送、port forward を1つの GUI にまとめたいときに使えそう",
+    "踏み台や VPN 越しの作業で、ホスト一覧とタブ復元を使った日常運用に向きそう",
+    "GUI のない環境の代わりに Docker で立てて、ブラウザから SSH 作業をする手段にもなりそう。ただし認証と TLS の設計が要る"
+  ],
+  "for_whom": "多数のサーバーに SSH で入り、ファイル転送や tunnel、たまに VNC/RDP も使うインフラ・運用担当者。GUI の SSH クライアントを探している人",
+  "similar": [
+    "Termius：GUI の SSH クライアント。こちらは Apache-2.0 のオープンソースで、Docker のブラウザ版がある",
+    "MobaXterm：SSH、SFTP、X11、RDP をまとめた Windows 向けクライアント。こちらは macOS と Linux にも対応する",
+    "Tabby：OSS のターミナルで SSH も使える。こちらは SFTP、tunnel、遠隔デスクトップまで1つにまとめている"
+  ],
+  "tech": "Go 製。GUI は Viva というフレームワークで、webview を使わないネイティブ描画（README と topics による）。macOS、Windows、Linux（amd64 と arm64）に対応。Docker 版は linux/amd64 と arm64。依存の詳細は go.mod を見ていない。",
+  "caveats": "2026年10月に作られたばかりで、リリースは頻繁に出ている（最新は v0.5.24）。README は機能が多く、どこまで安定しているかは材料から分からない。README に中国語圏のスポンサー（AI API の中継サービス）の宣伝がある。デスクトップ版は既定で更新確認のため dl.motty.page に接続する（設定で止められる）。Docker 版を外に公開するときは TLS とパスワードの管理が必要。Linux のパッケージは署名されない。ライセンスは Apache-2.0。",
+  "tags": [
+    "ネットワーク",
+    "インフラ・運用",
+    "デスクトップアプリ",
+    "セルフホスト"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:go.mod",
+    "release"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README の前半（概要、install、Quick start、Features の冒頭）と release を読んだ。後半の機能の節や AI assistant、MCP の詳細は読んでおらず、実際の動作も確認していない。"
+}

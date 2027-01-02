@@ -1,0 +1,48 @@
+{
+  "repo": "huggingface/speech-to-speech",
+  "summarized_at": "2027-01-02",
+  "short": "speech-to-speech は、VAD、音声認識、LLM、音声合成をつないで、自分の PC の中だけで動く voice agent を作る Python 製のパイプライン。OpenAI Realtime protocol を話す server にもなるので、OpenAI の Realtime API 向けのアプリを自前の環境に向けられる。",
+  "what": "ローカルで動く voice agent を組む Python パイプライン",
+  "can_do": [
+    "`speech-to-speech local` 1コマンドで、マイクに話すとスピーカーから返事が返る会話を始める。API key もクラウドも使わない（README の説明）",
+    "既定のパイプラインは Silero VAD → Parakeet TDT（音声認識）→ Qwen3.5-4B（LLM）→ Qwen3-TTS（音声合成）。各段は差し替えられる",
+    "`speech-to-speech serve` で、OpenAI Realtime protocol を WebSocket と WebRTC で話す server を立てる。OpenAI Agents SDK や LiveKit Agents などのクライアントをつなげられる",
+    "LLM を llama.cpp server や外部の hosted provider に変える",
+    "YAML の設定ファイルでパイプラインを定義する。初回にモデルを落としたあとは、`HF_HUB_OFFLINE=1` でオフラインで動かせる",
+    "スピーカー使用時の echo cancellation（`--echo-cancellation`）、音声からの viseme（口の形）出力、turn の遅延の報告"
+  ],
+  "install": [
+    "`python3 -m venv .venv`",
+    "`source .venv/bin/activate`",
+    "`pip install speech-to-speech`"
+  ],
+  "how_to_use": "CPython 3.11〜3.14（3.11 を推奨）の環境に入れたら、`speech-to-speech local` を実行する。初回はモデルの download に数分かかる。話して、少し間を置くと返事が返る。止めるのは Ctrl+C。スピーカーで聞くときは `--echo-cancellation` を付ける。自分のアプリにつなぐなら `speech-to-speech serve` で `ws://127.0.0.1:8765/v1/realtime` に待ち受けさせる。Ubuntu では先に `sudo apt-get install libportaudio2 libsndfile1` が要る。",
+  "use_cases": [
+    "社内や手元で、音声を外部に出さずに voice assistant を試すのに使えそう",
+    "OpenAI Realtime API 向けに作ったアプリの接続先を、自前の server に替えて試す検証に使えそう",
+    "音声認識、LLM、音声合成を段ごとに差し替えて比べる実験の土台になりそう"
+  ],
+  "for_whom": "ローカルで音声対話の agent を動かしたい開発者、OpenAI Realtime API 互換の自前環境が欲しい人、音声パイプラインの構成を学びたい人",
+  "similar": [
+    "OpenAI Realtime API：こちらは同じ protocol を話す、ローカルで動く互換の server",
+    "LiveKit Agents、Pipecat：voice agent の framework。こちらは Hugging Face のモデルを使うローカル実行の一式が付いている",
+    "whisper.cpp や Ollama など：個別の段（音声認識、LLM）だけを担う。こちらは4段をつないだ形で出す"
+  ],
+  "tech": "Python 3.11 以上（3.14 まで）。モデルは Qwen3.5-4B、Qwen3-TTS、Parakeet TDT、Silero VAD など。Apple Silicon では MLX（LM と mlx-audio）、NVIDIA GPU の Linux と Windows では Transformers、それ以外は CPU で動く。Docker 用の Dockerfile と docker-compose.yml がある。",
+  "caveats": "README によると、Apple Silicon Mac なら 16GB のメモリ、NVIDIA GPU なら 24GB の VRAM が目安。CPU だけの環境では返事が遅い。Windows は CI の互換性の表に含まれない。Linux の既定の Qwen3-TTS wheel は CUDA 12.8 と Ubuntu 24.04 向けで、それより古い環境では別の wheel を入れる手順が要る。初回にモデルの大きなダウンロードがある。「Reachy Mini のロボットの本番の backend で動いている」は README の記述で、未確認。ライセンスは Apache-2.0。",
+  "tags": [
+    "音声・画像・動画",
+    "LLM",
+    "AI エージェント",
+    "ライブラリ・SDK"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:pyproject.toml",
+    "release"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}

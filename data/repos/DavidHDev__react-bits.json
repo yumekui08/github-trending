@@ -1,0 +1,42 @@
+{
+  "repo": "DavidHDev/react-bits",
+  "summarized_at": "2027-01-02",
+  "short": "react-bits は、アニメーションやインタラクションを付けた React / Next.js 向け UI component を220以上集めたライブラリ。必要な component だけ shadcn CLI でプロジェクトにコピーして使う。有料の Pro 版への案内が README に多い。",
+  "what": "アニメーション付き UI component を集めた React ライブラリ",
+  "can_do": [
+    "Text Animations（33）、Animations（39）、Components（48）、Micro（34）、Backgrounds（67）の5分類の component を使える（README の数）",
+    "各 component が JavaScript / TypeScript と CSS / Tailwind の4種類で提供される",
+    "`npx shadcn@latest add @react-bits/SplitText-TS-TW` のように1つずつ追加する。jsrepo でも追加できる",
+    "shadcn の MCP server 経由で、Claude Code や Cursor などの coding agent から component を探して追加できる",
+    "ブラウザ上の無料ツール（Background Studio、Center Stage、Shape Magic、Texture Lab、Sound Lab）で、背景や画像、音を作って書き出せる"
+  ],
+  "install": [
+    "`npx shadcn@latest add @react-bits/SplitText-TS-TW`",
+    "`npx jsrepo@latest add https://reactbits.dev/r/SplitText-TS-TW`"
+  ],
+  "how_to_use": "reactbits.dev で component の demo を見て、使いたいものを選ぶ。名前の末尾で `JS` か `TS`、`CSS` か `TW`（Tailwind）を選んで、上の `npx` コマンドで自分のプロジェクトに追加する。手でコピーしてもよい。agent から使うなら、`components.json` の `registries` に `\"@react-bits\": \"https://reactbits.dev/r/{name}.json\"` を足し、`npx shadcn@latest mcp init --client claude` のように client をつなぐ。",
+  "use_cases": [
+    "社内ツールの管理画面やランディングページに、見た目の凝った背景や文字の動きを足したいときに使えそう",
+    "フロントエンドが専門でなくても、コピーして貼るだけで動く部品が欲しいときの選択肢になりそう",
+    "coding agent に UI の部品を探させて追加させる流れの試用に向きそう"
+  ],
+  "for_whom": "React / Next.js でサイトを作り、見た目にこだわったアニメーションを手早く入れたい人",
+  "similar": [
+    "shadcn/ui：コピーして使う形は同じ。こちらは静的な基本部品ではなく、動きの凝った部品が中心",
+    "Magic UI、Aceternity UI：animated な React component 集で、用途はほぼ同じ"
+  ],
+  "tech": "JavaScript（React 19、Vite 5、Tailwind CSS 4）。demo サイトの依存に gsap、motion、ogl、three など。各 component の依存は個別に変わると思われる。配布は shadcn の registry 形式。",
+  "caveats": "ライセンスは「MIT + Commons Clause」と README に書かれている（GitHub の判定は NOASSERTION）。Commons Clause は、ソフトウェア自体を売ることを制限するので、使う前に LICENSE.md を確認すること。README の大部分が有料の React Bits Pro の宣伝とスポンサー表示。component の多くは GSAP や three など重めの依存を使うため、バンドルサイズや性能への影響は個別に確認が要る。リポジトリは demo サイトのソースで、component のパッケージそのものではない（tree から見た推測）。",
+  "tags": [
+    "Web",
+    "ライブラリ・SDK"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree",
+    "manifest:package.json"
+  ],
+  "confidence": "high",
+  "confidence_note": ""
+}

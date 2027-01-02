@@ -1,0 +1,44 @@
+{
+  "repo": "artemnovitckii/claude-animation-skills",
+  "summarized_at": "2027-01-02",
+  "short": "claude-animation-skills は、Claude Code に `/ps2 grandma outruns the cops` のように打つと、縦型のショート動画（mp4）を作ってくれる skill を15種類集めたもの。素材の撮影は要らず、レンダリングは手元の PC で行う。SNS の reel 向けで、インフラ運用とは縁が遠い。",
+  "what": "アニメーション動画を作る Claude Code の skill 集",
+  "can_do": [
+    "`/ps2`、`/sims`、`/roblox`、`/minecraft`、`/kurzgesagt`、`/low-poly` など、絵柄ごとの skill に「お題」を渡して、1080x1920・30fps・音なしの mp4 を出す",
+    "あわせて、Instagram の safe area を示した contact sheet（確認用の一覧画像）を出す",
+    "2D の skill は約10秒、3D は約1.5〜2.5分でレンダリングする（README の説明）",
+    "`/stick-figure` と `/zach-3d-films` は、台本、ナレーション、字幕のタイミングまで含めた解説動画を作る。音声は手元で動く無料の音声合成（Kokoro）を使い、API key は要らない",
+    "各 skill は `skills/<name>/` に SKILL.md とテンプレートを持ち、`skills/graph` のようなフォルダをコピーして自作の skill を足せる"
+  ],
+  "install": [
+    "`brew install ffmpeg node`",
+    "`git clone https://github.com/artemnovitckii/claude-animation-skills.git ~/claude-animation-skills`",
+    "`cd ~/claude-animation-skills && ./install.sh`",
+    "`/plugin marketplace add artemnovitckii/claude-animation-skills`"
+  ],
+  "how_to_use": "macOS か Linux に ffmpeg、Node.js 18 以上、Python 3.9 以上を入れる。`install.sh` が各 skill を `~/.claude/skills/` にリンクして初回の setup を行う。そのあと Claude Code で `/graph 0 to 100K followers in 9 months` のように skill 名とアイデアを打つ。音声が要る skill（`/stick-figure`、`/zach-3d-films`）は、先に `./install.sh --voice` を一度実行する（約 1GB）。plugin として入れることもできるが、README では git clone の経路が一番確認されているとある。",
+  "use_cases": [
+    "技術ブログや勉強会の告知で、短いアニメーション動画を手早く作るのに使えそう",
+    "Claude Code の skill の作り方（SKILL.md とテンプレートと build スクリプトの構成）を学ぶ題材になりそう",
+    "インフラ運用そのものには使いにくい。趣味や発信用の道具と思われる"
+  ],
+  "for_whom": "Claude Code を使っていて、SNS 向けの縦型ショート動画を動画編集なしで作りたい人。skill の作り方の例を見たい人",
+  "similar": [
+    "Remotion：React で動画をコードから作る。こちらは Claude Code の skill として、お題を渡すだけで作る形",
+    "HyperFrames（HeyGen）：README によると、こちらのレンダリングに使われている部品"
+  ],
+  "tech": "HTML のテンプレート（GSAP で2D、three.js で3D）を Python の build スクリプトで埋め、HyperFrames でレンダリングする。依存は ffmpeg、Node.js 18 以上、Python 3.9 以上（音声は 3.10〜3.13）、Playwright の headless Chrome。macOS と Linux で動作確認されている。",
+  "caveats": "2026年11月に作られたばかりのリポジトリで、最終 push は2026年12月中旬。Windows は一部の skill だけが確認済みで、残りは macOS と Linux のみ。音声の skill は約 1GB の追加の download が要る。自分のストーリーを作るときは、Claude が新しいシーンを書くので数回のやり取りが要ると README にある。出力は音なし。生成結果の品質は README の説明のみで、動かして確認していない。ライセンスは MIT。",
+  "tags": [
+    "音声・画像・動画",
+    "AI エージェント",
+    "自動化・ワークフロー"
+  ],
+  "sources": [
+    "meta",
+    "readme",
+    "tree"
+  ],
+  "confidence": "medium",
+  "confidence_note": "README とファイル構成だけを読んだ。各 skill の SKILL.md や build.py は読んでおらず、動画がどの程度の品質で出るかは未確認。"
+}
